@@ -60,7 +60,7 @@ Select a node to open its generation panel:
 | Write text | What to write |
 | Speech | Voice, speed |
 
-Once generation finishes, the quick actions on the node let you continue with "Make a video", "Make an image", "Add narration", or "Next shot".
+Once generation finishes, the quick actions on the node let you continue with "Make a video", "Make an image", "Voiceover", or "Next shot".
 
 Image nodes also provide tools such as describe as prompt, crop, split, upscale, inpaint, new angle, grabbing the first / current / last frame of a video, and save to asset library. Of these, crop, split, and upscale run in the browser and are free of charge.
 
