@@ -60,7 +60,7 @@ Selecciona un nodo para abrir su panel de generación:
 | Escribir texto | Qué escribir |
 | Voz | Voz, velocidad |
 
-Una vez finalizada la generación, las acciones rápidas del nodo te permiten continuar con «Crear un vídeo», «Crear una imagen», «Añadir narración» o «Siguiente toma».
+Una vez finalizada la generación, las acciones rápidas del nodo te permiten continuar con «Crear un vídeo», «Crear una imagen», «Voz en off (Voiceover)» o «Siguiente toma».
 
 Los nodos de imagen también ofrecen herramientas como describir como prompt, recortar, dividir, ampliar, rellenar, nuevo ángulo, capturar el primer / fotograma actual / último de un vídeo y guardar en la biblioteca de recursos. De estas, recortar, dividir y ampliar se ejecutan en el navegador y son gratuitas.
 
