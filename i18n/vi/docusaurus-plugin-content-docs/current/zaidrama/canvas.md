@@ -60,7 +60,7 @@ Chọn một nút để mở bảng tạo nội dung của nút đó:
 | Viết văn bản | Nội dung cần viết |
 | Giọng nói | Giọng, tốc độ |
 
-Khi quá trình tạo hoàn tất, các thao tác nhanh trên nút cho phép bạn tiếp tục với "Tạo video", "Tạo hình ảnh", "Thêm lời dẫn", hoặc "Cảnh tiếp theo".
+Khi quá trình tạo hoàn tất, các thao tác nhanh trên nút cho phép bạn tiếp tục với "Tạo video", "Tạo hình ảnh", "Lồng tiếng (Voiceover)", hoặc "Cảnh tiếp theo".
 
 Các nút hình ảnh cũng cung cấp các công cụ như mô tả thành lệnh nhắc, cắt, tách, nâng cấp độ phân giải, inpaint, góc nhìn mới, lấy khung hình đầu / hiện tại / cuối của video, và lưu vào thư viện tài nguyên. Trong số đó, cắt, tách và nâng cấp chạy trong trình duyệt và miễn phí.
 

@@ -149,7 +149,7 @@
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
     "source": "docs/zaidrama/canvas.md",
-    "sha256": "0a648788e952823bde99fa6cd25677fc5fc25b96d310dbfbc4b8b41c9a80b626"
+    "sha256": "da8c492e32c3f1f8f8f5b3a5eb0f905a42e0589d6f0f60391b2ebc48cfdc3450"
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "docs/zaidrama/faq.md",
@@ -333,7 +333,7 @@
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
-    "sha256": "05c1d4d643dbb236875d11d66db57fcf776f7fa72498ae6b1e8d620803f91ff7"
+    "sha256": "09b9f427bd3cb6648316f99dcb0bca620c785aaa030da5e9f8fa5dcaf7072521"
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
@@ -517,7 +517,7 @@
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
-    "sha256": "05c1d4d643dbb236875d11d66db57fcf776f7fa72498ae6b1e8d620803f91ff7"
+    "sha256": "09b9f427bd3cb6648316f99dcb0bca620c785aaa030da5e9f8fa5dcaf7072521"
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
@@ -701,7 +701,7 @@
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
-    "sha256": "05c1d4d643dbb236875d11d66db57fcf776f7fa72498ae6b1e8d620803f91ff7"
+    "sha256": "09b9f427bd3cb6648316f99dcb0bca620c785aaa030da5e9f8fa5dcaf7072521"
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
@@ -885,7 +885,7 @@
   },
   "i18n/es/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
-    "sha256": "05c1d4d643dbb236875d11d66db57fcf776f7fa72498ae6b1e8d620803f91ff7"
+    "sha256": "09b9f427bd3cb6648316f99dcb0bca620c785aaa030da5e9f8fa5dcaf7072521"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",

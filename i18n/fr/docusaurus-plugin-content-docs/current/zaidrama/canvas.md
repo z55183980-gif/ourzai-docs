@@ -60,7 +60,7 @@ Sélectionnez un nœud pour ouvrir son panneau de génération :
 | Écrire du texte | Quoi écrire |
 | Parole | Voix, vitesse |
 
-Une fois la génération terminée, les actions rapides sur le nœud vous permettent de continuer avec « Créer une vidéo », « Créer une image », « Ajouter une narration » ou « Plan suivant ».
+Une fois la génération terminée, les actions rapides sur le nœud vous permettent de continuer avec « Créer une vidéo », « Créer une image », « Voix off (Voiceover) » ou « Plan suivant ».
 
 Les nœuds image fournissent également des outils tels que décrire comme invite, recadrer, diviser, agrandir, restaurer, nouvel angle, saisir la première image / l’image actuelle / la dernière image d’une vidéo, et enregistrer dans la bibliothèque de ressources. Parmi ceux-ci, le recadrage, la division et l’agrandissement s’exécutent dans le navigateur et sont gratuits.
 
