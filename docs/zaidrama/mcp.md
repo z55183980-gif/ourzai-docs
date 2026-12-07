@@ -49,7 +49,16 @@ claude mcp add --transport http --scope user zaidrama "https://zaidrama.com/mcp/
 
 ## 4. 在 Codex 中接入 {#codex}
 
-可在 **设置 → 访问令牌** 下载内置插件包，或在 `.mcp.json` 中手动配置，并将环境变量 `ZAIDRAMA_MCP_API_KEY` 设为你的 `zdr-...` 令牌：
+将环境变量 `ZAIDRAMA_MCP_API_KEY` 设为你的 `zdr-...` 令牌后，可在 `~/.codex/config.toml`（Windows 为 `%USERPROFILE%\.codex\config.toml`）中添加全局 MCP 配置：
+
+```toml
+[mcp_servers.zaidrama]
+url = "https://zaidrama.com/mcp/"
+bearer_token_env_var = "ZAIDRAMA_MCP_API_KEY"
+tool_timeout_sec = 600
+```
+
+也可以在 **设置 → 访问令牌** 下载内置插件包，或在项目 `.mcp.json` 中手动配置：
 
 ```json
 {

@@ -49,7 +49,16 @@ claude mcp add --transport http --scope user zaidrama "https://zaidrama.com/mcp/
 
 ## 4. Kết nối từ Codex {#codex}
 
-Tải gói plugin cài sẵn từ **Settings -> Access Tokens**, hoặc cấu hình thủ công trong `.mcp.json` và đặt biến môi trường `ZAIDRAMA_MCP_API_KEY` bằng mã `zdr-...` của bạn:
+Đặt biến môi trường `ZAIDRAMA_MCP_API_KEY` bằng mã `zdr-...` của bạn, sau đó thêm ZaiDrama vào `~/.codex/config.toml` (`%USERPROFILE%\.codex\config.toml` trên Windows):
+
+```toml
+[mcp_servers.zaidrama]
+url = "https://zaidrama.com/mcp/"
+bearer_token_env_var = "ZAIDRAMA_MCP_API_KEY"
+tool_timeout_sec = 600
+```
+
+Hoặc tải gói plugin cài sẵn từ **Settings -> Access Tokens**, hay cấu hình thủ công trong `.mcp.json`:
 
 ```json
 {

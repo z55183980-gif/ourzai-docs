@@ -49,7 +49,16 @@ claude mcp add --transport http --scope user zaidrama "https://zaidrama.com/mcp/
 
 ## 4. Conexión desde Codex {#codex}
 
-Descarga el paquete preconfigurado en **Settings -> Access Tokens**, o configura `.mcp.json` manualmente y asigna tu token `zdr-...` a la variable de entorno `ZAIDRAMA_MCP_API_KEY`:
+Asigna tu token `zdr-...` a la variable de entorno `ZAIDRAMA_MCP_API_KEY` y añade ZaiDrama en `~/.codex/config.toml` (`%USERPROFILE%\.codex\config.toml` en Windows):
+
+```toml
+[mcp_servers.zaidrama]
+url = "https://zaidrama.com/mcp/"
+bearer_token_env_var = "ZAIDRAMA_MCP_API_KEY"
+tool_timeout_sec = 600
+```
+
+También puedes descargar el paquete preconfigurado en **Settings -> Access Tokens**, o configurar `.mcp.json` manualmente:
 
 ```json
 {
