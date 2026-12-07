@@ -68,6 +68,7 @@ CI 检查脚本测试、类型、Lint、格式、页面库存、模型文档、�
 | `docs/zaidrama/canvas.md`                       | 创意画布的定位、节点与生成、画布 Zai 与生成确认、历史版本与分享              | 项目生产流程和模型清单                   |
 | `docs/zaidrama/models.md`                       | ZaiDrama 内的模型用途、用户可选入口、能力类别、管理员配置层级                | 容易过期的价格承诺和具体模型矩阵         |
 | `docs/zaidrama/faq.md`                          | ZaiDrama 高频问题和短答案                                                    | 长篇教程                                 |
+| `docs/zaidrama/mcp.md`                          | ZaiDrama MCP 端点、个人访问令牌权限、Claude Code 与 Codex 接入和工具工作流   | 私有令牌明文和未对外承诺的内部接口       |
 
 ### 写作约定
 

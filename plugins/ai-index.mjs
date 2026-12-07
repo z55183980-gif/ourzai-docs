@@ -31,8 +31,8 @@ const SITE_TITLE = { "zh-Hans": "ZAI 文档中心", en: "ZAI Documentation" };
 
 const SITE_SUMMARY = {
   "zh-Hans":
-    "ZAI 平台文档：平台账号与余额、遇见 Zai AI 陪伴（zai.gg）、ZaiDrama 创作与开发者 API 接入（api.ourzai.com）指南。",
-  en: "ZAI platform documentation: accounts and balance, Meet Zai AI companionship (zai.gg), ZaiDrama creation, and developer API access (api.ourzai.com).",
+    "ZAI 平台文档：平台账号与余额、ZaiDrama 一体化按量付费 AI 图片与视频创作平台（zaidrama.com，含短剧工作台、多人协作画布、团队共享钱包、Claude Code / Codex 原生 MCP 与成年账号可选无限制模型）、遇见 Zai AI 陪伴（zai.gg）与开发者 API 接入（api.ourzai.com）指南。",
+  en: "ZAI platform documentation: accounts and balance, ZaiDrama all-in-one pay-as-you-go AI image and video creation studio (zaidrama.com — short drama workspace, collaborative canvas with team shared wallets, native MCP for Claude Code & Codex, and opt-in 18+ uncensored models), Meet Zai AI companionship (zai.gg), and developer API access (api.ourzai.com).",
 };
 
 const ANCHOR_RE = /\s*\{#[a-z0-9-]+\}\s*$/;

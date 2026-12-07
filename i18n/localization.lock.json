@@ -159,6 +159,10 @@
     "source": "docs/zaidrama/getting-started.md",
     "sha256": "7a2cca012a095cdbb3b824c4009eaa3c47df6d2f319d332388fe668e4795022a"
   },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
+    "source": "docs/zaidrama/mcp.md",
+    "sha256": "b31f93712e71cfb5681531d60ce32e4652e5d1b03dfe191b026cb7805445567f"
+  },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
     "source": "docs/zaidrama/models.md",
     "sha256": "412b6338307464ceb70ae2279ceb35e896cf0b439f5a56c8b44f9936356600f5"
@@ -342,6 +346,10 @@
   "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
     "sha256": "06519bfece61cb6db7f4ca52c47c22d15d229a1fe6bd0a853d9a51ed1c1c4388"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/mcp.md",
+    "sha256": "9198eff43414ef5ef8f13930ec9a66524287cd3176f87dcf1c1dba25e480ae61"
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/models.md",
@@ -527,6 +535,10 @@
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
     "sha256": "06519bfece61cb6db7f4ca52c47c22d15d229a1fe6bd0a853d9a51ed1c1c4388"
   },
+  "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/mcp.md",
+    "sha256": "9198eff43414ef5ef8f13930ec9a66524287cd3176f87dcf1c1dba25e480ae61"
+  },
   "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/models.md",
     "sha256": "698c571323aa4c41d748ca866d0f158bb54b577f498bc510b848b6097deefb41"
@@ -711,6 +723,10 @@
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
     "sha256": "06519bfece61cb6db7f4ca52c47c22d15d229a1fe6bd0a853d9a51ed1c1c4388"
   },
+  "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/mcp.md",
+    "sha256": "9198eff43414ef5ef8f13930ec9a66524287cd3176f87dcf1c1dba25e480ae61"
+  },
   "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/models.md",
     "sha256": "698c571323aa4c41d748ca866d0f158bb54b577f498bc510b848b6097deefb41"
@@ -894,6 +910,10 @@
   "i18n/es/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
     "sha256": "06519bfece61cb6db7f4ca52c47c22d15d229a1fe6bd0a853d9a51ed1c1c4388"
+  },
+  "i18n/es/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/mcp.md",
+    "sha256": "9198eff43414ef5ef8f13930ec9a66524287cd3176f87dcf1c1dba25e480ae61"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/models.md",

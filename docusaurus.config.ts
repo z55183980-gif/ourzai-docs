@@ -15,6 +15,24 @@ const config: Config = {
 
   headTags: [
     {
+      tagName: "link",
+      attributes: {
+        rel: "alternate",
+        type: "text/markdown",
+        href: "https://docs.ourzai.com/en/llms.txt",
+        title: "ZAI Documentation (llms.txt - English)",
+      },
+    },
+    {
+      tagName: "link",
+      attributes: {
+        rel: "alternate",
+        type: "text/markdown",
+        href: "https://docs.ourzai.com/llms.txt",
+        title: "ZAI Documentation (llms.txt)",
+      },
+    },
+    {
       tagName: "script",
       attributes: { id: "zaidrama-theme-bootstrap" },
       innerHTML: `try {
