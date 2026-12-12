@@ -105,7 +105,7 @@
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx": {
     "source": "docs/api/tools/key-tool.mdx",
-    "sha256": "bdb9880d166e276d68c054174beb769e902b59c213ec499167f8b01bbfff7616"
+    "sha256": "215e0d9b663b51db80121ae4f6e5142fe6306b0b7a3e87425ac4157f35c5820f"
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/tools.md": {
     "source": "docs/api/tools/tools.md",
@@ -293,7 +293,7 @@
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx",
-    "sha256": "d17fbc0cac7e1c837fb8ae44924ca286291333d882f657b4e0912cb85984b7fc"
+    "sha256": "4d5a1dd451255c1fc34e80d36218481997efff24308133d5f5e811910ca5a83f"
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/tools.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/tools.md",
@@ -481,7 +481,7 @@
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx",
-    "sha256": "d17fbc0cac7e1c837fb8ae44924ca286291333d882f657b4e0912cb85984b7fc"
+    "sha256": "4d5a1dd451255c1fc34e80d36218481997efff24308133d5f5e811910ca5a83f"
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/tools.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/tools.md",
@@ -669,7 +669,7 @@
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx",
-    "sha256": "d17fbc0cac7e1c837fb8ae44924ca286291333d882f657b4e0912cb85984b7fc"
+    "sha256": "4d5a1dd451255c1fc34e80d36218481997efff24308133d5f5e811910ca5a83f"
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/tools.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/tools.md",
@@ -857,7 +857,7 @@
   },
   "i18n/es/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx",
-    "sha256": "d17fbc0cac7e1c837fb8ae44924ca286291333d882f657b4e0912cb85984b7fc"
+    "sha256": "4d5a1dd451255c1fc34e80d36218481997efff24308133d5f5e811910ca5a83f"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/api/tools/tools.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/tools.md",
