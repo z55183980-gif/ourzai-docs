@@ -1,7 +1,7 @@
 ---
 id: canvas
 title: Creative Canvas
-description: "The ZaiDrama creative canvas: generating on nodes, Zai on the canvas, confirming before generation, version history, and sharing."
+description: "The ZaiDrama creative canvas: standalone and project canvases, generating on nodes, Zai on the canvas, real-time multiplayer collaboration, team workspaces, and sharing."
 sidebar_position: 3
 update_docs: engine-b
 ---
@@ -12,9 +12,9 @@ The Creative canvas is an infinite canvas where you can freely arrange ideas, re
 
 ## 1. How canvases relate to projects {#canvas-and-projects}
 
-- A canvas belongs to you personally and is not attached to any project; projects do not read canvas content either.
-- A canvas is not a second production pipeline: it has no script, batches, or final-cut delivery, and its generated results do not enter a project automatically.
-- The two connect through the **global Asset Library**: images on a canvas can be sent with "Save to asset library", and a project reuses them with "From Library" on its Asset Library page; the "Assets" tab in the canvas sidebar can also place Asset Library content onto the canvas.
+- **Both standalone and project-bound canvases**: You can create standalone canvases independent of any project to explore styles or build standalone shorts, or open a project-bound canvas under the project workbench's "Canvas" tab to collaborate alongside project assets and documents.
+- A canvas is not a replacement for the script-and-batch production pipeline: it centers on free-form node orchestration for ideation, concept validation, single-shot polishing, or standalone short videos.
+- Canvases and projects connect through the **global Asset Library**: images on a canvas can be sent with "Save to asset library", and a project reuses them with "From Library" on its Setup / Asset Library page; the "Assets" tab in the canvas sidebar can also place Asset Library content onto the canvas.
 
 Use a project when you need to shoot a complete story as a multi-episode short drama; use a canvas when you want to experiment freely with visuals first, or only make a few standalone videos.
 
@@ -94,6 +94,11 @@ When a generation will cost money, by default Zai first shows an approval bar st
 - Versions you create with "Save version" and name are not cleaned up automatically;
 - You can "Restore this version", or "Save as new canvas".
 
-## 7. Sharing {#share}
+## 7. Collaboration, Team Workspaces, and Sharing {#share}
 
-"Share" in the top bar can generate a **Read-only link**: anyone with the link can view this canvas without signing in, but cannot edit it. You can "Revoke link" at any time, and the link stops working immediately after it is revoked.
+Creative Canvas supports both **real-time multiplayer collaboration** and **public read-only sharing**, with independent permission controls:
+
+- **Real-time multiplayer collaboration & frame comments**: Multiple collaborators can edit nodes and connections simultaneously in real time and leave review comments on frames or nodes.
+- **Team workspaces & Team Shared Wallets**: Organize shared canvases inside a Team workspace with optional **Team Shared Wallets** and per-member **spending allowances** (or choose personal wallets per member). Personal Zai chats remain private.
+- **Role-based collab links & one-time invites**: Invite collaborators via role-based collaboration links (editor or viewer roles) or single-use one-time invites for tighter access control.
+- **Public read-only view links**: Generate a separate **Read-only link** from "Share" in the top bar so anyone with the link can view the canvas without signing in, without editing permissions. You can "Revoke link" at any time, and it stops working immediately.

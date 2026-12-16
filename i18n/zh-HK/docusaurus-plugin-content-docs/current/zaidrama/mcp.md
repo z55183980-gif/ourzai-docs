@@ -8,14 +8,14 @@ update_docs: engine-b
 
 # Claude Code 與 Codex 接入（MCP） {#mcp}
 
-ZaiDrama（[zaidrama.com](https://zaidrama.com/)）提供原生 **Streamable HTTP MCP** 端點（`https://zaidrama.com/mcp/`），讓 **Claude Code**、**Codex** 等外部 AI 助手直接調用按量付費的 AI 圖片生成、AI 影片生成、參考圖上傳以及結構化短劇／廣告片製作流程。完整即時工具規範見 [skill.md](https://zaidrama.com/skill.md)，產品概覽與即時按量報價見 [llms.txt](https://zaidrama.com/llms.txt)。
+ZaiDrama（[zaidrama.com](https://zaidrama.com/)）提供原生 **Streamable HTTP MCP** 端點（`https://zaidrama.com/mcp/`），讓 **Claude Code**、**Codex** 等外部 AI 助手直接調用按量付費的 AI 圖片生成、AI 影片生成、參考圖上載以及結構化短劇／廣告片製作流程。完整即時工具規範見 [skill.md](https://zaidrama.com/skill.md)，產品概覽與即時按量報價見 [llms.txt](https://zaidrama.com/llms.txt)。
 
 ## 1. 支援的能力 {#overview}
 
 透過 ZaiDrama MCP，AI 助手可以在同一美元餘額下完成以下任務，毋須月費訂閱：
 
 - **獨立生成圖片與影片**：按需估價（`zai_media_quote`）、調用主流模型生成圖片或影片（`zai_media_generate`）、等待完成並取得預覽與下載連結；
-- **參考圖驅動生成**：上傳本機參考圖片後用於圖生圖、圖生影片或多參考圖生影片；
+- **參考圖驅動生成**：上載本機參考圖片後用於圖生圖、圖生影片或多參考圖生影片；
 - **結構化短劇與商業片工作流**：建立項目、寫入小說／劇本源文、起草角色世界觀與分鏡（`zai_film_draft`）、取得開拍報價並在確認後啟動成片生產（`zai_production_start`）。
 
 ## 2. 建立個人訪問令牌與權限範圍 {#access-tokens}
@@ -34,7 +34,7 @@ Authorization: Bearer zdr-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 | `projects:read` | 列出項目、讀取源文、創作簡報、Film IR 與生產進度 | 否 |
 | `projects:write` | 建立項目、寫入源文、更新簡報、提交修訂並起草劇本／分鏡（`zai_film_draft`） | 是 |
 | `media:read` | 查詢獨立生成圖片／影片報價（`zai_media_quote`）、等待結果與取得預覽連結 | 否 |
-| `media:upload` | 上傳本機參考圖片至 `POST https://zaidrama.com/api/v1/creative-canvases/media` | 否 |
+| `media:upload` | 上載本機參考圖片至 `POST https://zaidrama.com/api/v1/creative-canvases/media` | 否 |
 | `media:generate` | 生成獨立圖片或影片（`zai_media_generate`）並取消排隊任務 | 是 |
 | `projects:produce` | 用戶確認報價後啟動、暫停或恢復成片生產（`zai_production_start`） | 是 |
 
@@ -76,12 +76,12 @@ tool_timeout_sec = 600
 
 所有寫入操作與計費調用都需要傳入調用方產生的冪等鍵 `client_request_id`，逾時重試時重複使用同一鍵以避免重複扣費：
 
-1. **連線與賬戶自檢**：先調用 `zai_connection` 與 `zai_account` 檢查令牌權限、美元餘額與目前可用模型。
+1. **連線與帳戶自檢**：先調用 `zai_connection` 與 `zai_account` 檢查令牌權限、美元餘額與目前可用模型。
 2. **獨立媒體生成**：先調用 `zai_media_quote` 確認費用，再調用 `zai_media_generate` 生成圖片或影片，透過 `zai_media_wait` 與 `zai_media_preview` 取得結果。
 3. **整片／短劇生產**：依序調用 `zai_project_create` → `zai_source_write` → `zai_film_draft` → `zai_production_status`（`quote=true`），經用戶明確確認報價後調用 `zai_production_start`。
 
 ## 6. 計費、團隊協作與模型邊界 {#billing-and-models}
 
-- **按量計費**：所有 MCP 生成圖片、影片與起草均從賬戶美元餘額按實際用量扣費，毋須月費訂閱，詳見[模型與能力](./models.md)。
-- **可選無限制模型**：預設使用主流模型；已認證的 18+ 成年賬戶可在賬戶設定中主動開啟無限制（Uncensored）圖片與影片模型，並在調用前查看明確報價與確認提示。
+- **按量計費**：所有 MCP 生成圖片、影片與起草均從帳戶美元餘額按實際用量扣費，毋須月費訂閱，詳見[模型與能力](./models.md)。
+- **可選無限制模型**：預設使用標準模型；已認證的 18+ 成年帳戶可在帳戶設定中主動開啟無限制（Uncensored）圖片與影片模型，並在項目或畫布中選擇策略（`off` / `on_demand` / `prefer_uncensored`），調用前均會查看明確報價與確認提示。
 - **團隊協作與創作工作台**：網頁端與桌面端同時提供多人即時協作[創意畫布](./canvas.md)（支援團隊邀請連結、共享錢包與成員消費額度）以及完整[創作流程](./workflows.md)。

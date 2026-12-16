@@ -10,7 +10,7 @@ update_docs: engine-b
 
 This page explains how to choose models, understand their capabilities, and resolve generation issues in ZaiDrama. To call platform models directly from your own application, see [API Quick Start](../api/quickstart.md).
 
-You don't need third-party API keys to create in ZaiDrama. ZaiDrama selects models **by purpose** for every call, and Where a model selector is available, you can choose from the models the platform offers.
+You don't need third-party API keys to create in ZaiDrama. ZaiDrama selects models **by purpose** for every call, and where a model selector is available, you can choose from the models the platform offers.
 
 ## 1. Selecting Models by Purpose {#model-usages}
 
@@ -35,9 +35,9 @@ When you use the default selection, the platform chooses the currently available
 
 | Location | What you can choose |
 | --- | --- |
-| Project Info → Episode Parameters → Auto Mode | No model selection; choose only "Video Quality" (Fast / Standard / High Quality) and aspect ratio. The platform picks models by quality tier |
-| Project Info → Episode Parameters → Pro Mode | Choose models and resolutions separately for image-to-video, reference-to-video, text-to-image, and image-to-image; defaults to "Follow global route" |
-| Project Settings → Narration Voiceover | Default narration model, narration voice, and speech rate |
+| Project settings → Episode Parameters → Auto Mode | No model selection; choose only "Video Quality" (Fast / Standard / High Quality) and aspect ratio. The platform picks models by quality tier |
+| Project settings → Episode Parameters → Pro Mode | Choose models and resolutions separately for image-to-video, reference-to-video, text-to-image, and image-to-image; defaults to "Follow global route" |
+| Project settings → Narration Voiceover | Default narration model, narration voice, and speech rate |
 | Creative Canvas → Node generation panel | The model used for this generation |
 
 - Dropdown menus show the models currently available for that purpose.
@@ -59,13 +59,25 @@ The platform declares capabilities per specific model, rather than inferring the
 
 Requests that exceed a model's declared capabilities (for example, passing an end frame to a model that doesn't support end frames) are explicitly rejected before submission, and are never silently swapped for a model you didn't choose.
 
-## 4. Fees and Credits {#credits-and-usage}
+## 4. Uncensored Models and Content Policies {#uncensored-models}
+
+Standard models are used by default. Verified adult (18+) accounts can optionally opt in to **uncensored image and video models** in account settings, and set a per-project or per-canvas uncensored policy:
+
+| Policy | UI label | Behavior |
+| --- | --- | --- |
+| `off` | Standard | Use standard models only (default) |
+| `on_demand` | On demand | Prefer standard models; switch to an uncensored model only when a request falls outside standard model boundaries |
+| `prefer_uncensored` | Always | Prefer uncensored image and video models for generation |
+
+Regardless of policy, billable generations always show explicit cost quotes and confirmation prompts before running.
+
+## 5. Fees and Credits {#credits-and-usage}
 
 Users should refer to the available balance and balance details in "Billing & Balance" under the account menu. The platform records the purpose, model, status, and cost (in USD) of each generation; each generation is charged as "rate × usage," precise to $0.0001 with a minimum of $0.0001. Charging results are reflected in the balance details.
 
 If you encounter insufficient balance or abnormal charges, note the project name and time the issue occurred, then contact online support via "Help & Feedback." Do not repeatedly click generate or attempt to bypass credit checks.
 
-## 5. Troubleshooting {#troubleshooting}
+## 6. Troubleshooting {#troubleshooting}
 
 ### User Side {#user-troubleshooting}
 

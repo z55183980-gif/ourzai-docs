@@ -83,5 +83,5 @@ Tous les appels d'écriture et les opérations facturables exigent une clé d'id
 ## 6. Facturation, collaboration d'équipe et modèles {#billing-and-models}
 
 - **Paiement à l'usage** : tous les appels MCP sont débités à l'usage sur votre solde USD, sans abonnement obligatoire. Voir [Modèles et capacités](./models.md).
-- **Modèles sans restriction optionnels** : les modèles standards sont actifs par défaut. Les comptes adultes vérifiés (18+) peuvent activer en option les modèles d'image et de vidéo sans restriction (Uncensored) avec contrôle explicite et devis préalable.
+- **Modèles sans restriction optionnels** : les modèles standards sont actifs par défaut. Les comptes adultes vérifiés (18+) peuvent activer en option les modèles d'image et de vidéo sans restriction (Uncensored) et choisir une politique par projet ou par canevas (`off`, `on_demand` ou `prefer_uncensored`), avec devis préalable et confirmation explicite.
 - **Collaboration d'équipe et studio** : les applications web et bureau incluent également le [Creative Canvas](./canvas.md) collaboratif en temps réel (liens d'invitation par rôle, portefeuille partagé d'équipe et plafonds par membre) ainsi que les [Workflows créatifs](./workflows.md).

@@ -83,5 +83,5 @@ Todas las operaciones de escritura o con costo requieren una clave de idempotenc
 ## 6. Facturación, colaboración en equipo y límites de modelos {#billing-and-models}
 
 - **Pago por uso**: todas las llamadas MCP de imagen, video y redacción se descuentan de tu saldo en USD según el uso real, sin suscripción obligatoria. Consulta [Modelos y capacidades](./models.md).
-- **Modelos sin restricciones opcionales**: los modelos principales se usan por defecto. Las cuentas adultas verificadas (18+) pueden habilitar opcionalmente modelos de imagen y video sin restricciones (Uncensored) desde la configuración, con políticas explícitas y cotización previa.
+- **Modelos sin restricciones opcionales**: los modelos estándar se usan por defecto. Las cuentas adultas verificadas (18+) pueden habilitar opcionalmente modelos de imagen y video sin restricciones (Uncensored) desde la configuración y elegir una política por proyecto o por lienzo (`off`, `on_demand` o `prefer_uncensored`), con cotización previa y confirmación explícita.
 - **Colaboración en equipo y estudio**: en las aplicaciones web y de escritorio, ZaiDrama también incluye [Creative Canvas](./canvas.md) colaborativo en tiempo real (enlaces de invitación por rol, saldo compartido del equipo y límites por miembro) junto con los [Flujos creativos](./workflows.md).

@@ -14,15 +14,15 @@ Bạn đóng vai trò đạo diễn và mô tả kết quả mong muốn. Zai gi
 
 ```mermaid
 flowchart TD
-    A["Idea / novel / screenplay / product"] --> B["Creative brief"]
-    B --> C["World model"]
-    C --> D["Production blueprint (segments)"]
-    D --> E["Production confirmation"]
-    E --> F["Batch-by-batch production: script → character sheets → storyboards → video"]
-    F --> G["Automatic checks"]
-    G -->|Issues found| H["Local repair / reshoot"]
+    A["Ý tưởng / tiểu thuyết / kịch bản / sản phẩm"] --> B["Bản tóm tắt sáng tạo"]
+    B --> C["Mô hình thế giới"]
+    C --> D["Bản thiết kế sản xuất (phân đoạn)"]
+    D --> E["Xác nhận khởi quay"]
+    E --> F["Sản xuất theo từng lô: kịch bản → bảng nhân vật → bảng phân cảnh → video"]
+    F --> G["Kiểm tra tự động"]
+    G -->|Phát hiện vấn đề| H["Sửa cục bộ / quay lại"]
     H --> G
-    G --> I["Episode cutting and final delivery"]
+    G --> I["Cắt tập và bàn giao bản hoàn chỉnh"]
 ```
 
 - Một dự án có một cuộc trò chuyện Zai duy nhất chạy từ khi thảo luận kế hoạch cho đến bản cắt cuối cùng. Không có trợ lý "giai đoạn sáng tạo" và "giai đoạn sản xuất" riêng biệt.
@@ -129,9 +129,9 @@ Phù hợp với các phân đoạn trưng bày sản phẩm và các phân đo�
 ## 6. Âm thanh {#voice-and-audio}
 
 - **Lời thoại**: giọng nói được tạo trực tiếp bởi mô hình video.
-- **Lời dẫn**: một dự án có một phương thức truyền tải lời dẫn thống nhất, bạn chọn trong Tham số Tập dưới mục "Thông tin dự án":
+- **Lời dẫn**: một dự án có một phương thức truyền tải lời dẫn thống nhất, bạn chọn trong Tham số Tập dưới mục "Cài đặt dự án":
   - **Lồng tiếng hậu kỳ** (mặc định): bản cắt cuối cùng không chứa giọng lời dẫn, và bạn tự ghi âm lồng tiếng sau khi xuất;
-  - **Giọng TTS**: nền tảng tổng hợp giọng lồng tiếng cho các phân đoạn lời dẫn; bạn có thể chọn mô hình giọng lời dẫn, giọng đọc và tốc độ trong cài đặt dự án.
+  - **Giọng TTS**: nền tảng tổng hợp giọng lồng tiếng cho các phân đoạn lời dẫn; bạn có thể chọn mô hình giọng lời dẫn, giọng đọc và tốc độ ngay trong "Cài đặt dự án".
 - TTS chỉ áp dụng cho các phân đoạn có văn bản lời dẫn; khi một lô toàn là lời thoại, tùy chọn TTS sẽ không xuất hiện.
 - Nền tảng không tạo nhạc nền.
 
@@ -149,7 +149,7 @@ Bạn có thể bắt đầu chỉ với một phần công việc, ví dụ "qu
 - **Phân đoạn** là đơn vị sản xuất nhỏ nhất trong một lô.
 - **Tập** là đơn vị bàn giao: nền tảng cắt mỗi tập từ chuỗi phân đoạn theo thời lượng mục tiêu, kết thúc ở điểm kết tập khi có thể; một tập chỉ được lắp ráp khi tất cả các phân đoạn của nó đã sẵn sàng, và các ranh giới tập đã phát hành sẽ bị đóng băng.
 
-Trang "Tổng quan" của không gian làm việc hiển thị tiến độ trên năm trạm — "Kế hoạch và kịch bản / Hồ sơ tham chiếu / Bảng phân cảnh / Video / Bản cắt cuối" — và trang "Lô" cho phép bạn xem trước, xem lại và chỉnh sửa từng lô.
+Tab "Tổng quan" của không gian làm việc hiển thị tiến độ trên năm trạm — "Kế hoạch và kịch bản / Hồ sơ tham chiếu / Bảng phân cảnh / Video / Bản cắt cuối" — và các trang "Bảng phân cảnh" / lô cho phép bạn xem trước, xem lại và chỉnh sửa từng lô.
 
 ## 8. Trạng thái tạo phẩm {#artifact-currency}
 

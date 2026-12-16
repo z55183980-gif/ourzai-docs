@@ -23,7 +23,7 @@ Este artículo cubre las preguntas más comunes sobre cuentas, producción y des
 
 En la página de inicio, haz clic en «Comenzar a crear», regístrate o inicia sesión con una cuenta unificada de la plataforma y entra en la página principal. Escribe en el cuadro de entrada qué vídeo quieres hacer o adjunta una novela, un guion e imágenes de referencia. Al enviar el primer mensaje se crea un proyecto y accedes a su página. Este paso no genera ningún cargo.
 
-Para usar la aplicación web en su propia ventana, selecciona **Get the app** en la página de inicio. Confirma la instalación en el navegador o sigue los pasos manuales que aparezcan. Después, selecciona **Open app** para abrirla. Si no se abre, elige **Install again** en el cuadro de diálogo.
+Además de la aplicación web, ZaiDrama ofrece aplicaciones nativas para **macOS (Universal DMG)**, **Windows (64 bits)** y **Android (APK)**, disponibles para descargar desde la página de inicio o en **Ajustes** dentro de la aplicación. La aplicación para **iOS** llegará próximamente (en revisión en App Store).
 
 ### ¿Cómo inicio sesión? ¿Qué hago si olvido mi contraseña? {#default-login}
 
@@ -48,7 +48,7 @@ El sitio web se actualiza automáticamente; los usuarios no necesitan instalar p
 
 ### ¿Dónde se almacenan los proyectos? ¿Cómo hago copias de seguridad? {#where-is-data}
 
-Los proyectos, los recursos y los resultados de generación se almacenan en la plataforma. Recomendamos descargar el contenido que quieras conservar a largo plazo. Puedes descargar en cualquier momento los vídeos terminados, los paquetes editables y el audio de narración, pero la plataforma no ofrece exportación ZIP a nivel de proyecto. Los datos de cuenta y saldo no se incluyen en ninguna descarga.
+Los proyectos, los recursos y los resultados de generación se almacenan en la plataforma. Recomendamos descargar el contenido que quieras conservar a largo plazo. Puedes usar **«Exportar paquete del proyecto»** en «Ajustes del proyecto» para descargar un archivo ZIP con los recursos, lienzos y documentos del proyecto, además de descargar vídeos terminados, paquetes editables por episodio y audio de narración en cualquier momento. Los datos de cuenta y saldo no se incluyen en ninguna descarga.
 
 ### ¿Qué hago si el almacenamiento está lleno? {#storage-full}
 
@@ -89,14 +89,14 @@ Primero actualiza la página. Zai se reconecta automáticamente si se pierde la 
 
 ### ¿Qué modelos admite ZaiDrama? ¿Puedo elegirlos yo? {#supported-providers}
 
-La plataforma selecciona los modelos para cada invocación en función de la tarea (texto a imagen, imagen a vídeo, referencia a vídeo, narración, etc.). El rango disponible se muestra en la página del producto. Puedes elegir entre los candidatos disponibles de la plataforma en los parámetros del episodio (Modo Pro) dentro de «Información del proyecto», en la voz en off de narración de los ajustes del proyecto y en el panel de generación del lienzo creativo. El modelo de conversación de Zai no se puede seleccionar. Consulta [Modelos y capacidades](./models.md).
+La plataforma selecciona los modelos para cada invocación en función de la tarea (texto a imagen, imagen a vídeo, referencia a vídeo, narración, etc.). El rango disponible se muestra en la página del producto. Puedes elegir entre los candidatos disponibles de la plataforma en los parámetros del episodio (Modo Pro) y en la voz en off de narración dentro de «Ajustes del proyecto», así como en el panel de generación del lienzo creativo. El modelo de conversación de Zai no se puede seleccionar. Consulta [Modelos y capacidades](./models.md).
 
 ### ¿Puedo usar mi propio proveedor de modelos en ZaiDrama? {#custom-provider-setup}
 
 No. ZaiDrama proporciona modelos listos para usar y no admite añadir tus propios proveedores de modelos.
 
 - Para llamar a los modelos de la plataforma desde tu propio programa: crea una clave API en la consola de desarrollador y configura base_url como `https://api.ourzai.com/v1`. Consulta la [Guía rápida de la API](../api/quickstart.md).
-- La opción «Ajustes → Tokens de API» de ZaiDrama crea tokens para que herramientas externas accedan a ZaiDrama en sí, lo que es diferente de las claves API de la consola de desarrollador.
+- La opción «Ajustes → Tokens de acceso» de ZaiDrama crea tokens para que herramientas externas y clientes MCP accedan a ZaiDrama en sí, lo que es diferente de las claves API de la consola de desarrollador.
 
 ### ¿Qué debo hacer si falla una generación? {#auth-rate-limit-timeout}
 
@@ -120,14 +120,14 @@ Los PDF escaneados no tienen texto extraíble y requieren OCR previo. Convierte 
 ### ¿Dónde puedo consultar el avance de la producción? {#production-progress}
 
 - La etiqueta de estado en el centro de la barra superior, como «Produciendo · Guiones gráficos 8/11» o «Necesita tu decisión».
-- El progreso de cinco etapas, «Necesita tu decisión» y «Últimos resultados» en el tablero Kanban del espacio de trabajo.
+- El progreso de cinco etapas, «Necesita tu decisión» y «Últimos resultados» en la pestaña «Resumen» del espacio de trabajo.
 - La página de Lotes para previsualizar lote por lote. Cada segmento muestra el prompt enviado al modelo de vídeo y el motivo del fallo, si lo hay.
 
 ### ¿Por qué se ha estancado la producción? {#stage-blocked}
 
 Motivos habituales:
 
-- Un paso está esperando tu confirmación (el Kanban muestra «Un paso necesita tu confirmación», con la tarjeta de confirmación encima del cuadro de diálogo).
+- Un paso está esperando tu confirmación (Resumen muestra «Un paso necesita tu confirmación», con la tarjeta de confirmación encima del cuadro de diálogo).
 - Un personaje tiene varios atuendos, pero en algunos segmentos aún no se ha seleccionado ninguno.
 - Algunos segmentos de una etapa han fallado y necesitas decidir si reintentar o revisar.
 - El alcance de rodaje actual está completo; para continuar con más, avisa a Zai.
@@ -169,18 +169,18 @@ Las imágenes de diseño de escena se generan con instrucciones para excluir per
 ### ¿Admite ZaiDrama voces en off? {#voice-over-support}
 
 - Los **diálogos** los pronuncia directamente el modelo de vídeo.
-- La **narración** se elige en los parámetros del episodio, dentro de «Información del proyecto»: doblaje en posproducción (predeterminado, el vídeo final excluye la voz de narración) o doblaje TTS (narración sintetizada por la plataforma). El modelo de doblaje, la voz y la velocidad se ajustan en los ajustes del proyecto, en «Voz en off de narración».
+- La **narración** se elige en los parámetros del episodio, dentro de «Ajustes del proyecto»: doblaje en posproducción (predeterminado, el vídeo final excluye la voz de narración) o doblaje TTS (narración sintetizada por la plataforma). El modelo de doblaje, la voz y la velocidad también se ajustan en «Ajustes del proyecto», en «Voz en off de narración».
 - El reproductor del segmento de narración permite alternar entre «Vídeo original» y «Superposición TTS».
 
 ### ¿Puedo ajustar el estilo de los subtítulos? {#subtitle-style}
 
-Sí. En «Información del proyecto → Estilo de subtítulos», ajusta el tamaño de fuente, la posición vertical, el color y la fuente. La vista previa muestra exactamente lo que se grabará en el vídeo final, con efecto a partir de la siguiente composición.
+Sí. En «Ajustes del proyecto → Estilo de subtítulos», ajusta el tamaño de fuente, la posición vertical, el color y la fuente. La vista previa muestra exactamente lo que se grabará en el vídeo final, con efecto a partir de la siguiente composición.
 
 ## Lienzo creativo {#creative-canvas}
 
 ### ¿Qué es el Lienzo creativo? ¿En qué se diferencia de los proyectos? {#canvas-vs-project}
 
-El Lienzo creativo es tu lienzo personal de forma libre donde colocas texto, imágenes, vídeo y audio como nodos y generas directamente sobre ellos. No está vinculado a un proyecto y no tiene guion, lotes ni entrega de vídeo final. Usa los proyectos para rodar un drama completo de varios episodios; usa el lienzo para experimentar libremente con visuales o crear segmentos de vídeo independientes. Ambos comparten recursos a través de la biblioteca global. Consulta [Lienzo creativo](./canvas.md).
+El Lienzo creativo es un lienzo infinito basado en nodos donde colocas texto, imágenes, vídeo y audio y generas directamente sobre los nodos. Admite tanto lienzos independientes como lienzos vinculados a proyectos (desde la pestaña «Lienzo» del banco de trabajo), junto con colaboración multijugador en tiempo real y espacios de equipo. Usa los proyectos para rodar un drama completo de varios episodios y combínalos con el lienzo para explorar visuales, crear cortos independientes o colaborar en tiempo real. Ambos comparten recursos a través de la biblioteca global. Consulta [Lienzo creativo](./canvas.md).
 
 ### ¿Gastará Zai dinero directamente en el lienzo? {#canvas-approval}
 
@@ -188,7 +188,8 @@ No por defecto: cuando Zai está a punto de gastar dinero en una generación, ap
 
 ### ¿Puedo compartir o hacer una copia de seguridad del lienzo? {#canvas-share-export}
 
-- «Compartir» genera un enlace de solo lectura que otros pueden ver sin iniciar sesión. Puedes revocarlo en cualquier momento.
+- Admite colaboración multijugador en tiempo real y espacios de equipo, incluidos enlaces de invitación por rol, invitaciones de un solo uso y comentarios por fotograma.
+- «Compartir» también genera un enlace público independiente de solo lectura que otros pueden ver sin iniciar sesión; puedes revocarlo en cualquier momento.
 - El lienzo puede exportarse como zip e importarse desde un zip.
 - El «Historial de versiones» te permite previsualizar, nombrar, restaurar instantáneas o guardarlas como un lienzo nuevo.
 
@@ -200,11 +201,10 @@ La insignia de saldo en la barra superior muestra tu saldo actual en USD; haz cl
 
 ### ¿Qué puedo descargar? {#project-zip-vs-full-backup}
 
+- **Paquete del proyecto (ZIP)**: haz clic en **«Exportar paquete del proyecto»** en «Ajustes del proyecto» para descargar un archivo ZIP con los recursos, lienzos y documentos del proyecto.
 - **Vídeo final**: página de Lotes → vista «Revisar» → «Vídeo del episodio» → «Descargar» para ese episodio.
 - **Paquete editable**: «Descargar paquete editable» en el reproductor del segmento de vídeo. Es un zip que contiene el vídeo, el audio de narración, los subtítulos (`.vtt` / `.srt`) y un archivo de descripción para seguir editando en otro software.
 - **Audio de narración**: «Descargar audio» en el historial de versiones de la narración.
-
-La plataforma no ofrece exportación ZIP de un proyecto completo.
 
 ### ¿Por qué faltan segmentos en el paquete editable? {#project-export-missing-clips}
 
@@ -212,7 +212,7 @@ El paquete editable solo incluye el contenido generado correctamente. Para los s
 
 ### ¿Hay una aplicación móvil? {#mobile-app-support}
 
-ZaiDrama es una aplicación web y actualmente no tiene aplicación nativa independiente para iOS o Android. Los teléfonos pueden acceder mediante el navegador, pero revisar lotes y editar el lienzo es mejor hacerlo en un ordenador.
+ZaiDrama está disponible en la web y como aplicaciones nativas: **macOS (Universal DMG)**, **Windows (64 bits)** y **Android (APK)** ya están disponibles para descargar desde la página de inicio o en Ajustes de la aplicación, mientras que **iOS** llegará próximamente (en revisión en App Store). También puedes acceder desde el navegador móvil, aunque revisar lotes y editar lienzos grandes resulta más cómodo en escritorio.
 
 ### ¿Puedo usarla comercialmente o crear sobre ella? {#commercial-use}
 

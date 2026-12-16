@@ -66,7 +66,10 @@ export function checkLocales(root = website, { record = false } = {}) {
         if (value(a) !== value(b)) problems.push(`${locale}/${file}: ${key} differs`);
       }
       if (locale !== "en") {
-        const blocks = (text) => text.match(/^```[^\n]*\n[\s\S]*?^```/gm) ?? [];
+        // Mermaid diagrams contain localized labels and are translated per locale,
+        // while executable code examples must match their source verbatim.
+        const blocks = (text) =>
+          (text.match(/^```[^\n]*\n[\s\S]*?^```/gm) ?? []).filter((block) => !/^```mermaid\b/i.test(block));
         if (!same(blocks(a), blocks(b))) problems.push(`${locale}/${file}: executable examples differ`);
         const routes = (text) =>
           [...text.matchAll(/\]\(([^\s)]+)(?:\s+[^)]*)?\)|\bto="([^"]+)"/g)]

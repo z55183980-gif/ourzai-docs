@@ -1,7 +1,7 @@
 ---
 id: canvas
 title: "Không gian sáng tạo"
-description: "Khung sáng tạo ZaiDrama: tạo nội dung trên các nút, Zai trên khung, xác nhận trước khi tạo, lịch sử phiên bản và chia sẻ."
+description: "Không gian sáng tạo ZaiDrama: khung độc lập và khung dự án, tạo nội dung trên các nút, Zai trên khung, cộng tác nhiều người thời gian thực, không gian nhóm và chia sẻ."
 sidebar_position: 3
 update_docs: engine-b
 ---
@@ -12,9 +12,9 @@ Không gian sáng tạo là một khung vẽ vô hạn, nơi bạn có thể t�
 
 ## 1. Mối liên hệ giữa khung và dự án {#canvas-and-projects}
 
-- Khung thuộc về cá nhân bạn và không gắn với bất kỳ dự án nào; các dự án cũng không đọc nội dung trên khung.
-- Khung không phải là một quy trình sản xuất thứ hai: khung không có kịch bản, không có lô hàng loạt, không có bàn giao bản cắt cuối cùng, và kết quả tạo ra trên khung không tự động đưa vào dự án.
-- Hai nơi này kết nối qua **Thư viện Tài nguyên toàn cục**: hình ảnh trên khung có thể được gửi bằng "Lưu vào thư viện tài nguyên", và dự án có thể dùng lại chúng bằng "Từ Thư viện" trên trang Thư viện Tài nguyên của dự án; tab "Tài nguyên" trong thanh bên của khung cũng có thể đặt nội dung từ Thư viện Tài nguyên lên khung.
+- **Hỗ trợ cả khung độc lập lẫn khung gắn với dự án**: bạn có thể tạo các khung độc lập không thuộc dự án nào để thử nghiệm phong cách hoặc làm video ngắn riêng lẻ, hoặc mở khung gắn với dự án trong tab "Canvas" của bàn làm việc dự án để cộng tác cùng tài nguyên và tài liệu của dự án.
+- Khung không thay thế quy trình sản xuất theo kịch bản và lô: khung tập trung vào việc sắp xếp nút tự do để lên ý tưởng, kiểm chứng concept, trau chuốt từng cảnh quay hoặc tạo video ngắn độc lập.
+- Hai nơi này kết nối qua **Thư viện Tài nguyên toàn cục**: hình ảnh trên khung có thể được gửi bằng "Lưu vào thư viện tài nguyên", và dự án có thể dùng lại chúng bằng "Từ Thư viện" trên trang Thiết lập / Thư viện Tài nguyên của dự án; tab "Tài nguyên" trong thanh bên của khung cũng có thể đặt nội dung từ Thư viện Tài nguyên lên khung.
 
 Hãy dùng dự án khi bạn cần quay một câu chuyện hoàn chỉnh dưới dạng phim ngắn nhiều tập; hãy dùng khung khi bạn muốn thử nghiệm hình ảnh một cách tự do trước, hoặc chỉ làm một vài video độc lập.
 
@@ -94,6 +94,11 @@ Khi một lượt tạo sẽ tốn phí, theo mặc định Zai trước tiên h
 - Các phiên bản bạn tạo bằng "Lưu phiên bản" và đặt tên không bị tự động dọn dẹp;
 - Bạn có thể "Khôi phục phiên bản này", hoặc "Lưu thành khung mới".
 
-## 7. Chia sẻ {#share}
+## 7. Cộng tác, không gian nhóm và chia sẻ {#share}
 
-"Chia sẻ" trên thanh trên cùng có thể tạo một **Liên kết chỉ đọc**: bất kỳ ai có liên kết đều có thể xem khung này mà không cần đăng nhập, nhưng không thể chỉnh sửa. Bạn có thể "Thu hồi liên kết" bất cứ lúc nào, và liên kết sẽ ngừng hoạt động ngay sau khi bị thu hồi.
+Không gian sáng tạo hỗ trợ đồng thời **cộng tác nhiều người thời gian thực** và **chia sẻ công khai chỉ đọc** với các quyền kiểm soát tách biệt:
+
+- **Cộng tác thời gian thực và bình luận theo khung hình**: nhiều cộng tác viên có thể cùng lúc chỉnh sửa nút và kết nối theo thời gian thực, đồng thời để lại bình luận nhận xét trên khung hình hoặc nút.
+- **Không gian nhóm và Ví dùng chung của nhóm**: quản lý tập trung các khung dùng chung trong không gian nhóm, với tùy chọn **Ví dùng chung của nhóm** và **hạn mức chi tiêu** cho từng thành viên (hoặc để từng thành viên thanh toán bằng ví cá nhân). Các cuộc trò chuyện cá nhân với Zai vẫn giữ riêng tư.
+- **Liên kết cộng tác theo vai trò và lời mời dùng một lần**: mời cộng tác viên bằng liên kết theo vai trò (người chỉnh sửa hoặc người xem) hoặc lời mời dùng một lần để kiểm soát truy cập chặt chẽ hơn.
+- **Liên kết công khai chỉ đọc**: tạo riêng một **Liên kết chỉ đọc** từ nút "Chia sẻ" trên thanh trên cùng để bất kỳ ai có liên kết đều có thể xem khung mà không cần đăng nhập và không thể chỉnh sửa. Bạn có thể "Thu hồi liên kết" bất cứ lúc nào và liên kết sẽ hết hiệu lực ngay lập tức.

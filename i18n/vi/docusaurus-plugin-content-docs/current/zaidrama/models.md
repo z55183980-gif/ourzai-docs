@@ -35,8 +35,8 @@ Khi bạn dùng lựa chọn mặc định, nền tảng sẽ chọn mô hình h
 
 | Vị trí | Những gì bạn có thể chọn |
 | --- | --- |
-| Thông tin dự án → Tham số tập → Chế độ tự động | Không chọn mô hình; chỉ chọn "Chất lượng video" (Nhanh / Tiêu chuẩn / Chất lượng cao) và tỷ lệ khung hình. Nền tảng chọn mô hình theo mức chất lượng |
-| Thông tin dự án → Tham số tập → Chế độ chuyên nghiệp | Chọn mô hình và độ phân giải riêng cho hình ảnh thành video, tham chiếu thành video, văn bản thành hình ảnh và hình ảnh thành hình ảnh; mặc định là "Tuân theo định tuyến toàn cục" |
+| Cài đặt dự án → Tham số tập → Chế độ tự động | Không chọn mô hình; chỉ chọn "Chất lượng video" (Nhanh / Tiêu chuẩn / Chất lượng cao) và tỷ lệ khung hình. Nền tảng chọn mô hình theo mức chất lượng |
+| Cài đặt dự án → Tham số tập → Chế độ chuyên nghiệp | Chọn mô hình và độ phân giải riêng cho hình ảnh thành video, tham chiếu thành video, văn bản thành hình ảnh và hình ảnh thành hình ảnh; mặc định là "Tuân theo định tuyến toàn cục" |
 | Cài đặt dự án → Lồng tiếng tường thuật | Mô hình tường thuật mặc định, giọng tường thuật và tốc độ nói |
 | Canvas sáng tạo → Bảng tạo nút | Mô hình được dùng cho lượt tạo này |
 
@@ -59,13 +59,25 @@ Nền tảng khai báo khả năng theo từng mô hình cụ thể, thay vì su
 
 Các yêu cầu vượt quá khả năng đã khai báo của mô hình (ví dụ: truyền khung hình cuối cho một mô hình không hỗ trợ khung hình cuối) sẽ bị từ chối rõ ràng trước khi gửi và không bao giờ bị âm thầm thay thế bằng một mô hình mà bạn không chọn.
 
-## 4. Phí và tín dụng {#credits-and-usage}
+## 4. Mô hình không giới hạn và chính sách nội dung {#uncensored-models}
+
+Mặc định nền tảng sử dụng các mô hình tiêu chuẩn. Tài khoản người lớn đã xác minh (18+) có thể tự nguyện bật **mô hình ảnh và video không giới hạn (Uncensored)** trong cài đặt tài khoản, sau đó thiết lập chính sách riêng cho từng dự án hoặc từng canvas:
+
+| Chính sách | Nhãn giao diện | Hành vi |
+| --- | --- | --- |
+| `off` | Tiêu chuẩn | Chỉ sử dụng các mô hình tiêu chuẩn (mặc định) |
+| `on_demand` | Theo nhu cầu | Ưu tiên mô hình tiêu chuẩn; chỉ chuyển sang mô hình không giới hạn khi yêu cầu vượt ra ngoài giới hạn của mô hình tiêu chuẩn |
+| `prefer_uncensored` | Luôn ưu tiên | Ưu tiên sử dụng mô hình ảnh và video không giới hạn khi tạo nội dung |
+
+Dù chọn chính sách nào, mọi lượt tạo có tính phí đều luôn hiển thị báo giá rõ ràng và yêu cầu xác nhận trước khi chạy.
+
+## 5. Phí và tín dụng {#credits-and-usage}
 
 Người dùng nên tham khảo số dư khả dụng và chi tiết số dư trong "Thanh toán & Số dư" dưới menu tài khoản. Nền tảng ghi lại mục đích, mô hình, trạng thái và chi phí (bằng USD) của mỗi lượt tạo; mỗi lượt tạo được tính phí theo "đơn giá × mức sử dụng," chính xác đến $0,0001 với mức tối thiểu là $0,0001. Kết quả tính phí được phản ánh trong chi tiết số dư.
 
 Nếu bạn gặp phải tình trạng số dư không đủ hoặc khoản phí bất thường, hãy ghi lại tên dự án và thời điểm xảy ra, sau đó liên hệ bộ phận hỗ trợ trực tuyến qua "Trợ giúp & Phản hồi." Không nhấp tạo liên tục hoặc cố gắng vượt qua kiểm tra tín dụng.
 
-## 5. Xử lý sự cố {#troubleshooting}
+## 6. Xử lý sự cố {#troubleshooting}
 
 ### Phía người dùng {#user-troubleshooting}
 

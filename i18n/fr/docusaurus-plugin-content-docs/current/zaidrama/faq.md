@@ -23,7 +23,7 @@ Cet article couvre les questions les plus courantes concernant les comptes, la p
 
 Sur la page d'accueil, cliquez sur « Commencer à créer », inscrivez-vous ou connectez-vous avec un compte de plateforme unifié, puis accédez à la page d'accueil. Saisissez dans le champ de saisie la vidéo que vous souhaitez réaliser, ou joignez un roman, un script et des images de référence. L'envoi du premier message crée un projet et vous amène à la page du projet. Cette étape n'engendre aucun frais.
 
-Pour utiliser l’application web dans sa propre fenêtre, sélectionnez **Get the app** sur la page d’accueil. Confirmez l’installation dans le navigateur ou suivez les étapes manuelles affichées. Après l’installation, sélectionnez **Open app** pour la lancer. Si elle ne s’ouvre pas, choisissez **Install again** dans la boîte de dialogue.
+En plus de l'application web, ZaiDrama propose des applications natives pour **macOS (Universal DMG)**, **Windows (64 bits)** et **Android (APK)**, téléchargeables depuis la page d'accueil ou dans **Paramètres** au sein de l'application. L'application **iOS** arrive bientôt (en cours de validation sur l'App Store).
 
 ### Comment se connecter ? Que faire en cas d'oubli du mot de passe ? {#default-login}
 
@@ -48,7 +48,7 @@ Le site Web se met à jour automatiquement ; les utilisateurs n'ont pas besoin d
 
 ### Où sont stockés les projets ? Comment les sauvegarder ? {#where-is-data}
 
-Les projets, les ressources et les résultats de génération sont stockés sur la plateforme. Nous vous recommandons de télécharger le contenu que vous souhaitez conserver à long terme. Vous pouvez télécharger à tout moment les vidéos terminées, les packages modifiables et l'audio de narration, mais la plateforme ne fournit pas d'export ZIP au niveau du projet. Les données de compte et de solde ne sont incluses dans aucun téléchargement.
+Les projets, les ressources et les résultats de génération sont stockés sur la plateforme. Nous vous recommandons de télécharger le contenu que vous souhaitez conserver à long terme. Vous pouvez utiliser **« Exporter le package du projet »** dans « Paramètres du projet » pour télécharger une archive ZIP regroupant les ressources, canevas et documents du projet, ainsi que télécharger à tout moment les vidéos finales, les packages modifiables par épisode et l'audio de narration. Les données de compte et de solde ne sont incluses dans aucun téléchargement.
 
 ### Que faire si le stockage est plein ? {#storage-full}
 
@@ -89,14 +89,14 @@ Actualisez d'abord la page. Zai se reconnecte automatiquement en cas de perte de
 
 ### Quels modèles ZaiDrama prend-il en charge ? Puis-je les choisir moi-même ? {#supported-providers}
 
-La plateforme sélectionne les modèles pour chaque invocation en fonction de la tâche (texte vers image, image vers vidéo, référence vers vidéo, narration, etc.). La plage disponible est indiquée sur la page produit. Vous pouvez choisir parmi les candidats disponibles de la plateforme dans les paramètres d'épisode (Mode Pro) sous « Infos projet », la voix off de narration dans les paramètres du projet, et le panneau de génération du canevas créatif. Le modèle de conversation de Zai ne peut pas être sélectionné. Voir [Modèles et capacités](./models.md).
+La plateforme sélectionne les modèles pour chaque invocation en fonction de la tâche (texte vers image, image vers vidéo, référence vers vidéo, narration, etc.). La plage disponible est indiquée sur la page produit. Vous pouvez choisir parmi les candidats disponibles de la plateforme dans les paramètres d'épisode (Mode Pro) et la voix off de narration sous « Paramètres du projet », ainsi que dans le panneau de génération du canevas créatif. Le modèle de conversation de Zai ne peut pas être sélectionné. Voir [Modèles et capacités](./models.md).
 
 ### Puis-je utiliser mon propre fournisseur de modèles dans ZaiDrama ? {#custom-provider-setup}
 
 Non. ZaiDrama fournit des modèles prêts à l'emploi et ne prend pas en charge l'ajout de vos propres fournisseurs de modèles.
 
 - Pour appeler les modèles de la plateforme depuis votre propre programme : créez une clé API dans la console développeur et définissez base_url sur `https://api.ourzai.com/v1`. Voir le [Guide de démarrage rapide de l'API](../api/quickstart.md).
-- L'option « Paramètres → Jetons API » de ZaiDrama crée des jetons permettant à des outils externes d'accéder à ZaiDrama lui-même, ce qui est différent des clés API de la console développeur.
+- L'option « Paramètres → Jetons d'accès » de ZaiDrama crée des jetons permettant à des outils externes et aux clients MCP d'accéder à ZaiDrama lui-même, ce qui est différent des clés API de la console développeur.
 
 ### Que faire si la génération échoue ? {#auth-rate-limit-timeout}
 
@@ -120,14 +120,14 @@ Les PDF numérisés n'ont pas de texte extractible et nécessitent d'abord une O
 ### Où puis-je vérifier l'avancement de la production ? {#production-progress}
 
 - L'étiquette d'état au centre de la barre supérieure, comme « Production en cours · Storyboards 8/11 » ou « Décision requise ».
-- La progression en cinq étapes, « Décision requise » et « Dernières sorties » sur le tableau Kanban de l'espace de travail.
+- La progression en cinq étapes, « Décision requise » et « Dernières sorties » dans l'onglet « Vue d'ensemble » de l'espace de travail.
 - La page Lots pour des aperçus lot par lot. Chaque segment indique le prompt envoyé au modèle vidéo et la raison de l'échec le cas échéant.
 
 ### Pourquoi la production est-elle bloquée ? {#stage-blocked}
 
 Raisons courantes :
 
-- Une étape attend votre confirmation (le Kanban indique « Une étape nécessite votre confirmation », avec la carte de confirmation au-dessus de la boîte de dialogue).
+- Une étape attend votre confirmation (Vue d'ensemble indique « Une étape nécessite votre confirmation », avec la carte de confirmation au-dessus de la boîte de dialogue).
 - Un personnage a plusieurs apparences, mais certains segments n'ont pas encore d'apparence sélectionnée.
 - Certains segments d'une étape ont échoué et nécessitent que vous décidiez de réessayer ou de réviser.
 - Le périmètre de tournage actuel est terminé ; pour continuer avec plus de contenu, dites-le à Zai.
@@ -169,18 +169,18 @@ Les images de conception de décor sont invitées à exclure les personnes, mais
 ### ZaiDrama prend-il en charge la voix off ? {#voice-over-support}
 
 - **Les dialogues** sont prononcés directement par le modèle vidéo.
-- **La narration** est choisie dans les paramètres d'épisode sous « Infos projet » : doublage en post-production (par défaut, la vidéo finale exclut la voix de narration) ou doublage TTS (narration synthétisée par la plateforme). Le modèle de doublage, la voix et la vitesse sont ajustés dans les paramètres du projet sous « Voix off de narration ».
+- **La narration** est choisie dans les paramètres d'épisode sous « Paramètres du projet » : doublage en post-production (par défaut, la vidéo finale exclut la voix de narration) ou doublage TTS (narration synthétisée par la plateforme). Le modèle de doublage, la voix et la vitesse sont également ajustés dans « Paramètres du projet » sous « Voix off de narration ».
 - Le lecteur de segment de narration permet de basculer entre « Vidéo originale » et « Superposition TTS ».
 
 ### Puis-je ajuster le style des sous-titres ? {#subtitle-style}
 
-Oui. Dans « Infos projet → Style des sous-titres », ajustez la taille de police, la position verticale, la couleur et la police. L'aperçu montre exactement ce qui sera incrusté dans la vidéo finale, avec effet à partir de la composition suivante.
+Oui. Dans « Paramètres du projet → Style des sous-titres », ajustez la taille de police, la position verticale, la couleur et la police. L'aperçu montre exactement ce qui sera incrusté dans la vidéo finale, avec effet à partir de la composition suivante.
 
 ## Canevas créatif {#creative-canvas}
 
 ### Qu'est-ce que le Canevas créatif ? En quoi diffère-t-il des projets ? {#canvas-vs-project}
 
-Le Canevas créatif est votre canevas personnel libre où vous placez texte, images, vidéo et audio sous forme de nœuds et générez directement dessus. Il n'est pas lié à un projet et ne comporte ni script, ni lots, ni livraison de vidéo finale. Utilisez les projets pour tourner un drame complet à plusieurs épisodes ; utilisez le canevas pour expérimenter librement des visuels ou créer des segments vidéo autonomes. Les deux partagent des ressources via la bibliothèque de ressources globale. Voir [Canevas créatif](./canvas.md).
+Le Canevas créatif est une toile infinie basée sur des nœuds où vous placez texte, images, vidéo et audio pour générer directement dessus. Il prend en charge les canevas autonomes comme les canevas liés à un projet (via l'onglet « Canevas » de l'établi), ainsi que la collaboration multijoueur en temps réel et les espaces d'équipe. Utilisez les projets pour tourner une série complète en plusieurs épisodes, et combinez-les avec le canevas pour explorer des visuels, créer des vidéos courtes autonomes ou collaborer en temps réel. Les deux partagent des ressources via la bibliothèque de ressources globale. Voir [Canevas créatif](./canvas.md).
 
 ### Zai dépensera-t-il directement de l'argent dans le canevas ? {#canvas-approval}
 
@@ -188,7 +188,8 @@ Pas par défaut : lorsque Zai s'apprête à dépenser de l'argent pour une gén�
 
 ### Puis-je partager ou sauvegarder le canevas ? {#canvas-share-export}
 
-- « Partager » génère un lien en lecture seule que d'autres peuvent consulter sans se connecter. Vous pouvez le révoquer à tout moment.
+- Prend en charge la collaboration multijoueur en temps réel et les espaces d'équipe, y compris les liens d'invitation par rôle, les invitations à usage unique et les commentaires par image.
+- « Partager » génère également un lien public distinct en lecture seule que d'autres peuvent consulter sans se connecter ; vous pouvez le révoquer à tout moment.
 - Le canevas peut être exporté sous forme de zip et importé depuis un zip.
 - L'« Historique des versions » vous permet de prévisualiser, nommer, restaurer des instantanés ou enregistrer sous un nouveau canevas.
 
@@ -200,11 +201,10 @@ Le badge de solde dans la barre supérieure indique votre solde actuel en USD ; 
 
 ### Que puis-je télécharger ? {#project-zip-vs-full-backup}
 
+- **Package du projet (ZIP)** : cliquez sur **« Exporter le package du projet »** dans « Paramètres du projet » pour télécharger une archive ZIP contenant les ressources, canevas et documents du projet.
 - **Vidéo finale** : page Lots → vue « Révision » → « Vidéo d'épisode » → « Télécharger » pour cet épisode.
 - **Package modifiable** : « Télécharger le package modifiable » dans le lecteur du segment vidéo. C'est un zip contenant la vidéo, l'audio de narration, les sous-titres (`.vtt` / `.srt`) et un fichier de description pour une édition ultérieure dans d'autres logiciels.
 - **Audio de narration** : « Télécharger l'audio » dans l'historique des versions de la narration.
-
-La plateforme ne fournit pas d'export ZIP d'un projet entier.
 
 ### Pourquoi le package modifiable manque-t-il des segments ? {#project-export-missing-clips}
 
@@ -212,7 +212,7 @@ Le package modifiable ne comprend que le contenu généré avec succès. Pour le
 
 ### Existe-t-il une application mobile ? {#mobile-app-support}
 
-ZaiDrama est une application Web sans application native autonome iOS ou Android pour le moment. Les téléphones peuvent y accéder via un navigateur, mais la consultation des lots et l'édition du canevas sont mieux adaptées à un ordinateur de bureau.
+ZaiDrama est disponible sur le web et en applications natives : **macOS (Universal DMG)**, **Windows (64 bits)** et **Android (APK)** sont disponibles en téléchargement depuis la page d'accueil ou les Paramètres de l'application, et **iOS** arrive bientôt (en cours de validation sur l'App Store). Vous pouvez également y accéder depuis un navigateur mobile, même si l'examen des lots et l'édition de grands canevas restent plus confortables sur ordinateur.
 
 ### Puis-je l'utiliser à des fins commerciales ou construire dessus ? {#commercial-use}
 

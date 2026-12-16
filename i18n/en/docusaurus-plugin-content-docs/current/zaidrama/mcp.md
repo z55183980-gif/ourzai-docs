@@ -83,5 +83,5 @@ All write and billable tool calls require a caller-generated idempotency key (`c
 ## 6. Billing, Team Collaboration, and Model Boundaries {#billing-and-models}
 
 - **Pay-as-you-go billing**: All MCP image, video, and drafting calls draw from your USD balance per use with no mandatory subscription. See [Models and Capabilities](./models.md).
-- **Optional uncensored models**: Mainstream models are used by default. Verified adult (18+) accounts can optionally enable uncensored image and video models in account settings with explicit policy controls and upfront cost quotes.
+- **Optional uncensored models**: Standard models are used by default. Verified adult (18+) accounts can optionally enable uncensored image and video models in account settings and choose a per-project or per-canvas policy (`off`, `on_demand`, or `prefer_uncensored`), with upfront cost quotes and confirmation prompts.
 - **Team collaboration & studio workspace**: On the web and desktop apps, ZaiDrama also provides multiplayer [Creative Canvases](./canvas.md) (role-based team invite links, shared team wallets, and member allowances) alongside the full [Creative Workflows](./workflows.md).

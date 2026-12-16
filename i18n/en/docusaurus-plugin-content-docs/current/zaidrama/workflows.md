@@ -129,9 +129,9 @@ Suited to product showcases and segments where identity consistency comes first 
 ## 6. Audio {#voice-and-audio}
 
 - **Dialogue**: voices are generated directly by the video model.
-- **Narration**: a project has one unified narration delivery method, which you choose in the Episode Parameters under "Project info":
+- **Narration**: a project has one unified narration delivery method, which you choose in the Episode Parameters under "Project settings":
   - **Dub in post** (default): the final cut contains no narration voice, and you record the voiceover yourself after exporting;
-  - **TTS voice**: the platform synthesizes voiceover for narration segments; you can choose the narration voice model, voice, and speed in project settings.
+  - **TTS voice**: the platform synthesizes voiceover for narration segments; you can choose the narration voice model, voice, and speed in "Project settings".
 - TTS applies only to segments with narration text; when a batch is all dialogue, the TTS option does not appear.
 - The platform does not generate background music.
 
@@ -149,7 +149,7 @@ You can start with only part of the work, for example "shoot episode 1 first" or
 - A **segment** is the smallest production unit within a batch.
 - An **episode** is the unit of delivery: the platform cuts each episode from the segment sequence according to the target duration, landing on an end-of-episode hook where possible; an episode is assembled only once all of its segments are ready, and episode boundaries that have been released are frozen.
 
-The workspace's "Dashboard" shows progress across five stations — "Plan and script / Reference sheets / Storyboards / Videos / Final cut" — and the "Batches" page lets you preview, review, and revise batch by batch.
+The workspace's "Overview" tab shows progress across five stations — "Plan and script / Reference sheets / Storyboards / Videos / Final cut" — and the "Storyboards" / batches pages let you preview, review, and revise batch by batch.
 
 ## 8. Artifact status {#artifact-currency}
 
