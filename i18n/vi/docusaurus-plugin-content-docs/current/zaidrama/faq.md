@@ -23,7 +23,7 @@ Bài viết này tổng hợp các câu hỏi thường gặp nhất về tài k
 
 Trên trang đích, hãy nhấp vào "Bắt đầu sáng tạo", đăng ký hoặc đăng nhập bằng tài khoản nền tảng hợp nhất, sau đó vào trang chủ. Nhập loại video bạn muốn làm vào ô nhập liệu, hoặc đính kèm tiểu thuyết, kịch bản và ảnh tham chiếu. Gửi tin nhắn đầu tiên sẽ tạo một dự án và đưa bạn đến trang dự án. Bước này không phát sinh bất kỳ khoản phí nào.
 
-Để dùng ứng dụng web trong cửa sổ riêng, hãy chọn **Get the app** trên trang giới thiệu. Xác nhận cài đặt khi trình duyệt hỏi hoặc làm theo các bước thủ công trên màn hình. Sau khi cài đặt, chọn **Open app** để mở ứng dụng. Nếu ứng dụng không mở, hãy chọn **Install again** trong hộp thoại.
+Bên cạnh ứng dụng web, ZaiDrama còn cung cấp các ứng dụng gốc cho **macOS (Universal DMG)**, **Windows (64-bit)** và **Android (APK)**, có thể tải xuống trực tiếp từ trang chủ hoặc mục **Cài đặt** trong ứng dụng. Ứng dụng **iOS** sẽ sớm ra mắt (đang trong quá trình xét duyệt trên App Store).
 
 ### Làm sao để đăng nhập? Quên mật khẩu thì phải làm gì? {#default-login}
 
@@ -48,7 +48,7 @@ Trang web tự động cập nhật; người dùng không cần cài đặt gó
 
 ### Dự án được lưu ở đâu? Làm sao để sao lưu? {#where-is-data}
 
-Dự án, tài nguyên và kết quả tạo được lưu trên nền tảng. Chúng tôi khuyên bạn nên tải xuống nội dung cần giữ lâu dài. Bạn có thể tải xuống video hoàn chỉnh, gói chỉnh sửa và âm thanh tường thuật bất cứ lúc nào, nhưng nền tảng không cung cấp xuất ZIP ở cấp độ dự án. Dữ liệu tài khoản và số dư không nằm trong bất kỳ gói tải xuống nào.
+Dự án, tài nguyên và kết quả tạo được lưu trên nền tảng. Chúng tôi khuyên bạn nên tải xuống nội dung cần giữ lâu dài. Bạn có thể dùng **"Xuất gói dự án"** trong "Cài đặt dự án" để tải tệp lưu trữ ZIP chứa tài nguyên, canvas và tài liệu của dự án, đồng thời tải xuống video hoàn chỉnh, gói chỉnh sửa theo tập và âm thanh tường thuật bất cứ lúc nào. Dữ liệu tài khoản và số dư không nằm trong bất kỳ gói tải xuống nào.
 
 ### Nếu bộ nhớ đầy thì sao? {#storage-full}
 
@@ -89,14 +89,14 @@ Trước tiên hãy làm mới trang. Zai tự động kết nối lại nếu m
 
 ### ZaiDrama hỗ trợ những mô hình nào? Tôi có thể tự chọn không? {#supported-providers}
 
-Nền tảng sẽ chọn mô hình cho từng lần gọi dựa trên tác vụ (văn bản thành hình ảnh, hình ảnh thành video, tham chiếu thành video, tường thuật, v.v.). Phạm vi khả dụng được hiển thị trên trang sản phẩm. Bạn có thể chọn từ các ứng viên khả dụng của nền tảng trong tham số tập (Chế độ Pro) thuộc "Thông tin dự án", phần lồng tiếng tường thuật trong cài đặt dự án và bảng tạo của canvas sáng tạo. Mô hình hội thoại của Zai không thể chọn. Xem [Mô hình và Khả năng](./models.md).
+Nền tảng sẽ chọn mô hình cho từng lần gọi dựa trên tác vụ (văn bản thành hình ảnh, hình ảnh thành video, tham chiếu thành video, tường thuật, v.v.). Phạm vi khả dụng được hiển thị trên trang sản phẩm. Bạn có thể chọn từ các ứng viên khả dụng của nền tảng trong tham số tập (Chế độ Pro) và phần lồng tiếng tường thuật thuộc "Cài đặt dự án", cũng như bảng tạo của canvas sáng tạo. Mô hình hội thoại của Zai không thể chọn. Xem [Mô hình và Khả năng](./models.md).
 
 ### Tôi có thể dùng nhà cung cấp mô hình của riêng mình trong ZaiDrama không? {#custom-provider-setup}
 
 Không. ZaiDrama cung cấp các mô hình sẵn sàng sử dụng và không hỗ trợ thêm nhà cung cấp mô hình của riêng bạn.
 
 - Để gọi mô hình nền tảng từ chương trình của bạn: hãy tạo khóa API trong bảng điều khiển dành cho nhà phát triển và đặt base_url thành `https://api.ourzai.com/v1`. Xem [Bắt đầu nhanh với API](../api/quickstart.md).
-- Tùy chọn "Cài đặt → Mã thông báo API" trong ZaiDrama tạo mã thông báo để công cụ bên ngoài truy cập chính ZaiDrama, khác với khóa API của bảng điều khiển dành cho nhà phát triển.
+- Tùy chọn "Cài đặt → Mã truy cập" (Access tokens) trong ZaiDrama tạo mã truy cập để công cụ bên ngoài và máy khách MCP truy cập chính ZaiDrama, khác với khóa API của bảng điều khiển dành cho nhà phát triển.
 
 ### Tôi nên làm gì nếu việc tạo thất bại? {#auth-rate-limit-timeout}
 
@@ -120,14 +120,14 @@ PDF đã quét không có văn bản trích xuất được và cần chạy OCR
 ### Tôi có thể xem tiến độ sản xuất ở đâu? {#production-progress}
 
 - Nhãn trạng thái ở giữa thanh trên cùng, chẳng hạn "Đang sản xuất · Bảng phân cảnh 8/11" hoặc "Cần bạn quyết định".
-- Tiến độ năm giai đoạn, mục "Cần bạn quyết định" và "Kết quả mới nhất" trên bảng Kanban của không gian làm việc.
+- Tiến độ năm giai đoạn, mục "Cần bạn quyết định" và "Kết quả mới nhất" trên tab "Tổng quan" của không gian làm việc.
 - Trang Lô để xem trước theo từng lô. Mỗi phân đoạn hiển thị lời nhắc đã gửi đến mô hình video và lý do thất bại nếu có.
 
 ### Tại sao quá trình sản xuất bị đình trệ? {#stage-blocked}
 
 Các lý do phổ biến:
 
-- Một bước đang chờ bạn xác nhận (bảng Kanban hiển thị "Một bước cần bạn xác nhận", kèm thẻ xác nhận phía trên hộp thoại).
+- Một bước đang chờ bạn xác nhận (tab Tổng quan hiển thị "Một bước cần bạn xác nhận", kèm thẻ xác nhận phía trên hộp thoại).
 - Một nhân vật có nhiều tạo hình, nhưng một số phân đoạn chưa chọn tạo hình.
 - Một số phân đoạn trong một giai đoạn thất bại và cần bạn quyết định thử lại hay sửa lại.
 - Phạm vi quay hiện tại đã hoàn tất; để tiếp tục thêm, hãy nói với Zai.
@@ -169,18 +169,18 @@ Trong dự án, các phân đoạn theo bảng phân cảnh dùng ảnh bảng p
 ### ZaiDrama có hỗ trợ lồng tiếng không? {#voice-over-support}
 
 - **Lời thoại** được chính mô hình video nói trực tiếp.
-- **Tường thuật** được chọn cách truyền tải trong tham số tập thuộc "Thông tin dự án": lồng tiếng hậu kỳ (mặc định, video cuối không bao gồm giọng tường thuật) hoặc lồng tiếng TTS (tường thuật do nền tảng tổng hợp). Mô hình lồng tiếng, giọng đọc và tốc độ được điều chỉnh trong cài đặt dự án, mục "Lồng tiếng tường thuật".
+- **Tường thuật** được chọn cách truyền tải trong tham số tập thuộc "Cài đặt dự án": lồng tiếng hậu kỳ (mặc định, video cuối không bao gồm giọng tường thuật) hoặc lồng tiếng TTS (tường thuật do nền tảng tổng hợp). Mô hình lồng tiếng, giọng đọc và tốc độ cũng được điều chỉnh trong "Cài đặt dự án", mục "Lồng tiếng tường thuật".
 - Trình phát phân đoạn tường thuật có thể chuyển giữa "Video gốc" và "Lớp phủ TTS".
 
 ### Tôi có thể chỉnh kiểu phụ đề không? {#subtitle-style}
 
-Có. Trong "Thông tin dự án → Kiểu phụ đề", hãy điều chỉnh cỡ chữ, vị trí dọc, màu sắc và phông chữ. Bản xem trước hiển thị chính xác những gì sẽ được khắc vào video cuối, có hiệu lực từ lần tổng hợp tiếp theo trở đi.
+Có. Trong "Cài đặt dự án → Kiểu phụ đề", hãy điều chỉnh cỡ chữ, vị trí dọc, màu sắc và phông chữ. Bản xem trước hiển thị chính xác những gì sẽ được khắc vào video cuối, có hiệu lực từ lần tổng hợp tiếp theo trở đi.
 
 ## Canvas sáng tạo {#creative-canvas}
 
 ### Canvas sáng tạo là gì? Khác gì so với dự án? {#canvas-vs-project}
 
-Canvas sáng tạo là không gian canvas tự do cá nhân của bạn, nơi bạn đặt văn bản, hình ảnh, video và âm thanh dưới dạng các nút rồi tạo trực tiếp trên chúng. Canvas không gắn với dự án nào và không có kịch bản, lô hay bàn giao video cuối. Dùng dự án để quay một bộ phim nhiều tập hoàn chỉnh; dùng canvas để tự do thử nghiệm hình ảnh hoặc tạo các phân đoạn video độc lập. Cả hai chia sẻ tài nguyên qua thư viện tài nguyên toàn cục. Xem [Canvas sáng tạo](./canvas.md).
+Canvas sáng tạo là không gian canvas vô hạn dựa trên nút, nơi bạn đặt văn bản, hình ảnh, video và âm thanh rồi tạo trực tiếp trên các nút. Tính năng này hỗ trợ cả canvas độc lập lẫn canvas gắn với dự án (qua tab "Canvas" của bàn làm việc dự án), cùng cộng tác nhiều người thời gian thực và không gian nhóm. Dùng dự án để quay bộ phim nhiều tập hoàn chỉnh, và kết hợp với canvas để thử nghiệm hình ảnh, làm video ngắn độc lập hoặc cộng tác nhóm. Cả hai chia sẻ tài nguyên qua thư viện tài nguyên toàn cục. Xem [Không gian sáng tạo](./canvas.md).
 
 ### Zai có tiêu tiền trực tiếp trong canvas không? {#canvas-approval}
 
@@ -188,7 +188,8 @@ Mặc định là không: khi Zai sắp tiêu tiền để tạo nội dung, m�
 
 ### Tôi có thể chia sẻ hoặc sao lưu canvas không? {#canvas-share-export}
 
-- "Chia sẻ" tạo một liên kết chỉ đọc mà người khác có thể xem mà không cần đăng nhập. Bạn có thể thu hồi bất cứ lúc nào.
+- Hỗ trợ cộng tác nhiều người thời gian thực và không gian nhóm, bao gồm liên kết mời cộng tác theo vai trò, lời mời dùng một lần và bình luận theo khung hình.
+- "Chia sẻ" cũng tạo riêng một liên kết công khai chỉ đọc để người khác có thể xem mà không cần đăng nhập; bạn có thể thu hồi bất cứ lúc nào.
 - Canvas có thể xuất dưới dạng zip và nhập từ zip.
 - "Lịch sử phiên bản" cho phép bạn xem trước, đặt tên, khôi phục ảnh chụp nhanh hoặc lưu thành canvas mới.
 
@@ -200,11 +201,10 @@ Huy hiệu số dư trên thanh trên cùng hiển thị số dư USD hiện t�
 
 ### Tôi có thể tải xuống những gì? {#project-zip-vs-full-backup}
 
+- **Gói dự án (ZIP)**: nhấp **"Xuất gói dự án"** trong "Cài đặt dự án" để tải xuống tệp lưu trữ ZIP chứa tài nguyên, canvas và tài liệu của dự án.
 - **Video cuối**: Trang Lô → chế độ xem "Xem lại" → "Video tập" → "Tải xuống" cho tập đó.
 - **Gói chỉnh sửa**: "Tải gói chỉnh sửa" trong trình phát phân đoạn video. Đó là tệp zip chứa video, âm thanh tường thuật, phụ đề (`.vtt` / `.srt`) và một tệp mô tả để chỉnh sửa tiếp trong phần mềm khác.
 - **Âm thanh tường thuật**: "Tải âm thanh" trong lịch sử phiên bản của phần tường thuật.
-
-Nền tảng không cung cấp xuất ZIP cho toàn bộ dự án.
 
 ### Tại sao gói chỉnh sửa thiếu phân đoạn? {#project-export-missing-clips}
 
@@ -212,7 +212,7 @@ Gói chỉnh sửa chỉ bao gồm nội dung được tạo thành công. Với
 
 ### Có ứng dụng di động không? {#mobile-app-support}
 
-ZaiDrama là ứng dụng web và hiện chưa có ứng dụng iOS hay Android gốc riêng. Điện thoại có thể truy cập qua trình duyệt, nhưng việc xem lại các lô và chỉnh sửa canvas sẽ tốt hơn trên máy tính để bàn.
+ZaiDrama có mặt trên web và dưới dạng ứng dụng gốc: **macOS (Universal DMG)**, **Windows (64-bit)** và **Android (APK)** hiện đã có thể tải xuống từ trang chủ hoặc mục Cài đặt trong ứng dụng, còn **iOS** sẽ sớm ra mắt (đang xét duyệt trên App Store). Bạn vẫn có thể truy cập từ trình duyệt di động, nhưng việc xem lại các lô và chỉnh sửa canvas lớn vẫn thuận tiện nhất trên máy tính để bàn.
 
 ### Tôi có thể dùng cho mục đích thương mại hoặc xây dựng thêm trên đó không? {#commercial-use}
 

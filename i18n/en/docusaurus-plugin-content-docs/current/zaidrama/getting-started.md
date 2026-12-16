@@ -18,7 +18,7 @@ After completing this tutorial, you will be able to:
 2. Start a project on the home page with a single sentence, a novel excerpt or script, or reference images;
 3. Develop a creative brief, world model, and production blueprint with Zai in a single conversation;
 4. Confirm the production quote and let Zai proceed through storyboards, videos, and the final cut in batches;
-5. Track progress on the board and batch pages, and reshoot individual segments you're not satisfied with;
+5. Track progress on the Overview and storyboard/batch pages, and reshoot individual segments you're not satisfied with;
 6. Preview and download the finished video and the editable package.
 
 ## Estimated Time and Cost {#time-and-cost}
@@ -47,26 +47,25 @@ The account menu in the lower-left corner of the sidebar provides:
 
 | Entry | Purpose |
 | --- | --- |
-| Profile | Avatar, nickname, email binding, change password, login devices, delete account |
-| Rewards Center | Daily login rewards, referral rewards |
-| Billing & Balance | Available balance, balance details, purchase history, top up |
-| Storage | Used capacity, per-project usage, clean up historical versions |
-| Help & Feedback | Online customer support |
-| Settings | Appearance and language, API tokens (for external tools to access ZaiDrama; distinct from the developer console's API keys), about, diagnostic logs |
+| Billing & Balance | Displays your inline USD balance; click to view available balance, billing details, purchase history, and top up |
+| Rewards Center | Daily login rewards and referral rewards |
+| Light / Dark theme | Switch between light and dark appearance |
+| Language | Switch the interface display language |
+| Settings | Profile, storage management, Access tokens (for external tools and MCP clients to access ZaiDrama; distinct from developer console API keys), native app downloads, about, and diagnostic logs |
 
-The balance badge in the top bar shows your current USD balance; click it to view usage details.
+Your current USD balance is shown inline in the top bar and account menu; click it to view usage details. For human assistance, contact online support via "Help & Feedback."
 
 ## 2. Start a Project from the Home Page {#start-conversation}
 
 ### 2.1 Say What You Want to Make {#creative-intent}
 
-The home page title reads "What do you want to turn into a video today?" Write any of the following starting points in the input box:
+The home page displays a time-based greeting above the input box, with three intent capsules underneath — **"Short drama," "E-commerce," and "Image & video"** — alongside a free-canvas drawer. Pick an intent capsule to jump into a common starting point, or write any brief directly in the input box:
 
 - A story idea or a single creative goal;
 - A novel excerpt, script, outline, or product introduction;
 - Your requirements for art style, duration, aspect ratio, or target audience.
 
-The quick-start entries below the input box can help you begin: "Upload Novel / Script" opens the file picker directly; "I Have an Idea," "Write an Episode of a Viral Drama Opening," and "Shoot an Ad for a Product" simply fill a one-line prompt into the input box without sending it for you.
+If you want to generate standalone images or videos freely on a node graph, open the free-canvas drawer on the home page to launch [Creative Canvas](./canvas.md).
 
 ### 2.2 Attach Materials {#source-intake}
 
@@ -74,7 +73,7 @@ Add attachments using the paperclip button on the input box, dragging and droppi
 
 - **Images**: PNG, JPG, WebP, up to 5MB per image, up to 5 images at a time. Images are shown to Zai and are suitable as references for characters, scenes, or products.
 - **Novel / script files**: `.txt`, `.md`, `.docx`, `.epub`, `.pdf`, up to 50MB per file, up to 5 files at a time. After sending, they are stored as the project's source text.
-- **Long pasted text**: Pasting a long block of text (about 800 characters or 16 lines or more) automatically collapses it into a "Pasted Text" card, which is also stored as source text and counts toward one file slot; if you don't want this, click "Convert Back to Body Text Editing."
+- **Long pasted text**: Pasting a long block of text (about 800 characters or 16 lines or more) automatically collapses it into a "Pasted Text" card, which is also stored as source text and counts toward one file slot; if you prefer to edit it inline instead, click "Switch back to text editing."
 
 A single input box message has a limit of 20,000 characters; attach longer content as a file. Scanned PDFs have no extractable text and must be OCR'd first; convert legacy `.doc` files to `.docx` before uploading.
 
@@ -87,10 +86,10 @@ When you send your first message, ZaiDrama creates a project and takes you to th
 The project page is divided into three areas:
 
 - **Main area: Zai conversation**. This is where you make requests, answer questions, and confirm quotes; Zai reports what it did at each step here.
-- **Right side: Workbench**. Resizable by dragging and collapsible. The "Board" is always pinned on the far left; click "+" to open "Batches," "Documents," "Asset Library," and "Project Info." When the project has products, "Products" also appears. Each page is a closable tab.
+- **Right side: Workbench**. Resizable by dragging and collapsible. Switch between tabs including **"Assets," "Overview," "Setup," "Storyboards," "Documents," "Products," "Canvas," and "Project settings"** (Project Info and Project Settings are now unified under "Project settings"; "Products" appears when the project includes product assets). Each page opens as a workbench tab.
 - **Left side: Production progress outline**. Shows the current stage across "Pre-production / Scriptwriting / Asset Preparation / Episode-by-Episode Production / Final Delivery."
 
-When you first enter a project, the workbench automatically opens the page corresponding to Zai's current stage; after that, which page you switch to is up to you. The status label in the middle of the top bar (e.g., "Producing · Storyboards 8/11" or "Needs Your Decision") returns you to the board with one click.
+When you first enter a project, the workbench automatically opens the page corresponding to Zai's current stage; after that, which page you switch to is up to you. The status label in the middle of the top bar (e.g., "Producing · Storyboards 8/11" or "Needs Your Decision") returns you to Overview with one click.
 
 ## 4. Finalize the Plan with Zai {#confirm-project}
 
@@ -117,7 +116,7 @@ For non-charged actions like organizing the plan, analyzing source text, and wri
 Once the plan takes shape, a confirmation banner appears above the conversation:
 
 - **Adopt Production Plan**: When the script or asset images aren't ready yet, adopt the plan first; this step incurs no charge.
-- **Production Confirmation**: The card title states "Production will cost $N" (USD). Click "View Details" to see the number of segments, video seconds, storyboard count, setting image count, as well as the balance change and items not included (such as rework). After clicking "Approve and Start Production," this budget is allocated to the current project, and steps within that budget proceed automatically without interrupting you one by one.
+- **Production Confirmation**: The card title states "Production will cost $N" (USD). Click "View Details" to see the number of segments, video seconds, storyboard count, setting image count, as well as the balance change and items not included (such as rework). After clicking "Approve & Start," this budget is allocated to the current project, and steps within that budget proceed automatically without interrupting you one by one.
 
 You can shoot only part of the project: tell Zai "shoot episode one first" or "only shoot the first two segments," and the quote and budget will cover only those segments, with all subsequent storyboards and videos staying within that scope.
 
@@ -129,7 +128,7 @@ If a confirmation card is sitting there and you type a new message in the input 
 
 The "Documents" page in the workbench lists "Original Documents" and scripts grouped by "Batch N," with each batch containing the "Batch Source" and the "Official Script." Click "Upload Source File" to add more materials.
 
-Open the official script to see the content of each segment. When a character has multiple outfits, each segment must have one selected from the "Outfit" dropdown; segments without a selection show "Not Selected" and must be fixed before storyboard generation.
+Open the official script to see the content of each segment. When a character has multiple looks, each segment must have one selected from the "Look" dropdown; segments without a selection show "Not Selected" and must be fixed before storyboard generation.
 
 Scripts are written directly by Zai, and you can review and modify them at any time; if Zai later needs to overwrite content you've edited, it will ask for your consent first.
 
@@ -138,17 +137,17 @@ Scripts are written directly by Zai, and you can review and modify them at any t
 The "Asset Library" page groups items by characters, scenes, and props, and lets you filter, add new items, or reuse cross-project assets via "Select from Asset Library":
 
 - **Character reference images**: One per character, including a head-and-shoulders close-up plus front, side, and back full-body shots; these serve as the identity anchor for all subsequent generations.
-- **Outfits**: A character can have multiple outfits (hair, top, bottom, shoes, accessories). Variants beyond the main outfit use the main outfit's reference image as the identity anchor, so the main outfit's reference image must be generated first.
+- **Looks**: A character can have multiple looks (hair, top, bottom, shoes, accessories). Variant looks use the primary look's reference sheet as the identity anchor, so the primary look's reference sheet must be generated first.
 - **Voice**: You can set reference audio for a character, or generate a clip using TTS.
-- **Version history**: Asset images, storyboards, and videos all support "Switch to This Version"; after "Lock Current Version," regenerated results only go into historical candidates and will not replace the current version.
+- **Version history**: Asset images, storyboards, and videos all support "Switch to This Version"; after selecting "Pin current version," regenerated results only go into historical candidates and will not replace the current version.
 
 Entries you add in the asset library are automatically communicated to Zai. When asset definitions change, already-generated storyboards and videos are not silently overwritten; instead, they are marked as "older than current content," and whether to redo them is up to you.
 
 ## 6. Track Production {#run-production}
 
-### 6.1 Board and Status {#production-gates}
+### 6.1 Overview and Status {#production-gates}
 
-After production begins, the "Board" becomes the production board:
+After production begins, the "Overview" tab summarizes production progress in real time:
 
 - **Per-station progress**: The five stations—Plan & Script, Setting Images, Storyboards, Videos, and Final Cut;
 - **Needs your decision**: For example, a step exceeded its budget and is waiting for confirmation, or a station has several failed items;
@@ -189,24 +188,25 @@ The video segment player provides:
 - For narration segments, switching between "Original Audio Cut" and "TTS Overlay";
 - "Download Editable Package": a zip containing the video, narration audio, subtitles (`.vtt` / `.srt`), and a description file, for further editing in other video software.
 
-Subtitle size, position, color, and font are adjustable under "Project Info → Subtitle Style" and take effect from the next compilation onward.
+Subtitle size, position, color, and font are adjustable under "Project settings → Subtitle Style" and take effect from the next compilation onward.
 
-We recommend downloading finished videos and materials you need to keep long-term.
+To back up an entire project, use **"Export project package"** in "Project settings" to download a ZIP archive of project assets, canvases, and documents. We recommend downloading finished videos and materials you need to keep long-term.
 
 ## 8. Models and Parameters {#provider-boundary}
 
-The "Episode Parameters" section on the "Project Info" page has two modes:
+The "Project settings" tab unifies project info and episode parameters, offering two modes:
 
 - **Auto mode**: Choose only "Video Quality" (Fast / Standard / High Quality) and aspect ratio (Portrait 9:16 / Landscape 16:9); the platform decides the model.
 - **Pro mode**: Choose the model and resolution by use case (image-to-video, reference-to-video, text-to-image, image-to-image), defaulting to "Follow global route"; you can also set whether to generate audio and the project style.
 
-Both modes let you set the narration delivery method (post-production voiceover or TTS voiceover) and subtitle style. The "Project Settings…" item in the project menu lets you change the project style and the narration voiceover model, voice, and speed. The conversational model Zai uses is configured by the platform and cannot be selected by users.
+In both modes, you can configure the narration delivery method (post-production voiceover or TTS voiceover), the narration voiceover model, voice, and speed, as well as the subtitle style directly in "Project settings." The conversational model Zai uses is configured by the platform and cannot be selected by users.
 
 Selectable models come only from the candidates currently open on the platform. When a capability is unavailable, a task fails, or billing seems off, first check the failure reason in the conversation; if it remains unresolved, contact online customer support via "Help & Feedback." Never paste any API Key or password into the conversation.
 
 ## 9. Next Steps {#next-steps}
 
 - Read [Creative Workflows](./workflows.md) to learn about segments, batches, automatic validation, and confirmation points;
-- Read [Creative Canvas](./canvas.md) to freely experiment with images and videos outside of projects;
-- Read [Models & Capabilities](./models.md) to understand capability boundaries for each use case;
+- Read [Creative Canvas](./canvas.md) to learn about standalone and project canvases as well as real-time multiplayer collaboration;
+- Read [Models & Capabilities](./models.md) to understand capability boundaries and model policies;
+- Read [MCP for Claude Code & Codex](./mcp.md) to connect AI coding agents to ZaiDrama with access tokens;
 - Check [FAQ](./faq.md) if you encounter account, production, or download issues.

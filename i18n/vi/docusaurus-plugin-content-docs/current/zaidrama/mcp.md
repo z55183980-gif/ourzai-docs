@@ -83,5 +83,5 @@ Mọi lệnh ghi và lệnh có tính phí đều yêu cầu khóa chống trùn
 ## 6. Thanh toán, cộng tác nhóm và giới hạn mô hình {#billing-and-models}
 
 - **Trả phí theo mức dùng**: mọi lượt tạo ảnh, video và soạn thảo qua MCP đều trừ trực tiếp từ số dư USD theo thực tế sử dụng, không bắt buộc đăng ký hàng tháng. Xem [Mô hình và năng lực](./models.md).
-- **Mô hình không giới hạn tùy chọn**: mặc định dùng các mô hình phổ biến. Tài khoản người lớn đã xác minh (18+) có thể tự bật mô hình ảnh và video không giới hạn (Uncensored) trong cài đặt tài khoản với chính sách rõ ràng và báo giá trước khi chạy.
+- **Mô hình không giới hạn tùy chọn**: mặc định dùng các mô hình tiêu chuẩn. Tài khoản người lớn đã xác minh (18+) có thể tự bật mô hình ảnh và video không giới hạn (Uncensored) trong cài đặt tài khoản và chọn chính sách cho từng dự án hoặc canvas (`off`, `on_demand` hoặc `prefer_uncensored`), luôn kèm báo giá trước và xác nhận rõ ràng.
 - **Cộng tác nhóm & không gian làm việc**: trên ứng dụng web và máy tính, ZaiDrama còn cung cấp [Bảng vẽ sáng tạo](./canvas.md) cộng tác nhiều người thời gian thực (liên kết mời nhóm theo vai trò, ví dùng chung của nhóm và hạn mức thành viên) cùng đầy đủ [Quy trình sáng tạo](./workflows.md).

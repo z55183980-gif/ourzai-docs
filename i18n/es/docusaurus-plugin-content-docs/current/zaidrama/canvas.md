@@ -1,7 +1,7 @@
 ---
 id: canvas
 title: "Lienzo creativo"
-description: "El lienzo creativo de ZaiDrama: generar en nodos, Zai en el lienzo, confirmar antes de generar, historial de versiones y compartir."
+description: "El lienzo creativo de ZaiDrama: lienzos independientes y de proyecto, generar en nodos, Zai en el lienzo, colaboración multijugador en tiempo real, espacios de equipo y compartir."
 sidebar_position: 3
 update_docs: engine-b
 ---
@@ -12,9 +12,9 @@ El lienzo Creativo es un lienzo infinito donde puedes organizar libremente ideas
 
 ## 1. Cómo se relacionan los lienzos con los proyectos {#canvas-and-projects}
 
-- Un lienzo te pertenece personalmente y no está vinculado a ningún proyecto; los proyectos tampoco leen el contenido del lienzo.
-- Un lienzo no es una segunda línea de producción: no tiene guion, lotes ni entrega de corte final, y sus resultados generados no entran automáticamente en un proyecto.
-- Ambos se conectan a través de la **Biblioteca de recursos global**: las imágenes de un lienzo pueden enviarse con «Guardar en la biblioteca de recursos», y un proyecto las reutiliza con «Desde la biblioteca» en su página de Biblioteca de recursos; la pestaña «Recursos» de la barra lateral del lienzo también puede colocar contenido de la Biblioteca de recursos en el lienzo.
+- **Lienzos independientes y vinculados a proyectos**: puedes crear lienzos independientes sin asociarlos a ningún proyecto para probar estilos o crear cortos sueltos, o abrir un lienzo vinculado al proyecto desde la pestaña «Lienzo» del banco de trabajo para colaborar junto a los recursos y documentos del proyecto.
+- Un lienzo no sustituye la línea de producción basada en guion y lotes: se centra en la orquestación libre mediante nodos para ideación, validación de conceptos, pulido de tomas concretas o vídeos cortos independientes.
+- Ambos se conectan a través de la **Biblioteca de recursos global**: las imágenes de un lienzo pueden enviarse con «Guardar en la biblioteca de recursos», y un proyecto las reutiliza con «Desde la biblioteca» en su página de Configuración / Biblioteca de recursos; la pestaña «Recursos» de la barra lateral del lienzo también puede colocar contenido de la Biblioteca de recursos en el lienzo.
 
 Usa un proyecto cuando necesites rodar una historia completa como un corto dramático de varios episodios; usa un lienzo cuando quieras experimentar libremente primero con los visuales, o solo hacer unos pocos vídeos independientes.
 
@@ -94,6 +94,11 @@ Cuando una generación va a costar dinero, por defecto Zai muestra primero una b
 - Las versiones que creas con «Guardar versión» y nombras no se limpian automáticamente;
 - Puedes «Restaurar esta versión» o «Guardar como lienzo nuevo».
 
-## 7. Compartir {#share}
+## 7. Colaboración, espacios de equipo y compartir {#share}
 
-«Compartir» en la barra superior puede generar un **enlace de solo lectura**: cualquier persona con el enlace puede ver este lienzo sin iniciar sesión, pero no puede editarlo. Puedes «Revocar el enlace» en cualquier momento, y el enlace deja de funcionar inmediatamente después de ser revocado.
+El Lienzo creativo admite tanto **colaboración multijugador en tiempo real** como **enlaces públicos de solo lectura**, con permisos independientes:
+
+- **Colaboración en tiempo real y comentarios por fotograma**: varios colaboradores pueden editar nodos y conexiones al mismo tiempo en tiempo real y dejar comentarios de revisión en fotogramas o nodos.
+- **Espacios de equipo y carteras compartidas**: gestiona lienzos compartidos dentro de un espacio de equipo con **carteras compartidas de equipo** opcionales y **límites de gasto** por miembro (o con pago mediante la cartera personal de cada miembro). Las conversaciones personales con Zai permanecen privadas.
+- **Enlaces de colaboración por rol e invitaciones de un solo uso**: invita a colaboradores con enlaces de colaboración basados en roles (editor o lector) o invitaciones de un solo uso para un control de acceso más preciso.
+- **Enlaces públicos de solo lectura**: genera un **enlace de solo lectura** independiente desde «Compartir» en la barra superior para que cualquier persona pueda ver el lienzo sin iniciar sesión ni permisos de edición. Puedes «Revocar el enlace» en cualquier momento y deja de funcionar de inmediato.

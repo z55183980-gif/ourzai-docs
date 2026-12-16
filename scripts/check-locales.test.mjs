@@ -74,3 +74,21 @@ test("rejects missing pages, changed examples, anchors, links, and UI placeholde
       fragment,
     );
 });
+
+test("allows localized mermaid diagrams while still checking executable code blocks", () => {
+  const root = fixture();
+  const zhFile = "docs/start.md";
+  const hkFile = "i18n/zh-HK/docusaurus-plugin-content-docs/current/start.md";
+  write(
+    root,
+    zhFile,
+    readFileSync(join(root, zhFile), "utf8") + '\n```mermaid\nflowchart TD\n  A["开始"] --> B["完成"]\n```\n',
+  );
+  write(
+    root,
+    hkFile,
+    readFileSync(join(root, hkFile), "utf8") + '\n```mermaid\nflowchart TD\n  A["開始"] --> B["完成"]\n```\n',
+  );
+  const { problems } = checkLocales(root, { record: true });
+  assert.deepEqual(problems, []);
+});

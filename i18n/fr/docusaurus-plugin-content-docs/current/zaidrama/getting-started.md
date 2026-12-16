@@ -18,7 +18,7 @@ Ce tutoriel vous guide dans la création de votre premier court drama dans ZaiDr
 2. Démarrer un projet sur la page d'accueil avec une simple phrase, un extrait de roman ou un script, ou des images de référence ;
 3. Élaborer un brief créatif, un modèle de monde et un plan de production avec Zai dans une seule conversation ;
 4. Confirmer le devis de production et laisser Zai avancer par lots à travers les storyboards, les vidéos et le montage final ;
-5. Suivre la progression sur le tableau et les pages de lots, et retourner localement tout segment qui ne vous satisfait pas ;
+5. Suivre la progression dans Vue d'ensemble et les pages de storyboards/lots, et retourner localement tout segment qui ne vous satisfait pas ;
 6. Prévisualiser et télécharger la vidéo finale et le package modifiable.
 
 ## Temps et coût estimés {#time-and-cost}
@@ -47,26 +47,25 @@ Le menu du compte dans le coin inférieur gauche de la barre latérale donne acc
 
 | Entrée | Objectif |
 | --- | --- |
-| Profil | Avatar, pseudo, liaison e-mail, changement de mot de passe, appareils connectés, suppression du compte |
-| Centre de récompenses | Récompenses de connexion quotidienne, récompenses de parrainage |
-| Facturation et solde | Solde disponible, détails du solde, historique des achats, rechargement |
-| Stockage | Capacité utilisée, utilisation par projet, nettoyage des versions historiques |
-| Aide et commentaires | Assistance client en ligne |
-| Paramètres | Apparence et langue, jetons API (pour que les outils externes accèdent à ZaiDrama ; distincts des clés API de la console développeur), à propos, journaux de diagnostic |
+| Facturation et solde | Affiche votre solde USD en ligne ; cliquez pour consulter le solde disponible, les détails de facturation, l'historique des achats et recharger |
+| Centre de récompenses | Récompenses de connexion quotidienne et récompenses de parrainage |
+| Thème clair / sombre | Basculer entre l'apparence claire et sombre |
+| Langue | Changer la langue d'affichage de l'interface |
+| Paramètres | Profil, gestion du stockage, Jetons d'accès (pour que les outils externes et clients MCP accèdent à ZaiDrama ; distincts des clés API de la console développeur), téléchargements d'applications natives, à propos et journaux de diagnostic |
 
-Le badge de solde dans la barre supérieure affiche votre solde actuel en USD ; cliquez dessus pour consulter les détails d'utilisation.
+Votre solde actuel en USD s'affiche en ligne dans la barre supérieure et le menu du compte ; cliquez dessus pour consulter les détails d'utilisation. Pour obtenir une assistance humaine, contactez le support en ligne via « Aide et commentaires ».
 
 ## 2. Démarrer un projet depuis la page d'accueil {#start-conversation}
 
 ### 2.1 Dites ce que vous voulez créer {#creative-intent}
 
-Le titre de la page d'accueil demande : « Que voulez-vous transformer en vidéo aujourd'hui ? » Saisissez l'un des points de départ suivants dans la zone de saisie :
+La page d'accueil affiche un message d'accueil adapté à l'heure de la journée au-dessus de la zone de saisie, avec trois capsules d'intention en dessous — **« Court drama », « E-commerce » et « Image et vidéo »** — ainsi qu'un tiroir de canevas libre. Choisissez une capsule d'intention pour démarrer rapidement, ou saisissez directement votre besoin dans la zone de saisie :
 
 - Une idée d'histoire ou un objectif créatif unique ;
 - Un extrait de roman, un script, un synopsis ou une présentation de produit ;
 - Vos exigences concernant le style artistique, la durée, le format d'image ou le public cible.
 
-Les entrées de démarrage rapide sous la zone de saisie peuvent vous aider à commencer : « Importer un roman / script » ouvre directement le sélecteur de fichiers ; « J'ai une idée », « Écrire un épisode d'une introduction de drama viral » et « Tourner une publicité pour un produit » remplissent simplement une invite d'une ligne dans la zone de saisie sans l'envoyer à votre place.
+Si vous souhaitez générer librement des images ou des vidéos sur un graphe de nœuds, ouvrez le tiroir de canevas libre depuis la page d'accueil pour accéder au [Canevas créatif](./canvas.md).
 
 ### 2.2 Joindre des documents {#source-intake}
 
@@ -87,10 +86,10 @@ Lorsque vous envoyez votre premier message, ZaiDrama crée un projet et vous am�
 La page du projet est divisée en trois zones :
 
 - **Zone principale : conversation Zai**. C'est ici que vous formulez des demandes, répondez aux questions et confirmez les devis ; Zai y rend compte de ce qu'il a fait à chaque étape.
-- **Côté droit : établi**. Redimensionnable par glissement et repliable. Le « Tableau » est toujours épinglé à l'extrême gauche ; cliquez sur « + » pour ouvrir « Lots », « Documents », « Bibliothèque d'assets » et « Infos du projet ». Lorsque le projet comporte des produits, « Produits » apparaît également. Chaque page est un onglet fermable.
+- **Côté droit : établi**. Redimensionnable par glissement et repliable. Permet de naviguer entre les onglets **« Assets », « Vue d'ensemble », « Configuration », « Storyboards », « Documents », « Produits », « Canevas » et « Paramètres du projet »** (les anciens onglets « Infos du projet » et « Paramètres du projet » sont désormais réunis dans « Paramètres du projet » ; « Produits » apparaît lorsque le projet comporte des produits). Chaque page s'ouvre comme un onglet de l'établi.
 - **Côté gauche : aperçu de la progression de production**. Affiche l'étape actuelle parmi « Préproduction / Écriture du script / Préparation des assets / Production épisode par épisode / Livraison finale ».
 
-Lors de votre première entrée dans un projet, l'établi ouvre automatiquement la page correspondant à l'étape actuelle de Zai ; ensuite, c'est à vous de choisir la page vers laquelle basculer. L'étiquette de statut au centre de la barre supérieure (par exemple, « Production · Storyboards 8/11 » ou « Décision requise ») vous ramène au tableau en un clic.
+Lors de votre première entrée dans un projet, l'établi ouvre automatiquement la page correspondant à l'étape actuelle de Zai ; ensuite, c'est à vous de choisir la page vers laquelle basculer. L'étiquette de statut au centre de la barre supérieure (par exemple, « Production · Storyboards 8/11 » ou « Décision requise ») vous ramène à la Vue d'ensemble en un clic.
 
 ## 4. Finaliser le plan avec Zai {#confirm-project}
 
@@ -146,9 +145,9 @@ Les entrées que vous ajoutez dans la bibliothèque d'assets sont automatiquemen
 
 ## 6. Suivre la production {#run-production}
 
-### 6.1 Tableau et statut {#production-gates}
+### 6.1 Vue d'ensemble et statut {#production-gates}
 
-Une fois la production commencée, le « Tableau » devient le tableau de production :
+Une fois la production commencée, l'onglet « Vue d'ensemble » résume l'avancement en temps réel :
 
 - **Progression par poste** : Les cinq postes : Plan et script, Images de décor, Storyboards, Vidéos et Montage final ;
 - **Décision requise** : Par exemple, une étape a dépassé son budget et attend une confirmation, ou un poste présente plusieurs éléments en échec ;
@@ -189,24 +188,25 @@ Le lecteur de segment vidéo fournit :
 - Pour les segments de narration, le basculement entre « Coupe audio originale » et « Superposition TTS » ;
 - « Télécharger le package modifiable » : un zip contenant la vidéo, l'audio de narration, les sous-titres (`.vtt` / `.srt`) et un fichier de description, pour un montage ultérieur dans d'autres logiciels vidéo.
 
-La taille, la position, la couleur et la police des sous-titres sont réglables sous « Infos du projet → Style des sous-titres » et prennent effet à partir de la prochaine compilation.
+La taille, la position, la couleur et la police des sous-titres sont réglables sous « Paramètres du projet → Style des sous-titres » et prennent effet à partir de la prochaine compilation.
 
-Nous vous recommandons de télécharger les vidéos finales et les documents que vous devez conserver à long terme.
+Pour sauvegarder un projet complet, utilisez **« Exporter le package du projet »** dans « Paramètres du projet » afin de télécharger une archive ZIP contenant les assets, canevas et documents du projet. Nous vous recommandons de télécharger les vidéos finales et les documents que vous devez conserver à long terme.
 
 ## 8. Modèles et paramètres {#provider-boundary}
 
-La section « Paramètres d'épisode » de la page « Infos du projet » propose deux modes :
+L'onglet « Paramètres du projet » unifie les informations du projet et les paramètres d'épisode, avec deux modes :
 
 - **Mode automatique** : Choisissez uniquement la « Qualité vidéo » (Rapide / Standard / Haute qualité) et le format d'image (Portrait 9:16 / Paysage 16:9) ; la plateforme décide du modèle.
 - **Mode Pro** : Choisissez le modèle et la résolution par cas d'usage (image vers vidéo, référence vers vidéo, texte vers image, image vers image), avec la valeur par défaut « Suivre le routage global » ; vous pouvez également définir s'il faut générer de l'audio et le style du projet.
 
-Les deux modes vous permettent de définir le mode de diffusion de la narration (voix off en post-production ou voix off TTS) et le style des sous-titres. L'élément « Paramètres du projet… » dans le menu du projet vous permet de modifier le style du projet ainsi que le modèle, la voix et la vitesse de la voix off de narration. Le modèle conversationnel utilisé par Zai est configuré par la plateforme et ne peut pas être sélectionné par les utilisateurs.
+Dans les deux modes, vous pouvez configurer directement dans « Paramètres du projet » le mode de diffusion de la narration (voix off en post-production ou voix off TTS), le modèle, la voix et la vitesse de narration, ainsi que le style des sous-titres. Le modèle conversationnel utilisé par Zai est configuré par la plateforme et ne peut pas être sélectionné par les utilisateurs.
 
 Les modèles sélectionnables proviennent uniquement des candidats actuellement ouverts sur la plateforme. Lorsqu'une capacité est indisponible, qu'une tâche échoue ou que la facturation semble incorrecte, vérifiez d'abord la raison de l'échec dans la conversation ; si le problème persiste, contactez l'assistance client en ligne via « Aide et commentaires ». Ne collez jamais de clé API ou de mot de passe dans la conversation.
 
 ## 9. Prochaines étapes {#next-steps}
 
 - Lisez [Flux de travail créatifs](./workflows.md) pour en savoir plus sur les segments, les lots, la validation automatique et les points de confirmation ;
-- Lisez [Toile créative](./canvas.md) pour expérimenter librement avec des images et des vidéos en dehors des projets ;
-- Lisez [Modèles et capacités](./models.md) pour comprendre les limites de capacité de chaque cas d'usage ;
+- Lisez [Canevas créatif](./canvas.md) pour découvrir les canevas autonomes et de projet ainsi que la collaboration en temps réel ;
+- Lisez [Modèles et capacités](./models.md) pour comprendre les limites de capacité et les politiques de modèles ;
+- Lisez [MCP pour Claude Code et Codex](./mcp.md) pour connecter des agents de codage IA à ZaiDrama avec des jetons d'accès ;
 - Consultez la [FAQ](./faq.md) si vous rencontrez des problèmes de compte, de production ou de téléchargement.

@@ -35,8 +35,8 @@ Lorsque vous utilisez la sélection par défaut, la plateforme choisit le modèl
 
 | Emplacement | Ce que vous pouvez choisir |
 | --- | --- |
-| Infos du projet → Paramètres des épisodes → Mode Auto | Aucune sélection de modèle ; choisissez uniquement la « Qualité vidéo » (Rapide / Standard / Haute qualité) et le format d'image. La plateforme sélectionne les modèles selon le niveau de qualité |
-| Infos du projet → Paramètres des épisodes → Mode Pro | Choisissez les modèles et les résolutions séparément pour l'image vers vidéo, la référence vers vidéo, le texte vers image et l'image vers image ; par défaut sur « Suivre le routage global » |
+| Paramètres du projet → Paramètres des épisodes → Mode Auto | Aucune sélection de modèle ; choisissez uniquement la « Qualité vidéo » (Rapide / Standard / Haute qualité) et le format d'image. La plateforme sélectionne les modèles selon le niveau de qualité |
+| Paramètres du projet → Paramètres des épisodes → Mode Pro | Choisissez les modèles et les résolutions séparément pour l'image vers vidéo, la référence vers vidéo, le texte vers image et l'image vers image ; par défaut sur « Suivre le routage global » |
 | Paramètres du projet → Voix off de narration | Modèle de narration par défaut, voix de narration et débit de parole |
 | Canevas créatif → Panneau de génération du nœud | Le modèle utilisé pour cette génération |
 
@@ -59,13 +59,25 @@ La plateforme déclare les capacités pour chaque modèle spécifique, plutôt q
 
 Les requêtes qui dépassent les capacités déclarées d'un modèle (par exemple, passer une image de fin à un modèle qui ne prend pas en charge les images de fin) sont explicitement rejetées avant la soumission, et ne sont jamais remplacées silencieusement par un modèle que vous n'avez pas choisi.
 
-## 4. Frais et crédits {#credits-and-usage}
+## 4. Modèles sans restriction et politiques de contenu {#uncensored-models}
+
+Les modèles standards sont utilisés par défaut. Les comptes adultes vérifiés (18+) peuvent activer volontairement les **modèles d'image et de vidéo sans restriction (Uncensored)** dans les paramètres du compte, puis définir une politique par projet ou par canevas :
+
+| Politique | Libellé dans l'interface | Comportement |
+| --- | --- | --- |
+| `off` | Standard | Utilise uniquement les modèles standards (par défaut) |
+| `on_demand` | À la demande | Privilégie les modèles standards ; bascule vers un modèle sans restriction uniquement lorsque la demande dépasse les limites des modèles standards |
+| `prefer_uncensored` | Toujours | Privilégie les modèles d'image et de vidéo sans restriction pour la génération |
+
+Quelle que soit la politique choisie, toute génération payante affiche toujours un devis clair et une demande de confirmation avant exécution.
+
+## 5. Frais et crédits {#credits-and-usage}
 
 Les utilisateurs doivent consulter le solde disponible et le détail du solde dans « Facturation et solde » sous le menu du compte. La plateforme enregistre l'objectif, le modèle, le statut et le coût (en USD) de chaque génération ; chaque génération est facturée selon « tarif × utilisation », précis à 0,0001 $ près avec un minimum de 0,0001 $. Les résultats de facturation sont reflétés dans le détail du solde.
 
 Si vous rencontrez un solde insuffisant ou des frais anormaux, notez le nom du projet et l'heure de l'incident, puis contactez le support en ligne via « Aide et commentaires ». Ne cliquez pas de manière répétée sur générer et ne tentez pas de contourner les vérifications de crédit.
 
-## 5. Dépannage {#troubleshooting}
+## 6. Dépannage {#troubleshooting}
 
 ### Côté utilisateur {#user-troubleshooting}
 

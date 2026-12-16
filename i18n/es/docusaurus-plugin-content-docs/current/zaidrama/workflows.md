@@ -14,15 +14,15 @@ Como director, describe el resultado que buscas. Zai te ayuda a preparar un plan
 
 ```mermaid
 flowchart TD
-    A["Idea / novel / screenplay / product"] --> B["Creative brief"]
-    B --> C["World model"]
-    C --> D["Production blueprint (segments)"]
-    D --> E["Production confirmation"]
-    E --> F["Batch-by-batch production: script → character sheets → storyboards → video"]
-    F --> G["Automatic checks"]
-    G -->|Issues found| H["Local repair / reshoot"]
+    A["Idea / novela / guion / producto"] --> B["Propuesta creativa"]
+    B --> C["Modelo de mundo"]
+    C --> D["Plan de producción (segmentos)"]
+    D --> E["Confirmación de producción"]
+    E --> F["Producción por lotes: guion → fichas de personaje → guiones gráficos → vídeo"]
+    F --> G["Comprobaciones automáticas"]
+    G -->|Con incidencias| H["Reparación local / nuevo rodaje"]
     H --> G
-    G --> I["Episode cutting and final delivery"]
+    G --> I["Corte de episodios y entrega final"]
 ```
 
 - Un proyecto tiene una única conversación con Zai que va desde la discusión del plan hasta el corte final. No hay asistentes separados de «fase de creación» y «fase de producción».
@@ -129,9 +129,9 @@ Adecuado para escaparates de producto y segmentos donde la coherencia de identid
 ## 6. Audio {#voice-and-audio}
 
 - **Diálogo**: las voces las genera directamente el modelo de vídeo.
-- **Narración**: un proyecto tiene un único método de entrega de narración, que eliges en los Parámetros del episodio, bajo «Información del proyecto»:
+- **Narración**: un proyecto tiene un único método de entrega de narración, que eliges en los Parámetros del episodio, bajo «Ajustes del proyecto»:
   - **Doblar en posproducción** (predeterminado): el corte final no contiene voz de narración, y grabas tú mismo la voz en off después de exportar;
-  - **Voz TTS**: la plataforma sintetiza la voz en off para los segmentos de narración; puedes elegir el modelo de voz de narración, la voz y la velocidad en los ajustes del proyecto.
+  - **Voz TTS**: la plataforma sintetiza la voz en off para los segmentos de narración; puedes elegir el modelo de voz de narración, la voz y la velocidad en «Ajustes del proyecto».
 - El TTS se aplica solo a los segmentos con texto de narración; cuando un lote es todo diálogo, la opción TTS no aparece.
 - La plataforma no genera música de fondo.
 
@@ -149,7 +149,7 @@ Puedes empezar solo con una parte del trabajo, por ejemplo «rueda primero el ep
 - Un **segmento** es la unidad de producción más pequeña dentro de un lote.
 - Un **episodio** es la unidad de entrega: la plataforma corta cada episodio a partir de la secuencia de segmentos según la duración objetivo, aterrizando en un gancho de final de episodio cuando es posible; un episodio se monta solo cuando todos sus segmentos están listos, y los límites de episodio ya publicados se congelan.
 
-El «Panel» del espacio de trabajo muestra el progreso en cinco estaciones —«Plan y guion / Fichas de referencia / Guiones gráficos / Vídeos / Corte final»— y la página «Lotes» te permite previsualizar, revisar y revisar lote a lote.
+La pestaña «Resumen» del espacio de trabajo muestra el progreso en cinco estaciones —«Plan y guion / Fichas de referencia / Guiones gráficos / Vídeos / Corte final»— y las páginas de «Guiones gráficos» y lotes te permiten previsualizar, revisar y corregir lote a lote.
 
 ## 8. Estado de los recursos {#artifact-currency}
 

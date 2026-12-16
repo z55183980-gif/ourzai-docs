@@ -20,7 +20,7 @@
     "description": "The label for category 'API 接入' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.模型接入": {
-    "message": "按型號接入",
+    "message": "按模型接入",
     "description": "The label for category '模型接入' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.编程工具接入": {

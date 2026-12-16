@@ -1,7 +1,7 @@
 ---
 id: canvas
 title: "Canevas créatif"
-description: "La canevas créatif ZaiDrama : génération sur les nœuds, Zai sur la toile, confirmation avant génération, historique des versions et partage."
+description: "Le canevas créatif ZaiDrama : canevas autonomes et de projet, génération sur les nœuds, Zai sur la toile, collaboration multijoueur en temps réel, espaces d’équipe et partage."
 sidebar_position: 3
 update_docs: engine-b
 ---
@@ -12,9 +12,9 @@ La Canevas créatif est une toile infinie où vous pouvez librement organiser de
 
 ## 1. Relation entre les toiles et les projets {#canvas-and-projects}
 
-- Une toile vous appartient personnellement et n’est rattachée à aucun projet ; les projets ne lisent pas non plus le contenu des toiles.
-- Une toile n’est pas un second pipeline de production : elle ne comporte ni script, ni lots, ni livraison de montage final, et ses résultats générés n’entrent pas automatiquement dans un projet.
-- Les deux se connectent via la **bibliothèque de ressources globale** : les images d’une toile peuvent être envoyées avec « Enregistrer dans la bibliothèque de ressources », et un projet les réutilise avec « Depuis la bibliothèque » sur sa page Bibliothèque de ressources ; l’onglet « Ressources » dans la barre latérale de la toile peut également placer du contenu de la bibliothèque de ressources sur la toile.
+- **Canevas autonomes et liés aux projets** : vous pouvez créer des canevas autonomes indépendants de tout projet pour explorer des styles ou produire des vidéos courtes isolées, ou ouvrir un canevas lié au projet dans l’onglet « Canevas » de l’établi afin de collaborer avec les ressources et documents du projet.
+- Un canevas ne remplace pas le pipeline de production par script et par lots : il repose sur l’orchestration libre par nœuds pour l’idéation, la validation de concepts, le peaufinage d’un plan ou la réalisation de courtes vidéos autonomes.
+- Les deux se connectent via la **bibliothèque de ressources globale** : les images d’une toile peuvent être envoyées avec « Enregistrer dans la bibliothèque de ressources », et un projet les réutilise avec « Depuis la bibliothèque » sur sa page Configuration / Bibliothèque de ressources ; l’onglet « Ressources » dans la barre latérale de la toile peut également placer du contenu de la bibliothèque de ressources sur la toile.
 
 Utilisez un projet lorsque vous devez tourner une histoire complète sous forme de mini-série en plusieurs épisodes ; utilisez une toile lorsque vous souhaitez d’abord expérimenter librement avec des visuels, ou simplement créer quelques vidéos autonomes.
 
@@ -94,6 +94,11 @@ Lorsqu’une génération est payante, par défaut Zai affiche d’abord une bar
 - Les versions que vous créez avec « Enregistrer la version » et que vous nommez ne sont pas nettoyées automatiquement ;
 - Vous pouvez « Restaurer cette version » ou « Enregistrer comme nouvelle toile ».
 
-## 7. Partage {#share}
+## 7. Collaboration, espaces d’équipe et partage {#share}
 
-« Partager » dans la barre supérieure peut générer un **lien en lecture seule** : toute personne disposant du lien peut consulter cette toile sans se connecter, mais ne peut pas la modifier. Vous pouvez « Révoquer le lien » à tout moment, et le lien cesse de fonctionner immédiatement après sa révocation.
+Le Canevas créatif prend en charge à la fois la **collaboration multijoueur en temps réel** et le **partage public en lecture seule**, avec des autorisations distinctes :
+
+- **Collaboration en temps réel et commentaires par image** : plusieurs collaborateurs peuvent modifier simultanément les nœuds et les connexions en temps réel et laisser des commentaires de révision sur des images ou des nœuds.
+- **Espaces d’équipe et portefeuilles partagés** : organisez vos canevas partagés dans un espace d’équipe avec des **portefeuilles partagés d’équipe** optionnels et des **plafonds de dépenses** par membre (ou en utilisant le portefeuille personnel de chaque membre). Les conversations personnelles avec Zai restent privées.
+- **Liens de collaboration par rôle et invitations à usage unique** : invitez des collaborateurs via des liens basés sur les rôles (éditeur ou lecteur) ou des invitations à usage unique pour un contrôle d’accès plus fin.
+- **Liens publics en lecture seule** : générez un **lien en lecture seule** distinct depuis « Partager » dans la barre supérieure afin que toute personne disposant du lien puisse consulter la toile sans se connecter ni pouvoir la modifier. Vous pouvez « Révoquer le lien » à tout moment, avec effet immédiat.

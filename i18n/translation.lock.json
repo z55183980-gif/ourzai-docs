@@ -2,7 +2,7 @@
   "docs/api/endpoints.md": "b533350802457ae65669abadbbd6d7e642cac67b0a14d1b24da0601d22090379",
   "docs/api/errors.md": "1b727f5bb15d6afc784e9cabbfee1888209cc2806d58c51a0a7aa334da3853de",
   "docs/api/quickstart.md": "36b4d2bab10c02e8a21fd819bb439b6b1dd991493c8d933d84d41ae53046449f",
-  "docs/index.mdx": "7a98276349091a487fb9f07a0ec14d7b8563e4bc126ed3fca70fbd67aa550fff",
+  "docs/index.mdx": "5d2308a3ea9f318377e1f2b4de4b9269308cabfc7de9167ad1e635f10fba66f3",
   "docs/platform/account.md": "7e42d91416ef7e10f43a178798f0479e8f4094450f73c758a41ee8260b11cc88",
   "docs/platform/overview.md": "f25e786c2a1dddb16899e3a13659a195414501df498bf9ca3ed87f2324df93b3",
   "docs/zai/appearance-and-relationship.md": "4b14d58d4a34d277b434624828f7dcd9a96a4c4ca82f8cddab9a9802955b8e3f",
@@ -11,11 +11,11 @@
   "docs/zai/getting-started.md": "f52b1da0ac2f10d57c2e3e3505151cc716bd221f925cf844287fbff8c69457a3",
   "docs/zai/memory-and-data.md": "d30b19ae7ae2422d8235221e089e1197b980455dfa6fde1a03a52012f22b0e9b",
   "docs/zai/plans-and-usage.md": "1a90b79585246b43e37f77330d8a7ecd9b4f01b55798332213402ad43697de1a",
-  "docs/zaidrama/canvas.md": "da8c492e32c3f1f8f8f5b3a5eb0f905a42e0589d6f0f60391b2ebc48cfdc3450",
-  "docs/zaidrama/faq.md": "367ab770e3cbaf144db0d391cae78d954197f5bd77da7b272d195ea422e08449",
-  "docs/zaidrama/getting-started.md": "7a2cca012a095cdbb3b824c4009eaa3c47df6d2f319d332388fe668e4795022a",
-  "docs/zaidrama/models.md": "412b6338307464ceb70ae2279ceb35e896cf0b439f5a56c8b44f9936356600f5",
-  "docs/zaidrama/workflows.md": "4fc0878df65408c3059f17cbe54a9376b7ed8ed4daa57501c4d568be610120f6",
+  "docs/zaidrama/canvas.md": "b3a3a57d1e5e49b322cb22a72d2123c2649b5dcee8a5f9af5cbf7998c08d5d31",
+  "docs/zaidrama/faq.md": "f2cf56829659b7a9fe3b60455e2c04d2654e946966cbaaaaf622013dbcd00b11",
+  "docs/zaidrama/getting-started.md": "afae4142c8a1d88d9049ab882ece4e1ce301e3e89ddde05a648f79fa129dc42e",
+  "docs/zaidrama/models.md": "437030a0ab1ae1843d1a0d824ca0af7d5b5820fd857c05d83cf813da923263d3",
+  "docs/zaidrama/workflows.md": "43a63da817918d6cfeec736f351b568e40e343423437184098c7e1b0caf665d4",
   "docs/api/models.md": "745b178f776f2dfa0b44c265888330ea68ff0581bed6aa7063820d912bde58fa",
   "docs/api/models/gpt-6-astra.md": "c00054d3504ed52f12597295424c25d63ea1956bab106449d920df307826ad14",
   "docs/api/models/gpt-6-sol.md": "eade71e0f1b88751225d2f3e440d14969a15335a1f58a70987ce4f5c072608e7",
@@ -41,5 +41,5 @@
   "docs/api/tools/cursor.md": "94b6bac3f51046b64853f7a8df1b415993025ba986c5d1b966cb85f918ef566f",
   "docs/api/tools/tools.md": "de615ce84cfd94e6af4b1786e3c72a338c9f91b0b18008866966b1a0295babda",
   "docs/api/tools/key-tool.mdx": "bdb9880d166e276d68c054174beb769e902b59c213ec499167f8b01bbfff7616",
-  "docs/zaidrama/mcp.md": "bad9b39d09b9b87e3853702bc5f87c28b0301090de6e4be81ed2aa0c8e330c14"
+  "docs/zaidrama/mcp.md": "a220b330346eea2375c5ae733a51f17d580979f720ddb00274779a06eecc2ed2"
 }

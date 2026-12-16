@@ -18,7 +18,7 @@ Sau khi hoàn thành hướng dẫn này, bạn sẽ có thể:
 2. Bắt đầu một dự án trên trang chủ chỉ với một câu, một đoạn trích tiểu thuyết hoặc kịch bản, hoặc hình ảnh tham khảo;
 3. Phát triển bản tóm tắt sáng tạo, mô hình thế giới và bản thiết kế sản xuất với Zai trong một cuộc trò chuyện duy nhất;
 4. Xác nhận báo giá sản xuất và để Zai tiến hành qua các phân cảnh, video và bản cắt cuối cùng theo từng lô;
-5. Theo dõi tiến độ trên bảng và các trang lô, và quay lại cục bộ bất kỳ phân đoạn nào bạn chưa hài lòng;
+5. Theo dõi tiến độ trên Tổng quan và các trang bảng phân cảnh/lô, và quay lại cục bộ bất kỳ phân đoạn nào bạn chưa hài lòng;
 6. Xem trước và tải xuống video hoàn chỉnh cùng gói có thể chỉnh sửa.
 
 ## Thời gian và chi phí ước tính {#time-and-cost}
@@ -47,26 +47,25 @@ Menu tài khoản ở góc dưới bên trái của thanh bên cung cấp:
 
 | Mục | Mục đích |
 | --- | --- |
-| Profile | Ảnh đại diện, biệt danh, liên kết email, đổi mật khẩu, thiết bị đăng nhập, xóa tài khoản |
-| Rewards Center | Phần thưởng đăng nhập hằng ngày, phần thưởng giới thiệu |
-| Billing & Balance | Số dư khả dụng, chi tiết số dư, lịch sử mua, nạp tiền |
-| Storage | Dung lượng đã dùng, mức sử dụng theo từng dự án, dọn dẹp các phiên bản cũ |
-| Help & Feedback | Hỗ trợ khách hàng trực tuyến |
-| Settings | Giao diện và ngôn ngữ, API token (dành cho các công cụ bên ngoài truy cập ZaiDrama; khác với API key của bảng điều khiển nhà phát triển), giới thiệu, nhật ký chẩn đoán |
+| Thanh toán & Số dư | Hiển thị trực tiếp số dư USD hiện tại; nhấp để xem số dư khả dụng, chi tiết thanh toán, lịch sử mua và nạp tiền |
+| Trung tâm phần thưởng | Phần thưởng đăng nhập hằng ngày và phần thưởng giới thiệu |
+| Giao diện Sáng / Tối | Chuyển đổi giữa giao diện sáng và tối |
+| Ngôn ngữ | Thay đổi ngôn ngữ hiển thị của giao diện |
+| Cài đặt | Hồ sơ, quản lý bộ nhớ, Mã truy cập (Access tokens — dành cho công cụ bên ngoài và máy khách MCP truy cập ZaiDrama; khác với khóa API của bảng điều khiển nhà phát triển), tải ứng dụng gốc, giới thiệu và nhật ký chẩn đoán |
 
-Huy hiệu số dư trên thanh trên cùng hiển thị số dư USD hiện tại của bạn; nhấp vào đó để xem chi tiết sử dụng.
+Số dư USD hiện tại được hiển thị trực tiếp trên thanh trên cùng và trong menu tài khoản; nhấp vào để xem chi tiết sử dụng. Khi cần hỗ trợ trực tiếp, hãy liên hệ bộ phận hỗ trợ trực tuyến qua "Trợ giúp & Phản hồi".
 
 ## 2. Bắt đầu dự án từ trang chủ {#start-conversation}
 
 ### 2.1 Nói những gì bạn muốn làm {#creative-intent}
 
-Tiêu đề trang chủ là "What do you want to turn into a video today?" Hãy viết bất kỳ điểm khởi đầu nào sau đây vào hộp nhập:
+Trang chủ hiển thị lời chào theo thời điểm trong ngày phía trên ô nhập, cùng ba nút mục đích ngay bên dưới — **"Phim ngắn", "Thương mại điện tử" và "Hình ảnh & Video"** — kèm ngăn kéo canvas tự do. Bạn có thể chọn nhanh một nút mục đích hoặc viết bất kỳ yêu cầu nào trực tiếp vào ô nhập:
 
 - Một ý tưởng câu chuyện hoặc một mục tiêu sáng tạo duy nhất;
 - Một đoạn trích tiểu thuyết, kịch bản, dàn ý hoặc giới thiệu sản phẩm;
 - Yêu cầu của bạn về phong cách nghệ thuật, thời lượng, tỷ lệ khung hình hoặc đối tượng khán giả.
 
-Các mục khởi đầu nhanh bên dưới hộp nhập có thể giúp bạn bắt đầu: "Upload Novel / Script" mở trực tiếp bộ chọn tệp; "I Have an Idea," "Write an Episode of a Viral Drama Opening," và "Shoot an Ad for a Product" chỉ điền sẵn một lời nhắc một dòng vào hộp nhập mà không gửi thay bạn.
+Nếu muốn tự do tạo ảnh hoặc video trên sơ đồ nút, bạn có thể mở ngăn kéo canvas tự do ngay từ trang chủ để vào [Không gian sáng tạo](./canvas.md).
 
 ### 2.2 Đính kèm tài liệu {#source-intake}
 
@@ -87,10 +86,10 @@ Khi bạn gửi tin nhắn đầu tiên, ZaiDrama sẽ tạo một dự án và 
 Trang dự án được chia thành ba khu vực:
 
 - **Khu vực chính: Cuộc trò chuyện với Zai**. Đây là nơi bạn đưa ra yêu cầu, trả lời câu hỏi và xác nhận báo giá; Zai báo cáo những gì nó đã làm ở từng bước tại đây.
-- **Bên phải: Bàn làm việc**. Có thể thay đổi kích thước bằng cách kéo và thu gọn. "Board" luôn được ghim ở ngoài cùng bên trái; nhấp "+" để mở "Batches," "Documents," "Asset Library," và "Project Info." Khi dự án có sản phẩm, "Products" cũng xuất hiện. Mỗi trang là một tab có thể đóng.
+- **Bên phải: Bàn làm việc**. Có thể thay đổi kích thước bằng cách kéo và thu gọn. Hỗ trợ chuyển đổi giữa các tab gồm **"Tài nguyên", "Tổng quan", "Thiết lập", "Bảng phân cảnh", "Tài liệu", "Sản phẩm", "Canvas" và "Cài đặt dự án"** ("Thông tin dự án" và "Cài đặt dự án" trước đây nay đã được hợp nhất vào "Cài đặt dự án"; tab "Sản phẩm" xuất hiện khi dự án có tài nguyên sản phẩm). Mỗi trang mở như một tab của bàn làm việc.
 - **Bên trái: Đề cương tiến độ sản xuất**. Hiển thị giai đoạn hiện tại qua "Pre-production / Scriptwriting / Asset Preparation / Episode-by-Episode Production / Final Delivery."
 
-Khi bạn lần đầu vào một dự án, bàn làm việc tự động mở trang tương ứng với giai đoạn hiện tại của Zai; sau đó, việc chuyển sang trang nào là tùy bạn. Nhãn trạng thái ở giữa thanh trên cùng (ví dụ: "Producing · Storyboards 8/11" hoặc "Needs Your Decision") đưa bạn trở lại bảng chỉ bằng một cú nhấp.
+Khi bạn lần đầu vào một dự án, bàn làm việc tự động mở trang tương ứng với giai đoạn hiện tại của Zai; sau đó, việc chuyển sang trang nào là tùy bạn. Nhãn trạng thái ở giữa thanh trên cùng (ví dụ: "Producing · Storyboards 8/11" hoặc "Needs Your Decision") đưa bạn trở lại Tổng quan chỉ bằng một cú nhấp.
 
 ## 4. Hoàn thiện kế hoạch với Zai {#confirm-project}
 
@@ -146,9 +145,9 @@ Các mục bạn thêm vào thư viện tài sản sẽ tự động được th
 
 ## 6. Theo dõi quá trình sản xuất {#run-production}
 
-### 6.1 Bảng và trạng thái {#production-gates}
+### 6.1 Tổng quan và trạng thái {#production-gates}
 
-Sau khi sản xuất bắt đầu, "Board" trở thành bảng sản xuất:
+Sau khi sản xuất bắt đầu, tab "Tổng quan" tóm tắt tiến độ sản xuất theo thời gian thực:
 
 - **Tiến độ theo từng trạm**: Năm trạm—Plan & Script, Setting Images, Storyboards, Videos và Final Cut;
 - **Cần bạn quyết định**: Ví dụ, một bước vượt ngân sách và đang chờ xác nhận, hoặc một trạm có một số mục bị lỗi;
@@ -189,24 +188,25 @@ Trình phát phân đoạn video cung cấp:
 - Đối với phân đoạn tường thuật, chuyển giữa "Original Audio Cut" và "TTS Overlay";
 - "Download Editable Package": một tệp zip chứa video, âm thanh tường thuật, phụ đề (`.vtt` / `.srt`) và tệp mô tả, để chỉnh sửa thêm trong phần mềm video khác.
 
-Kích thước, vị trí, màu sắc và phông chữ phụ đề có thể điều chỉnh trong "Project Info → Subtitle Style" và có hiệu lực từ lần biên soạn tiếp theo trở đi.
+Kích thước, vị trí, màu sắc và phông chữ phụ đề có thể điều chỉnh trong "Cài đặt dự án → Kiểu phụ đề" và có hiệu lực từ lần biên soạn tiếp theo trở đi.
 
-Chúng tôi khuyên bạn nên tải xuống các video hoàn chỉnh và tài liệu cần giữ lâu dài.
+Để sao lưu toàn bộ dự án, hãy dùng **"Xuất gói dự án"** trong "Cài đặt dự án" để tải xuống tệp lưu trữ ZIP chứa tài nguyên, canvas và tài liệu của dự án. Chúng tôi khuyên bạn nên tải xuống các video hoàn chỉnh và tài liệu cần giữ lâu dài.
 
 ## 8. Mô hình và tham số {#provider-boundary}
 
-Mục "Episode Parameters" trên trang "Project Info" có hai chế độ:
+Tab "Cài đặt dự án" hợp nhất thông tin dự án và tham số tập phim, cung cấp hai chế độ:
 
 - **Auto mode**: Chỉ chọn "Video Quality" (Fast / Standard / High Quality) và tỷ lệ khung hình (Portrait 9:16 / Landscape 16:9); nền tảng quyết định mô hình.
 - **Pro mode**: Chọn mô hình và độ phân giải theo từng trường hợp sử dụng (image-to-video, reference-to-video, text-to-image, image-to-image), mặc định là "Follow Global Routing"; bạn cũng có thể đặt có tạo âm thanh hay không và phong cách dự án.
 
-Cả hai chế độ đều cho phép bạn đặt phương thức truyền tải lời tường thuật (lồng tiếng hậu kỳ hoặc lồng tiếng TTS) và kiểu phụ đề. Mục "Project Settings…" trong menu dự án cho phép bạn thay đổi phong cách dự án và mô hình, giọng nói, tốc độ lồng tiếng tường thuật. Mô hình hội thoại mà Zai sử dụng do nền tảng cấu hình và người dùng không thể chọn.
+Trong cả hai chế độ, bạn đều có thể thiết lập ngay tại "Cài đặt dự án" phương thức truyền tải lời tường thuật (lồng tiếng hậu kỳ hoặc lồng tiếng TTS), mô hình/giọng đọc/tốc độ tường thuật cũng như kiểu phụ đề. Mô hình hội thoại mà Zai sử dụng do nền tảng cấu hình và người dùng không thể chọn.
 
 Các mô hình có thể chọn chỉ đến từ các ứng viên hiện đang mở trên nền tảng. Khi một khả năng không khả dụng, một tác vụ thất bại hoặc việc tính phí có vẻ không đúng, trước tiên hãy kiểm tra lý do thất bại trong cuộc trò chuyện; nếu vẫn chưa giải quyết được, hãy liên hệ bộ phận hỗ trợ khách hàng trực tuyến qua "Help & Feedback." Không bao giờ dán bất kỳ API Key hoặc mật khẩu nào vào cuộc trò chuyện.
 
 ## 9. Các bước tiếp theo {#next-steps}
 
 - Đọc [Luồng sáng tạo](./workflows.md) để tìm hiểu về phân đoạn, lô, xác thực tự động và các điểm xác nhận;
-- Đọc [Canvas sáng tạo](./canvas.md) để tự do thử nghiệm hình ảnh và video ngoài dự án;
-- Đọc [Mô hình & Khả năng](./models.md) để hiểu ranh giới khả năng cho từng trường hợp sử dụng;
+- Đọc [Không gian sáng tạo](./canvas.md) để tìm hiểu về canvas độc lập, canvas dự án và cộng tác nhiều người thời gian thực;
+- Đọc [Mô hình & Khả năng](./models.md) để hiểu ranh giới khả năng và chính sách mô hình cho từng trường hợp sử dụng;
+- Đọc [MCP cho Claude Code & Codex](./mcp.md) để kết nối trợ lý lập trình AI với ZaiDrama bằng mã truy cập;
 - Xem [Câu hỏi thường gặp](./faq.md) nếu bạn gặp vấn đề về tài khoản, sản xuất hoặc tải xuống.
