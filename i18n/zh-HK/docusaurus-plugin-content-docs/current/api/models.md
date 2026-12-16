@@ -30,6 +30,7 @@ update_docs: none
 | [grok-imagine-video](./models/grok-imagine-video.md) | 影片 | `videos.generations` |
 | [grok-imagine-video-1.5](./models/grok-imagine-video-1.5.md) | 影片 | `videos.generations` |
 | [minimax-h3](./models/minimax-h3.md) | 影片 | `videos.generations` |
+| [seedance-2.0-mini](./models/seedance-2.0-mini.md) | 影片 | `videos.generations` |
 | [cosyvoice2-0.5b](./models/cosyvoice2-0.5b.md) | 語音 | `audio.speech` |
 
 ## 取得即時模型清單 {#live-models}

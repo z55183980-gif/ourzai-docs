@@ -30,6 +30,7 @@ Danh mục mô tả cách tích hợp, không phản ánh trạng thái tức th
 | [grok-imagine-video](./models/grok-imagine-video.md) | Video | `videos.generations` |
 | [grok-imagine-video-1.5](./models/grok-imagine-video-1.5.md) | Video | `videos.generations` |
 | [minimax-h3](./models/minimax-h3.md) | Video | `videos.generations` |
+| [seedance-2.0-mini](./models/seedance-2.0-mini.md) | Video | `videos.generations` |
 | [cosyvoice2-0.5b](./models/cosyvoice2-0.5b.md) | Giọng nói | `audio.speech` |
 
 ## Lấy danh sách mô hình hiện tại {#live-models}

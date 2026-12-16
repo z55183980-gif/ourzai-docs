@@ -16,7 +16,7 @@
   "docs/zaidrama/getting-started.md": "7a2cca012a095cdbb3b824c4009eaa3c47df6d2f319d332388fe668e4795022a",
   "docs/zaidrama/models.md": "412b6338307464ceb70ae2279ceb35e896cf0b439f5a56c8b44f9936356600f5",
   "docs/zaidrama/workflows.md": "4fc0878df65408c3059f17cbe54a9376b7ed8ed4daa57501c4d568be610120f6",
-  "docs/api/models.md": "745b178f776f2dfa0b44c265888330ea68ff0581bed6aa7063820d912bde58fa",
+  "docs/api/models.md": "c885a2b78e33b007e3cf21687140b5e4afd7cf5816ec7dd5a963efc0d2823f2b",
   "docs/api/models/gpt-6-astra.md": "c00054d3504ed52f12597295424c25d63ea1956bab106449d920df307826ad14",
   "docs/api/models/gpt-6-sol.md": "eade71e0f1b88751225d2f3e440d14969a15335a1f58a70987ce4f5c072608e7",
   "docs/api/models/gpt-5.6-sol.md": "9c8416fcf6307cf83245fc62bb59e9ea5f5576149221145ccd58f225afb1b630",
@@ -41,5 +41,6 @@
   "docs/api/tools/cursor.md": "94b6bac3f51046b64853f7a8df1b415993025ba986c5d1b966cb85f918ef566f",
   "docs/api/tools/tools.md": "de615ce84cfd94e6af4b1786e3c72a338c9f91b0b18008866966b1a0295babda",
   "docs/api/tools/key-tool.mdx": "215e0d9b663b51db80121ae4f6e5142fe6306b0b7a3e87425ac4157f35c5820f",
-  "docs/zaidrama/mcp.md": "bad9b39d09b9b87e3853702bc5f87c28b0301090de6e4be81ed2aa0c8e330c14"
+  "docs/zaidrama/mcp.md": "bad9b39d09b9b87e3853702bc5f87c28b0301090de6e4be81ed2aa0c8e330c14",
+  "docs/api/models/seedance-2.0-mini.md": "5b1ceca61ec7c70eff60a6850370bb05bad8f96da97cb846f4c8bd2e1e6a63f7"
 }

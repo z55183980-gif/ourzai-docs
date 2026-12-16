@@ -47,6 +47,7 @@ CI 检查脚本测试、类型、Lint、格式、页面库存、模型文档、�
 | `docs/api/models/grok-imagine-video.md`         | grok-imagine-video 的接口、参数示例与完整调用                                | 未验证的能力或参数上限                   |
 | `docs/api/models/grok-imagine-video-1.5.md`     | grok-imagine-video-1.5 的接口、参数示例与完整调用                            | 未验证的能力或参数上限                   |
 | `docs/api/models/minimax-h3.md`                 | minimax-h3 的接口、参数示例与完整调用                                        | 未验证的能力或参数上限                   |
+| `docs/api/models/seedance-2.0-mini.md`          | seedance-2.0-mini 的接口、参数示例与完整调用                                 | 未验证的能力或参数上限                   |
 | `docs/api/models/cosyvoice2-0.5b.md`            | cosyvoice2-0.5b 的接口、参数示例与完整调用                                   | 未验证的能力或参数上限                   |
 | `docs/api/tools/tools.md`                       | 编程工具接入的通用三项设置、各工具所需接口与教程入口、其他 OpenAI 兼容客户端 | 单个工具的完整配置步骤                   |
 | `docs/api/tools/claude-code.md`                 | Claude Code 命令行的环境变量与 settings.json 配置                            | 具体模型名、价格和未验证的工具能力       |

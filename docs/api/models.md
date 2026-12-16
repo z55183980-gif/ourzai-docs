@@ -30,6 +30,7 @@ update_docs: none
 | [grok-imagine-video](./models/grok-imagine-video.md) | 视频 | `videos.generations` |
 | [grok-imagine-video-1.5](./models/grok-imagine-video-1.5.md) | 视频 | `videos.generations` |
 | [minimax-h3](./models/minimax-h3.md) | 视频 | `videos.generations` |
+| [seedance-2.0-mini](./models/seedance-2.0-mini.md) | 视频 | `videos.generations` |
 | [cosyvoice2-0.5b](./models/cosyvoice2-0.5b.md) | 语音 | `audio.speech` |
 
 ## 通过 API 获取实时模型列表 {#live-models}

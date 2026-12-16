@@ -30,6 +30,7 @@ Este catálogo describe la integración, no la disponibilidad en tiempo real. GE
 | [grok-imagine-video](./models/grok-imagine-video.md) | Vídeo | `videos.generations` |
 | [grok-imagine-video-1.5](./models/grok-imagine-video-1.5.md) | Vídeo | `videos.generations` |
 | [minimax-h3](./models/minimax-h3.md) | Vídeo | `videos.generations` |
+| [seedance-2.0-mini](./models/seedance-2.0-mini.md) | Vídeo | `videos.generations` |
 | [cosyvoice2-0.5b](./models/cosyvoice2-0.5b.md) | Síntesis de voz | `audio.speech` |
 
 ## Obtener la lista actual de modelos {#live-models}

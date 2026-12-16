@@ -71,9 +71,13 @@
     "source": "docs/api/models/minimax-h3.md",
     "sha256": "7506313fcc41c8bc95ca4f0672874586cbc9d231c6f2c64450fb49fd0c76e4aa"
   },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
+    "source": "docs/api/models/seedance-2.0-mini.md",
+    "sha256": "5b1ceca61ec7c70eff60a6850370bb05bad8f96da97cb846f4c8bd2e1e6a63f7"
+  },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models.md": {
     "source": "docs/api/models.md",
-    "sha256": "bcf66ee5ddd326f0d36c191116533810f061beaf6afb4d0e505336e8763c54cd"
+    "sha256": "c885a2b78e33b007e3cf21687140b5e4afd7cf5816ec7dd5a963efc0d2823f2b"
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/quickstart.md": {
     "source": "docs/api/quickstart.md",
@@ -259,9 +263,13 @@
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md",
     "sha256": "09980c6276852dca42f0124e79ccbb974acac1d1b494924b307e7a53e93ed82a"
   },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md",
+    "sha256": "cb0b35b946da09db2970169f57ae05a057fa899e1a80397230ac9f95129b7868"
+  },
   "i18n/fr/docusaurus-plugin-content-docs/current/api/models.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models.md",
-    "sha256": "4a0bb024c87f57bfac38d08542f1248dc2849c5c7c22e6b600cbf1c3752c5e09"
+    "sha256": "26b5ee703ff2b8ea4b78f551afd4b880f5b3064c6379f901725463741add213f"
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/api/quickstart.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/quickstart.md",
@@ -447,9 +455,13 @@
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md",
     "sha256": "09980c6276852dca42f0124e79ccbb974acac1d1b494924b307e7a53e93ed82a"
   },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md",
+    "sha256": "cb0b35b946da09db2970169f57ae05a057fa899e1a80397230ac9f95129b7868"
+  },
   "i18n/vi/docusaurus-plugin-content-docs/current/api/models.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models.md",
-    "sha256": "4a0bb024c87f57bfac38d08542f1248dc2849c5c7c22e6b600cbf1c3752c5e09"
+    "sha256": "26b5ee703ff2b8ea4b78f551afd4b880f5b3064c6379f901725463741add213f"
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/api/quickstart.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/quickstart.md",
@@ -635,9 +647,13 @@
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md",
     "sha256": "09980c6276852dca42f0124e79ccbb974acac1d1b494924b307e7a53e93ed82a"
   },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md",
+    "sha256": "cb0b35b946da09db2970169f57ae05a057fa899e1a80397230ac9f95129b7868"
+  },
   "i18n/ja/docusaurus-plugin-content-docs/current/api/models.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models.md",
-    "sha256": "4a0bb024c87f57bfac38d08542f1248dc2849c5c7c22e6b600cbf1c3752c5e09"
+    "sha256": "26b5ee703ff2b8ea4b78f551afd4b880f5b3064c6379f901725463741add213f"
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/api/quickstart.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/quickstart.md",
@@ -823,9 +839,13 @@
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md",
     "sha256": "09980c6276852dca42f0124e79ccbb974acac1d1b494924b307e7a53e93ed82a"
   },
+  "i18n/es/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md",
+    "sha256": "cb0b35b946da09db2970169f57ae05a057fa899e1a80397230ac9f95129b7868"
+  },
   "i18n/es/docusaurus-plugin-content-docs/current/api/models.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models.md",
-    "sha256": "4a0bb024c87f57bfac38d08542f1248dc2849c5c7c22e6b600cbf1c3752c5e09"
+    "sha256": "26b5ee703ff2b8ea4b78f551afd4b880f5b3064c6379f901725463741add213f"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/api/quickstart.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/quickstart.md",

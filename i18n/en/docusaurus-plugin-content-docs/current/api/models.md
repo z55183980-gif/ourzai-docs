@@ -30,6 +30,7 @@ This catalog describes integration, not live availability. GET /v1/models lists 
 | [grok-imagine-video](./models/grok-imagine-video.md) | Video | `videos.generations` |
 | [grok-imagine-video-1.5](./models/grok-imagine-video-1.5.md) | Video | `videos.generations` |
 | [minimax-h3](./models/minimax-h3.md) | Video | `videos.generations` |
+| [seedance-2.0-mini](./models/seedance-2.0-mini.md) | Video | `videos.generations` |
 | [cosyvoice2-0.5b](./models/cosyvoice2-0.5b.md) | Speech | `audio.speech` |
 
 ## Fetch the live model list {#live-models}

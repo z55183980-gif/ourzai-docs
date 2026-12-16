@@ -30,6 +30,7 @@ update_docs: none
 | [grok-imagine-video](./models/grok-imagine-video.md) | 動画 | `videos.generations` |
 | [grok-imagine-video-1.5](./models/grok-imagine-video-1.5.md) | 動画 | `videos.generations` |
 | [minimax-h3](./models/minimax-h3.md) | 動画 | `videos.generations` |
+| [seedance-2.0-mini](./models/seedance-2.0-mini.md) | 動画 | `videos.generations` |
 | [cosyvoice2-0.5b](./models/cosyvoice2-0.5b.md) | 音声合成 | `audio.speech` |
 
 ## 現在のモデル一覧を取得 {#live-models}
