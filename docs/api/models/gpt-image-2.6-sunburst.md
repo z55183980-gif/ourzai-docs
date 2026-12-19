@@ -1,16 +1,16 @@
 ---
-id: gpt-image-2.5-flare
-title: gpt-image-2.5-flare — 接入指南
-description: gpt-image-2.5-flare — 接入指南
-sidebar_position: 7
+id: gpt-image-2.6-sunburst
+title: gpt-image-2.6-sunburst — 接入指南
+description: gpt-image-2.6-sunburst — 接入指南
+sidebar_position: 8
 update_docs: none
 ---
 
-# gpt-image-2.5-flare — 接入指南 {#integration}
+# gpt-image-2.6-sunburst — 接入指南 {#integration}
 
 请求中的 model 使用本页的精确 ID。只能调用下表列出的接口；未列出的接口不在此型号的接入范围内。
 
-`model`: `gpt-image-2.5-flare`
+`model`: `gpt-image-2.6-sunburst`
 
 ## 模型与接口 {#endpoints}
 
@@ -85,7 +85,7 @@ def save_image(response, name):
 
 
 body = {
-    "model": "gpt-image-2.5-flare",
+    "model": "gpt-image-2.6-sunburst",
     "prompt": "A red mug on a white table",
     "n": 1,
     "size": "1024x1024",
@@ -99,7 +99,7 @@ save_image(json.loads(call("/images/generations", body, timeout=240)), "generate
 ```bash
 curl --fail-with-body https://api.ourzai.com/v1/images/edits \
   -H "Authorization: Bearer $ZAI_API_KEY" \
-  -F 'model=gpt-image-2.5-flare' \
+  -F 'model=gpt-image-2.6-sunburst' \
   -F 'prompt=Change the mug to blue' \
   -F 'image=@input.png;type=image/png' \
   -F 'n=1' -F 'size=1024x1024' -F 'response_format=b64_json' \

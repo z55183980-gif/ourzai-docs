@@ -30,7 +30,7 @@ export ZAI_API_KEY="<your-api-key>"
 
 以下は本プラットフォームでの最小構成です。全選択肢や上限値を示すものではありません。記載のない高度なパラメーターは本ガイドでは未検証です。他の提供元やモデルの制限を流用しないでください。
 
-検証済み構成は duration=6 秒、resolution=480p、aspect_ratio=16:9、テキストのみの prompt です。duration は整数です。開始・終了フレーム、reference_images、reference_audios、generate_audio、seed、watermark は本ページでは未検証です。他モデルから対応を推測しないでください。両 Grok 動画モデルは同じ手順ですが、ID と料金は別です。
+検証済み構成は duration=6 秒、resolution=480p、aspect_ratio=16:9、テキストのみの prompt です。duration は 1〜15 の整数、resolution は 480p と 720p、aspect_ratio は 16:9、9:16、1:1、4:3、3:4、3:2、2:3 に対応します。出力は同期された音声トラックを標準で含み、generate_audio は受け付けません。開始フレーム image、last_frame、最大 7 枚の reference_images に対応します（prompt では 0 番から `<IMAGE_0>`、`<IMAGE_1>`… と指定し、開始フレームがある場合は開始フレームが `<IMAGE_0>` になります）。reference_audios、seed、watermark には対応していません。両 Grok 動画モデルは同じ手順ですが、ID と料金は別です。
 
 ## 完全な呼び出し例 {#example}
 

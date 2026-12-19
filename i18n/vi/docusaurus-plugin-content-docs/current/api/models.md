@@ -22,8 +22,8 @@ Danh mục mô tả cách tích hợp, không phản ánh trạng thái tức th
 | [claude-sonnet-5-5](./models/claude-sonnet-5-5.md) | Hội thoại | `chat.completions` |
 | [claude-opus-5-5](./models/claude-opus-5-5.md) | Hội thoại | `chat.completions`, `messages`, `messages.count_tokens` |
 | [gpt-image-2](./models/gpt-image-2.md) | Hình ảnh | `images.generations`, `images.edits` |
-| [gpt-image-2.5-flare](./models/gpt-image-2.5-flare.md) | Hình ảnh | `images.generations`, `images.edits` |
-| [gpt-image-2.5-sunburst](./models/gpt-image-2.5-sunburst.md) | Hình ảnh | `images.generations`, `images.edits` |
+| [gpt-image-2.6-flare](./models/gpt-image-2.6-flare.md) | Hình ảnh | `images.generations`, `images.edits` |
+| [gpt-image-2.6-sunburst](./models/gpt-image-2.6-sunburst.md) | Hình ảnh | `images.generations`, `images.edits` |
 | [grok-imagine-image](./models/grok-imagine-image.md) | Hình ảnh | `images.generations`, `images.edits` |
 | [grok-imagine-image-2.0](./models/grok-imagine-image-2.0.md) | Hình ảnh | `images.generations`, `images.edits` |
 | [grok-imagine-image-quality](./models/grok-imagine-image-quality.md) | Hình ảnh | `images.generations`, `images.edits` |

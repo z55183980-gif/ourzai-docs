@@ -39,8 +39,8 @@ CI 检查脚本测试、类型、Lint、格式、页面库存、模型文档、�
 | `docs/api/models/claude-sonnet-5-5.md`          | claude-sonnet-5-5 的接口、参数示例与完整调用                                 | 未验证的能力或参数上限                   |
 | `docs/api/models/claude-opus-5-5.md`            | claude-opus-5-5 的接口、参数示例与完整调用                                   | 未验证的能力或参数上限                   |
 | `docs/api/models/gpt-image-2.md`                | gpt-image-2 的接口、参数示例与完整调用                                       | 未验证的能力或参数上限                   |
-| `docs/api/models/gpt-image-2.5-flare.md`        | gpt-image-2.5-flare 的接口、参数示例与完整调用                               | 未验证的能力或参数上限                   |
-| `docs/api/models/gpt-image-2.5-sunburst.md`     | gpt-image-2.5-sunburst 的接口、参数示例与完整调用                            | 未验证的能力或参数上限                   |
+| `docs/api/models/gpt-image-2.6-flare.md`        | gpt-image-2.6-flare 的接口、参数示例与完整调用                               | 未验证的能力或参数上限                   |
+| `docs/api/models/gpt-image-2.6-sunburst.md`     | gpt-image-2.6-sunburst 的接口、参数示例与完整调用                            | 未验证的能力或参数上限                   |
 | `docs/api/models/grok-imagine-image.md`         | grok-imagine-image 的接口、参数示例与完整调用                                | 未验证的能力或参数上限                   |
 | `docs/api/models/grok-imagine-image-2.0.md`     | grok-imagine-image-2.0 的接口、参数示例与完整调用                            | 未验证的能力或参数上限                   |
 | `docs/api/models/grok-imagine-image-quality.md` | grok-imagine-image-quality 的接口、参数示例与完整调用                        | 未验证的能力或参数上限                   |
@@ -65,7 +65,7 @@ CI 检查脚本测试、类型、Lint、格式、页面库存、模型文档、�
 | `docs/zai/plans-and-usage.md`                   | 免费版与会员入口、语音额度、加量包、有效期及平台余额区别                     | 具体价格与固定额度承诺                   |
 | `docs/zai/faq.md`                               | 陪伴产品登录、声音、额度、记忆和支持的常见问题                               | 长篇教程                                 |
 | `docs/zaidrama/getting-started.md`              | 从账号、对话到第一条成片的 ZaiDrama 完整操作路径                             | 平台内部部署、反向代理和备份策略         |
-| `docs/zaidrama/workflows.md`                    | 三层方案、片段类型与视频生成方式、批次与集、产物状态、自动校验与返修、确认点 | 供应商密钥和运维命令                     |
+| `docs/zaidrama/workflows.md`                    | 创作简报与作品层、片段类型与视频生成方式、自动校验与返修、确认点             | 供应商密钥和运维命令                     |
 | `docs/zaidrama/canvas.md`                       | 创意画布的定位、节点与生成、画布 Zai 与生成确认、历史版本与分享              | 项目生产流程和模型清单                   |
 | `docs/zaidrama/models.md`                       | ZaiDrama 内的模型用途、用户可选入口、能力类别、管理员配置层级                | 容易过期的价格承诺和具体模型矩阵         |
 | `docs/zaidrama/faq.md`                          | ZaiDrama 高频问题和短答案                                                    | 长篇教程                                 |

@@ -1,39 +1,39 @@
 ---
-id: gpt-image-2.5-sunburst
-title: gpt-image-2.5-sunburst — Guide d’intégration
-description: gpt-image-2.5-sunburst — Guide d’intégration
+id: gpt-image-2.6-sunburst
+title: gpt-image-2.6-sunburst — 接入指南
+description: gpt-image-2.6-sunburst — 接入指南
 sidebar_position: 8
 update_docs: none
 ---
 
-# gpt-image-2.5-sunburst — Guide d’intégration {#integration}
+# gpt-image-2.6-sunburst — 接入指南 {#integration}
 
-Utilisez l’identifiant exact de cette page dans model. Seules les interfaces ci-dessous sont couvertes pour ce modèle.
+model 使用本頁的精確 ID。只可呼叫下表列出的介面；未列出的介面不屬於此型號的接入範圍。
 
-`model`: `gpt-image-2.5-sunburst`
+`model`: `gpt-image-2.6-sunburst`
 
-## Modèles et interfaces {#endpoints}
+## 模型與介面 {#endpoints}
 
-| Interfaces prises en charge | HTTP |
+| 支援的介面 | HTTP |
 |---|---|
 | `images.generations` | `POST /v1/images/generations` |
 | `images.edits` | `POST /v1/images/edits` |
 
-## Préparation et authentification {#setup}
+## 準備與驗證 {#setup}
 
-Les exemples lisent ZAI_API_KEY dans l’environnement. Python utilise uniquement sa bibliothèque standard. Conservez la clé sur votre serveur, jamais dans le navigateur. Les appels peuvent être facturés ; les exemples produisent de petits résultats.
+所有範例從環境變數讀取 ZAI_API_KEY。Python 範例使用標準函式庫，毋須安裝 SDK。金鑰只應存放於伺服器，不應放進瀏覽器程式。請求可能收費，範例只產生少量內容。
 
 ```bash
 export ZAI_API_KEY="<your-api-key>"
 ```
 
-## Paramètres et limites {#parameters}
+## 參數與限制 {#parameters}
 
-Les configurations ci-dessous sont des requêtes minimales pour cette plateforme, pas une liste exhaustive ni des limites maximales. Les paramètres avancés absents ne sont pas vérifiés ici. Ne transposez pas les limites d’un autre fournisseur ou modèle.
+以下為本平台的最小請求配置，並非所有可選值或最大限制。未列出的進階參數尚未由本指南驗證，請勿直接套用其他廠商或型號的參數表。
 
-model et prompt sont requis. Configuration minimale : n=1, size=1024x1024, response_format=b64_json. La modification utilise multipart/form-data avec un PNG local dans image et une consigne dans prompt. L’exemple utilise une image ; aucune limite multi-image, autre taille ou valeur de quality n’est promise ici.
+model、prompt 必填。最小配置：n=1、size=1024x1024、response_format=b64_json。編輯使用 multipart/form-data，image 為本機 PNG，prompt 描述修改。範例使用一張參考圖；不承諾多圖上限、其他尺寸或 quality 值。
 
-## Exemple complet {#example}
+## 完整呼叫範例 {#example}
 
 
 ```python
@@ -85,7 +85,7 @@ def save_image(response, name):
 
 
 body = {
-    "model": "gpt-image-2.5-sunburst",
+    "model": "gpt-image-2.6-sunburst",
     "prompt": "A red mug on a white table",
     "n": 1,
     "size": "1024x1024",
@@ -99,7 +99,7 @@ save_image(json.loads(call("/images/generations", body, timeout=240)), "generate
 ```bash
 curl --fail-with-body https://api.ourzai.com/v1/images/edits \
   -H "Authorization: Bearer $ZAI_API_KEY" \
-  -F 'model=gpt-image-2.5-sunburst' \
+  -F 'model=gpt-image-2.6-sunburst' \
   -F 'prompt=Change the mug to blue' \
   -F 'image=@input.png;type=image/png' \
   -F 'n=1' -F 'size=1024x1024' -F 'response_format=b64_json' \
@@ -110,14 +110,14 @@ curl --fail-with-body https://api.ourzai.com/v1/images/edits \
 save_image(json.loads(Path("edited.json").read_text(encoding="utf-8")), "edited")
 ```
 
-## Résultats et erreurs {#results}
+## 結果與錯誤處理 {#results}
 
-Le tableau data peut contenir b64_json ou url. L’exemple décode ou télécharge puis choisit PNG/JPEG selon la signature réelle. N’envoyez jamais ZAI_API_KEY à une URL d’image tierce.
+data 陣列內可能包含 b64_json 或 url。範例解碼或下載後，按真實檔案標頭保存 PNG/JPEG，不能按請求格式猜副檔名。下載第三方圖片時不要傳送 ZAI_API_KEY。
 
-Ce catalogue décrit l’intégration, pas la disponibilité en temps réel. GET /v1/models liste les modèles accessibles avec votre clé ; les tarifs sont dans la console. Un modèle répertorié peut renvoyer 502/503 pendant une panne ou un délai de récupération. Réessayez avec un délai croissant.
+此目錄說明接入方式，不代表即時可用性。以 GET /v1/models 確認金鑰可見的模型，價格見控制台。已列出的模型仍可能因上游故障或冷卻回傳 502/503；請等待並以退避方式重試。
 
-## Documentation associée {#related}
+## 相關文件 {#related}
 
-- [Tous les modèles](../models.md)
-- [Démarrage rapide](../quickstart.md)
-- [Erreurs et consommation](../errors.md)
+- [全部模型](../models.md)
+- [快速開始](../quickstart.md)
+- [錯誤與用量](../errors.md)

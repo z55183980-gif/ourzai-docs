@@ -30,7 +30,7 @@ export ZAI_API_KEY="<your-api-key>"
 
 以下は本プラットフォームでの最小構成です。全選択肢や上限値を示すものではありません。記載のない高度なパラメーターは本ガイドでは未検証です。他の提供元やモデルの制限を流用しないでください。
 
-検証済み構成は duration=5 秒、resolution=768P、aspect_ratio=16:9、テキストの prompt です。開始フレーム image（data URL または公開 https リンク）と 2 枚の reference_images も検証済みです。resolution は 768P の 1 段階のみ、duration は 1〜15 の整数、aspect_ratio は 21:9、16:9、4:3、1:1、3:4、9:16 のいずれかです。出力は常に音声トラック付きで、generate_audio は受け付けません。開始・終了フレームと reference_images は同じリクエストで併用できません。reference_images は最大 9 枚で、prompt では配列順に <Picture 1>、<Picture 2>… と書いて指します（半角山括弧、P は大文字、番号の前に半角スペース 1 つ。それ以外の書き方は普通の文字として扱われます）。開始・終了フレームは番号を持ちません。prompt は最大 7,000 文字です。last_frame と reference_audios は本ページでは未検証で、seed、watermark、ネガティブプロンプトには対応していません。
+検証済み構成は duration=5 秒、resolution=768P、aspect_ratio=16:9、テキストの prompt です。開始フレーム image、終了フレーム last_frame、最大 9 枚の reference_images、最大 3 本の reference_videos（公開 https リンク、画像は data URL も可）に対応します。resolution は 768P の 1 段階のみ、duration は 1〜15 の整数、aspect_ratio は 21:9、16:9、4:3、1:1、3:4、9:16 のいずれかです。出力は常に音声トラック付きで、generate_audio は受け付けません。開始・終了フレームと参照素材は同じリクエストで併用できません。prompt では配列順に reference_images を `<Picture 1>`、`<Picture 2>`…、reference_videos を `<Video 1>`、`<Video 2>`… と書いて指します（半角山括弧、P/V は大文字、番号の前に半角スペース 1 つ。それ以外の書き方は普通の文字として扱われます）。開始・終了フレームは番号を持ちません。prompt は最大 7,000 文字です。reference_audios、seed、watermark、ネガティブプロンプトには対応していません。
 
 ## 完全な呼び出し例 {#example}
 

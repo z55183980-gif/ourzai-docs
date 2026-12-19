@@ -1,39 +1,39 @@
 ---
-id: gpt-image-2.5-flare
-title: gpt-image-2.5-flare — Guide d’intégration
-description: gpt-image-2.5-flare — Guide d’intégration
+id: gpt-image-2.6-flare
+title: gpt-image-2.6-flare — Hướng dẫn tích hợp
+description: gpt-image-2.6-flare — Hướng dẫn tích hợp
 sidebar_position: 7
 update_docs: none
 ---
 
-# gpt-image-2.5-flare — Guide d’intégration {#integration}
+# gpt-image-2.6-flare — Hướng dẫn tích hợp {#integration}
 
-Utilisez l’identifiant exact de cette page dans model. Seules les interfaces ci-dessous sont couvertes pour ce modèle.
+Dùng đúng ID trên trang này trong model. Chỉ các giao diện bên dưới thuộc phạm vi tích hợp được mô tả cho mô hình này.
 
-`model`: `gpt-image-2.5-flare`
+`model`: `gpt-image-2.6-flare`
 
-## Modèles et interfaces {#endpoints}
+## Mô hình và giao diện {#endpoints}
 
-| Interfaces prises en charge | HTTP |
+| Giao diện được hỗ trợ | HTTP |
 |---|---|
 | `images.generations` | `POST /v1/images/generations` |
 | `images.edits` | `POST /v1/images/edits` |
 
-## Préparation et authentification {#setup}
+## Chuẩn bị và xác thực {#setup}
 
-Les exemples lisent ZAI_API_KEY dans l’environnement. Python utilise uniquement sa bibliothèque standard. Conservez la clé sur votre serveur, jamais dans le navigateur. Les appels peuvent être facturés ; les exemples produisent de petits résultats.
+Mọi ví dụ đọc ZAI_API_KEY từ biến môi trường. Ví dụ Python chỉ dùng thư viện chuẩn, không cần SDK. Giữ khóa ở máy chủ, không đặt trong mã trình duyệt. Yêu cầu có thể tính phí; ví dụ chỉ tạo đầu ra nhỏ.
 
 ```bash
 export ZAI_API_KEY="<your-api-key>"
 ```
 
-## Paramètres et limites {#parameters}
+## Tham số và giới hạn {#parameters}
 
-Les configurations ci-dessous sont des requêtes minimales pour cette plateforme, pas une liste exhaustive ni des limites maximales. Les paramètres avancés absents ne sont pas vérifiés ici. Ne transposez pas les limites d’un autre fournisseur ou modèle.
+Các cấu hình sau là yêu cầu tối thiểu trên nền tảng này, không phải toàn bộ giá trị hay giới hạn tối đa. Tham số nâng cao không được liệt kê chưa được xác minh trong hướng dẫn. Không sao chép giới hạn từ nhà cung cấp hoặc mô hình khác.
 
-model et prompt sont requis. Configuration minimale : n=1, size=1024x1024, response_format=b64_json. La modification utilise multipart/form-data avec un PNG local dans image et une consigne dans prompt. L’exemple utilise une image ; aucune limite multi-image, autre taille ou valeur de quality n’est promise ici.
+Bắt buộc model và prompt. Cấu hình tối thiểu: n=1, size=1024x1024, response_format=b64_json. Chỉnh sửa dùng multipart/form-data với PNG cục bộ trong image và mô tả thay đổi trong prompt. Ví dụ dùng một ảnh; không cam kết giới hạn nhiều ảnh, kích thước khác hay giá trị quality.
 
-## Exemple complet {#example}
+## Ví dụ gọi đầy đủ {#example}
 
 
 ```python
@@ -85,7 +85,7 @@ def save_image(response, name):
 
 
 body = {
-    "model": "gpt-image-2.5-flare",
+    "model": "gpt-image-2.6-flare",
     "prompt": "A red mug on a white table",
     "n": 1,
     "size": "1024x1024",
@@ -99,7 +99,7 @@ save_image(json.loads(call("/images/generations", body, timeout=240)), "generate
 ```bash
 curl --fail-with-body https://api.ourzai.com/v1/images/edits \
   -H "Authorization: Bearer $ZAI_API_KEY" \
-  -F 'model=gpt-image-2.5-flare' \
+  -F 'model=gpt-image-2.6-flare' \
   -F 'prompt=Change the mug to blue' \
   -F 'image=@input.png;type=image/png' \
   -F 'n=1' -F 'size=1024x1024' -F 'response_format=b64_json' \
@@ -110,14 +110,14 @@ curl --fail-with-body https://api.ourzai.com/v1/images/edits \
 save_image(json.loads(Path("edited.json").read_text(encoding="utf-8")), "edited")
 ```
 
-## Résultats et erreurs {#results}
+## Kết quả và xử lý lỗi {#results}
 
-Le tableau data peut contenir b64_json ou url. L’exemple décode ou télécharge puis choisit PNG/JPEG selon la signature réelle. N’envoyez jamais ZAI_API_KEY à une URL d’image tierce.
+Mảng data có thể chứa b64_json hoặc url. Ví dụ giải mã hoặc tải ảnh rồi chọn PNG/JPEG theo chữ ký tệp thực tế. Không gửi ZAI_API_KEY đến URL ảnh của bên thứ ba.
 
-Ce catalogue décrit l’intégration, pas la disponibilité en temps réel. GET /v1/models liste les modèles accessibles avec votre clé ; les tarifs sont dans la console. Un modèle répertorié peut renvoyer 502/503 pendant une panne ou un délai de récupération. Réessayez avec un délai croissant.
+Danh mục mô tả cách tích hợp, không phản ánh trạng thái tức thời. GET /v1/models liệt kê mô hình mà khóa được phép dùng; xem giá tại bảng điều khiển. Mô hình đã liệt kê vẫn có thể trả 502/503 khi dịch vụ nguồn lỗi hoặc đang chờ phục hồi. Hãy thử lại với thời gian chờ tăng dần.
 
-## Documentation associée {#related}
+## Tài liệu liên quan {#related}
 
-- [Tous les modèles](../models.md)
-- [Démarrage rapide](../quickstart.md)
-- [Erreurs et consommation](../errors.md)
+- [Tất cả mô hình](../models.md)
+- [Bắt đầu nhanh](../quickstart.md)
+- [Lỗi và mức sử dụng](../errors.md)

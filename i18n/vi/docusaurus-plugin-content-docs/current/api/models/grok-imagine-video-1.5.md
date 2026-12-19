@@ -30,7 +30,7 @@ export ZAI_API_KEY="<your-api-key>"
 
 Các cấu hình sau là yêu cầu tối thiểu trên nền tảng này, không phải toàn bộ giá trị hay giới hạn tối đa. Tham số nâng cao không được liệt kê chưa được xác minh trong hướng dẫn. Không sao chép giới hạn từ nhà cung cấp hoặc mô hình khác.
 
-Cấu hình đã xác minh: duration=6 giây, resolution=480p, aspect_ratio=16:9 và prompt chỉ có văn bản. duration là số nguyên. Khung đầu/cuối, reference_images, reference_audios, generate_audio, seed và watermark chưa được xác minh ở đây. Không suy ra hỗ trợ từ mô hình khác. Hai mô hình video Grok dùng cùng quy trình nhưng ID và giá riêng.
+Cấu hình đã xác minh: duration=6 giây, resolution=480p, aspect_ratio=16:9 và prompt chỉ có văn bản. duration là số nguyên từ 1 đến 15; resolution hỗ trợ 480p và 720p; aspect_ratio hỗ trợ 16:9, 9:16, 1:1, 4:3, 3:4, 3:2 và 2:3. Video tự có rãnh âm thanh đồng bộ; không nhận generate_audio. Hỗ trợ ảnh khung đầu image, last_frame và tối đa 7 reference_images (gọi trong prompt từ 0 là `<IMAGE_0>`, `<IMAGE_1>`…; khi có khung đầu thì khung đầu chiếm `<IMAGE_0>`). Không hỗ trợ reference_audios, seed và watermark. Hai mô hình video Grok dùng cùng quy trình nhưng ID và giá riêng.
 
 ## Ví dụ gọi đầy đủ {#example}
 

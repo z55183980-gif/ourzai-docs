@@ -30,7 +30,7 @@ export ZAI_API_KEY="<your-api-key>"
 
 下面给出本平台的最小请求配置。示例值不是所有可选值或最大限制；未在此页列出的高级参数没有经过本指南验证，不应直接套用其他厂商或型号的参数表。
 
-已验证配置：duration=5（秒）、resolution=768P、aspect_ratio=16:9，纯文本 prompt；另验证了首帧 image（data URL 或公网 https 链接）与两张 reference_images。resolution 只有 768P 一档；duration 取 1–15 的整数；aspect_ratio 可选 21:9、16:9、4:3、1:1、3:4、9:16。成片总是带音轨，不收 generate_audio。首尾帧与 reference_images 不能在同一请求里同时使用；reference_images 最多 9 张，提示词里按数组顺序写 <Picture 1>、<Picture 2>…指认（英文尖括号、首字母大写、词与序号之间一个空格，写错只当普通文字），首尾帧不占编号。prompt 不超过 7000 个字符。last_frame、reference_audios 不在本页已验证范围内；seed、watermark 与负向提示词不支持。
+已验证配置：duration=5（秒）、resolution=768P、aspect_ratio=16:9，纯文本 prompt；另支持首帧 image、尾帧 last_frame、最多 9 张 reference_images 与最多 3 段 reference_videos（公网 https 链接；图片亦支持 data URL）。resolution 只有 768P 一档；duration 取 1–15 的整数；aspect_ratio 可选 21:9、16:9、4:3、1:1、3:4、9:16。成片总是带音轨，不收 generate_audio。首尾帧与参考素材不能在同一请求里同时使用；提示词里参考图按数组顺序写 `<Picture 1>`、`<Picture 2>`…，参考视频写 `<Video 1>`、`<Video 2>`…（英文尖括号、首字母大写、词与序号之间一个空格，写错只当普通文字），首尾帧不占编号。prompt 不超过 7000 个字符。reference_audios、seed、watermark 与负向提示词不支持。
 
 ## 完整调用示例 {#example}
 

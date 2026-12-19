@@ -56,7 +56,7 @@ Select a node to open its generation panel:
 | Generate | Settings |
 | --- | --- |
 | Generate image | Model, resolution, number of images, aspect ratio, style; when the aspect ratio is set to "Auto", the closest ratio to the first reference image is used |
-| Generate video | Connect one image as the first frame (the video usually follows its shape); connect two or more and they all go in as references, use `@` to say who is who, and the video comes out at the selected aspect ratio; with "First & last frame" on, the first two images are the start and end frames; resolution, duration, and whether to generate audio |
+| Generate video | Supports text-to-video, first frame, first & last frames, and reference mode (multiple reference images, plus reference video and reference audio on models that support them); a single input image can act as either a start frame or a reference asset, tagged with `@`; start-frame aspect behavior depends on the model (following the start frame or cropping to the selected ratio); configure resolution, duration, and audio toggle where supported |
 | Write text | What to write |
 | Speech | Voice, speed |
 
@@ -80,10 +80,10 @@ Canvas Zai does not assume you are making a short drama; writing stories, making
 
 ### 5.1 Confirm before generating {#approval}
 
-When a generation will cost money, by default Zai first shows an approval bar stating the estimated cost (in USD) and your balance, and it runs only after you click "Generate"; click "View on canvas" to see which nodes it intends to change first.
+When a generation will cost money, by default Zai pins a pending confirmation card at the bottom stating the estimated cost (in USD) and parameters, and nothing submits or charges until you click Confirm; click "View on canvas" to preview which nodes it will change first.
 
-- In the Zai panel's approval setting, you can switch to "Generate directly", after which Zai no longer asks each time.
-- If you check "Auto-confirm the rest of this turn" on the approval bar, the remaining generations in this turn no longer pop up a card one by one while within the cumulative cap of $0.20; the one generation that would exceed the cap is confirmed as usual.
+- **Auto mode (default)**: when account balance is healthy, small image and audio jobs up to $0.50 cumulative per turn run automatically; videos, larger jobs, same-turn rerolls, overrides of a user-locked model, and unapproved uncensored models still require clicking the bottom confirmation card.
+- **Confirm each / custom budget**: in the Zai panel's approval settings, you can switch to "Confirm each job" or set a custom per-turn auto-approve budget (over-budget jobs, same-turn rerolls, locked-model overrides, and unapproved uncensored models still require confirmation).
 - Irreversible actions such as deleting nodes or clearing the canvas always require confirmation.
 
 ## 6. History {#history}

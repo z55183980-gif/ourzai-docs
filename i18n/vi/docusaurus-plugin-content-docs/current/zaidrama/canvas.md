@@ -56,7 +56,7 @@ Chọn một nút để mở bảng tạo nội dung của nút đó:
 | Tạo | Cài đặt |
 | --- | --- |
 | Tạo hình ảnh | Mô hình, độ phân giải, số lượng hình ảnh, tỷ lệ khung hình, phong cách; khi tỷ lệ khung hình đặt là "Tự động", tỷ lệ gần nhất với hình tham chiếu đầu tiên sẽ được dùng |
-| Tạo video | Nối một hình ảnh làm khung hình đầu tiên (video thường đi theo hình dạng của nó); nối hai hình trở lên và tất cả đều được đưa vào làm tham chiếu, dùng `@` để nói ai là ai, và video xuất ra theo tỷ lệ khung hình đã chọn; khi bật "Khung đầu & khung cuối", hai hình ảnh đầu tiên là khung bắt đầu và khung kết thúc; độ phân giải, thời lượng, và có tạo âm thanh hay không |
+| Tạo video | Hỗ trợ văn bản thành video, khung đầu, khung đầu & cuối và chế độ tham chiếu (nhiều ảnh tham chiếu, cùng video và âm thanh tham chiếu trên các mô hình hỗ trợ); một ảnh đầu vào có thể dùng làm khung mở đầu hoặc tài nguyên tham chiếu, gắn vai trò bằng `@`; tỷ lệ khung đầu tùy theo từng mô hình (đi theo khung đầu hoặc cắt theo tỷ lệ đã chọn); chỉnh độ phân giải, thời lượng và âm thanh khi mô hình hỗ trợ |
 | Viết văn bản | Nội dung cần viết |
 | Giọng nói | Giọng, tốc độ |
 
@@ -80,10 +80,10 @@ Zai trên khung không mặc định rằng bạn đang làm phim ngắn; viết
 
 ### 5.1 Xác nhận trước khi tạo {#approval}
 
-Khi một lượt tạo sẽ tốn phí, theo mặc định Zai trước tiên hiển thị một thanh xác nhận nêu chi phí ước tính (bằng USD) và số dư của bạn, và chỉ chạy sau khi bạn nhấp "Tạo"; nhấp "Xem trên khung" để xem trước những nút mà Zai định thay đổi.
+Khi một lượt tạo sẽ tốn phí, theo mặc định Zai ghim một thẻ chờ xác nhận ở phía dưới nêu chi phí ước tính (USD) và tham số; không có tác vụ nào chạy hay trừ phí cho tới khi bạn bấm Xác nhận; nhấp "Xem trên khung" để xem trước các nút sẽ thay đổi.
 
-- Trong cài đặt xác nhận của bảng Zai, bạn có thể chuyển sang "Tạo trực tiếp", sau đó Zai không hỏi lại mỗi lần nữa.
-- Nếu bạn đánh dấu "Tự xác nhận phần còn lại của lượt này" trên thanh xác nhận, các lượt tạo còn lại trong lượt này sẽ không hiện thẻ từng cái một nữa miễn là nằm trong hạn mức tích lũy $0,20; lượt tạo nào khiến vượt hạn mức thì được xác nhận như thường lệ.
+- **Chế độ tự động (mặc định)**: khi số dư tài khoản đủ, các lượt tạo ảnh và âm thanh nhỏ trong hạn mức tích lũy $0,50 mỗi lượt sẽ tự động chạy; video, tác vụ lớn hơn, tạo lại trong cùng lượt, ghi đè mô hình người dùng đã khóa và mô hình không giới hạn chưa được cấp phép vẫn cần bấm thẻ xác nhận ở dưới.
+- **Xác nhận từng lượt / hạn mức tùy chỉnh**: trong cài đặt xác nhận của bảng Zai, bạn có thể chuyển sang "Xác nhận từng tác vụ" hoặc đặt hạn mức tự duyệt mỗi lượt (tác vụ vượt hạn mức, tạo lại trong cùng lượt, ghi đè mô hình khóa và mô hình không giới hạn chưa cấp phép vẫn cần xác nhận).
 - Các hành động không thể hoàn tác như xóa nút hoặc xóa khung luôn yêu cầu xác nhận.
 
 ## 6. Lịch sử {#history}

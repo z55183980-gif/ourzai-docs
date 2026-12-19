@@ -1,7 +1,7 @@
 ---
 id: workflows
 title: "Quy trình sáng tạo"
-description: "Cách ZaiDrama biến một yêu cầu thành bản cắt cuối cùng: kế hoạch ba lớp, các phân đoạn và lô, kiểm tra và sửa chữa tự động, cùng các điểm xác nhận."
+description: "Cách ZaiDrama biến một yêu cầu thành bản hoàn chỉnh: tóm tắt sáng tạo và tác phẩm có cấu trúc (thiết lập, dàn ý, phân đoạn & cảnh quay), kiểm tra và sửa chữa tự động, cùng các điểm xác nhận."
 sidebar_position: 2
 update_docs: engine-b
 ---
@@ -15,14 +15,14 @@ Bạn đóng vai trò đạo diễn và mô tả kết quả mong muốn. Zai gi
 ```mermaid
 flowchart TD
     A["Ý tưởng / tiểu thuyết / kịch bản / sản phẩm"] --> B["Bản tóm tắt sáng tạo"]
-    B --> C["Mô hình thế giới"]
-    C --> D["Bản thiết kế sản xuất (phân đoạn)"]
+    B --> C["Thiết lập tác phẩm (nhân vật, bối cảnh, đạo cụ, phong cách)"]
+    C --> D["Dàn ý, phân đoạn & cảnh quay"]
     D --> E["Xác nhận khởi quay"]
-    E --> F["Sản xuất theo từng lô: kịch bản → bảng nhân vật → bảng phân cảnh → video"]
+    E --> F["Sản xuất tự động: bảng thiết kế → khung mở đầu (khi cần) → video phân đoạn"]
     F --> G["Kiểm tra tự động"]
     G -->|Phát hiện vấn đề| H["Sửa cục bộ / quay lại"]
     H --> G
-    G --> I["Cắt tập và bàn giao bản hoàn chỉnh"]
+    G --> I["Xuất bản hoàn chỉnh và bàn giao"]
 ```
 
 - Một dự án có một cuộc trò chuyện Zai duy nhất chạy từ khi thảo luận kế hoạch cho đến bản cắt cuối cùng. Không có trợ lý "giai đoạn sáng tạo" và "giai đoạn sản xuất" riêng biệt.
@@ -33,7 +33,7 @@ flowchart TD
 
 Khi bạn gửi tin nhắn đầu tiên trên trang chủ (tùy chọn kèm theo hình ảnh và các tệp tiểu thuyết / kịch bản), nền tảng sẽ tạo dự án và mở trang dự án. Việc tạo dự án, phân tích văn bản nguồn và thảo luận kế hoạch là miễn phí.
 
-Nếu bạn cung cấp tiểu thuyết hoặc kịch bản, trước tiên Zai sẽ chạy **rà soát kịch bản**: liệt kê tối đa 5 vấn đề về câu chuyện (thiếu tập, lỗ hổng cốt truyện, nhân vật không có vai trò rõ ràng, tình tiết bất ngờ thiếu nền tảng, v.v.), mỗi vấn đề đều kèm theo đoạn văn gốc và đề xuất sửa đổi, và bạn quyết định có áp dụng chúng hay không. Các thay đổi được chấp nhận sẽ được ghi vào yêu cầu chuyển thể, hoặc được viết thành văn bản nguồn mới.
+Nếu bạn cung cấp tiểu thuyết hoặc kịch bản, trước tiên Zai kiểm tra các **vấn đề gây cản trở** khiến người xem không thể theo dõi câu chuyện (thiếu tập, mâu thuẫn, nhân vật/đạo cụ xuất hiện chưa được giới thiệu, thiếu chuyển tiếp trạng thái hoặc hành động không thể quay), kèm đề xuất chỉnh sửa để bạn chọn sửa trước hay quay nguyên văn; các chỉnh sửa nhỏ không làm gián đoạn tiến độ.
 
 Sau khi nhập tiểu thuyết hoặc kịch bản, Zai cũng đề xuất một phong cách dự án dựa trên câu chuyện — Chân thực, Chính kịch 3D, hoặc Chính kịch 2D. Chân thực là mặc định; bạn có thể thay đổi trong cài đặt dự án.
 
@@ -67,15 +67,15 @@ Phù hợp với video ngắn quảng bá sản phẩm, video giới thiệu s�
 
 Sản phẩm được lưu dưới dạng tài sản sản phẩm trong mô hình thế giới và trang "Sản phẩm" xuất hiện trong dự án. Thiết lập hình ảnh tham chiếu sản phẩm ổn định trước, sau đó tạo các phân đoạn theo kịch bản.
 
-## 4. Kế hoạch ba lớp {#creative-plan}
+## 4. Tóm tắt sáng tạo và tác phẩm có cấu trúc {#creative-plan}
 
-Zai tổ chức yêu cầu của bạn thành một kế hoạch ba lớp, và bạn có thể yêu cầu thay đổi bất cứ lúc nào:
+Zai tổ chức yêu cầu của bạn thành bản tóm tắt sáng tạo và tác phẩm có cấu trúc (lớp thiết lập + lớp câu chuyện), có thể chỉnh sửa bất cứ lúc nào:
 
 | Lớp | Nội dung |
 | --- | --- |
 | Tóm tắt sáng tạo | Ý định, mục tiêu, khán giả, nền tảng, thời lượng, giọng điệu, tài liệu nguồn, yêu cầu thương hiệu, lời kêu gọi hành động và các ràng buộc cứng. Nhiều ý định có thể cùng tồn tại, ví dụ "kể một câu chuyện" đồng thời "trưng bày một sản phẩm" |
-| Mô hình thế giới | Nhân vật, bối cảnh, đạo cụ, sản phẩm, phong cách hình ảnh và các quy tắc liên tục |
-| Bản thiết kế sản xuất | Một tập hợp các phân đoạn; mỗi phân đoạn khai báo loại, ý định phục vụ, khả năng cần thiết, thời lượng, nhân vật trên màn hình và chỉ đạo hình ảnh và âm thanh |
+| Thiết lập tác phẩm | Nhân vật và các tạo hình, bối cảnh và trạng thái, đạo cụ, sản phẩm, phong cách hình ảnh và quy tắc liên tục toàn phim |
+| Dàn ý, phân đoạn & cảnh quay | Dàn ý nhịp theo tập, thời lượng phân đoạn, kiểu phân đoạn, phương pháp tạo video, cùng khung hình, chuyển động máy quay, vị trí, hành động và tham chiếu lời thoại cho từng cảnh |
 
 ### 4.1 Nhân vật và tạo hình {#characters-and-looks}
 
@@ -108,17 +108,14 @@ Mỗi phân đoạn chọn đúng một phương pháp tạo video. Zai quyết 
 
 ### 5.1 Hướng dẫn bằng bảng phân cảnh {#storyboard-image-route}
 
-Các hình ảnh bảng phân cảnh được tạo cho phân đoạn trước, sau đó video được tạo bằng cách sử dụng hình ảnh bảng phân cảnh làm khung hình đầu tiên.
+Một khung hình phân cảnh mở đầu được tạo cho phân đoạn trước, sau đó video được tạo từ khung mở đầu đó.
 
-- Bố cục có thể kiểm soát tốt nhất, và việc xem lại bảng phân cảnh giúp phát hiện sớm vấn đề;
-- Các bảng phân cảnh liền kề tham chiếu đến khung hình của phân đoạn trước, giúp duy trì tính liên tục;
-- Phù hợp với các cảnh đối thoại và các phân đoạn cần bố trí và bố cục chính xác.
-
-Nhiều bảng phân cảnh trong cùng một chuỗi cũng có thể được kết hợp thành một bảng phân cảnh lưới, được tạo cùng nhau, rồi cắt thành bảng phân cảnh của từng phân đoạn. Bảng phân cảnh lưới là một cách tạo hình ảnh bảng phân cảnh, và nền tảng kích hoạt nó khi cần: nó tự động sử dụng 2×2 hoặc 3×3 dựa trên số lượng cảnh quay, với mỗi ô khớp với tỷ lệ khung hình của dự án; lưới dày đặc hơn 4×4 / 5×5 chỉ được sử dụng khi độ phân giải hình ảnh là 4K, vì nhiều ô hơn nghĩa là các ô nhỏ hơn, làm giảm chất lượng video. Bảng phân cảnh lưới chỉ áp dụng cho các phân đoạn được hướng dẫn bằng bảng phân cảnh.
+- Bố cục dễ kiểm soát nhất và xem trước khung mở đầu giúp phát hiện sớm vấn đề;
+- Phù hợp với cảnh đối thoại, khung hình sản phẩm chuẩn xác, kiểm soát mở đầu cú máy dài và các phân đoạn cần bố cục chính xác.
 
 ### 5.2 Hướng dẫn bằng tham chiếu {#reference-video-route}
 
-Không tạo bảng phân cảnh; các hình ảnh tham chiếu của nhân vật, bối cảnh, đạo cụ hoặc sản phẩm từ mô hình thế giới được truyền trực tiếp cho mô hình video.
+Không tạo khung mở đầu; các hình ảnh tham chiếu nhân vật, bối cảnh, đạo cụ hoặc sản phẩm từ lớp thiết lập được truyền trực tiếp cho mô hình video.
 
 - Ít bước hơn, và neo trực tiếp hơn vào danh tính nhân vật hoặc sản phẩm;
 - Bố cục khó kiểm soát hơn so với tạo theo bảng phân cảnh;

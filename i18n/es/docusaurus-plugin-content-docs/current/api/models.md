@@ -22,8 +22,8 @@ Este catálogo describe la integración, no la disponibilidad en tiempo real. GE
 | [claude-sonnet-5-5](./models/claude-sonnet-5-5.md) | Conversación | `chat.completions` |
 | [claude-opus-5-5](./models/claude-opus-5-5.md) | Conversación | `chat.completions`, `messages`, `messages.count_tokens` |
 | [gpt-image-2](./models/gpt-image-2.md) | Imagen | `images.generations`, `images.edits` |
-| [gpt-image-2.5-flare](./models/gpt-image-2.5-flare.md) | Imagen | `images.generations`, `images.edits` |
-| [gpt-image-2.5-sunburst](./models/gpt-image-2.5-sunburst.md) | Imagen | `images.generations`, `images.edits` |
+| [gpt-image-2.6-flare](./models/gpt-image-2.6-flare.md) | Imagen | `images.generations`, `images.edits` |
+| [gpt-image-2.6-sunburst](./models/gpt-image-2.6-sunburst.md) | Imagen | `images.generations`, `images.edits` |
 | [grok-imagine-image](./models/grok-imagine-image.md) | Imagen | `images.generations`, `images.edits` |
 | [grok-imagine-image-2.0](./models/grok-imagine-image-2.0.md) | Imagen | `images.generations`, `images.edits` |
 | [grok-imagine-image-quality](./models/grok-imagine-image-quality.md) | Imagen | `images.generations`, `images.edits` |

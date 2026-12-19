@@ -38,16 +38,16 @@
       "path": "api/models/gpt-image-2"
     },
     {
-      "id": "gpt-image-2.5-flare",
+      "id": "gpt-image-2.6-flare",
       "kind": "image",
       "endpoints": ["images.generations", "images.edits"],
-      "path": "api/models/gpt-image-2.5-flare"
+      "path": "api/models/gpt-image-2.6-flare"
     },
     {
-      "id": "gpt-image-2.5-sunburst",
+      "id": "gpt-image-2.6-sunburst",
       "kind": "image",
       "endpoints": ["images.generations", "images.edits"],
-      "path": "api/models/gpt-image-2.5-sunburst"
+      "path": "api/models/gpt-image-2.6-sunburst"
     },
     {
       "id": "grok-imagine-image",

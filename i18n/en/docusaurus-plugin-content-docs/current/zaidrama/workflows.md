@@ -1,7 +1,7 @@
 ---
 id: workflows
 title: Creative Workflow
-description: "How ZaiDrama goes from a request to a final cut: the three-layer plan, segments and batches, automatic checks and repair, and confirmation points."
+description: "How ZaiDrama goes from a request to a final cut: creative brief and structured work (bible, outline, segments & shots), automatic checks and repair, and confirmation points."
 sidebar_position: 2
 update_docs: engine-b
 ---
@@ -15,14 +15,14 @@ Describe the result you want as the director. Zai helps turn it into a productio
 ```mermaid
 flowchart TD
     A["Idea / novel / screenplay / product"] --> B["Creative brief"]
-    B --> C["World model"]
-    C --> D["Production blueprint (segments)"]
+    B --> C["Work bible (characters, locations, props, style)"]
+    C --> D["Outline, segments & shots"]
     D --> E["Production confirmation"]
-    E --> F["Batch-by-batch production: script → character sheets → storyboards → video"]
+    E --> F["Automated production: asset sheets → storyboard frames (as needed) → segment videos"]
     F --> G["Automatic checks"]
     G -->|Issues found| H["Local repair / reshoot"]
     H --> G
-    G --> I["Episode cutting and final delivery"]
+    G --> I["Final export and delivery"]
 ```
 
 - A project has a single Zai conversation that runs from discussing the plan all the way to the final cut. There are no separate "creation stage" and "production stage" assistants.
@@ -33,7 +33,7 @@ flowchart TD
 
 When you send your first message on the home page (optionally with images and novel / screenplay files), the platform creates the project and opens the project page. Creating the project, analyzing the source text, and discussing the plan are free of charge.
 
-If you provide a novel or screenplay, Zai first runs a **script review**: it lists up to 5 story issues (missing episodes, plot holes, characters with no clear role, twists without setup, and so on), each with the original passage and a suggested fix, and you decide whether to apply them. Accepted changes are written into the adaptation requirements, or written up as new source text.
+If you provide a novel or screenplay, Zai first checks for **blocking issues**: problems that would prevent viewers from following what happened (missing episode gaps, contradictions, unintroduced character or prop entrances, missing transitions between state changes, or unfilmable actions), each with a proposed fix so you can decide whether to adjust or film as written; minor polish does not block progress.
 
 After a novel or screenplay is imported, Zai also recommends a project style based on the story — Photorealistic, 3D drama, or 2D drama. Photorealistic is the default; you can change it in project settings.
 
@@ -67,15 +67,15 @@ Suited to product-promotion shorts, product demos, and short brand videos. Prepa
 
 The product is saved as a product asset in the world model, and a "Products" page appears in the project. Establish stable product reference images first, then generate scenario-based segments.
 
-## 4. The three-layer plan {#creative-plan}
+## 4. Creative brief and structured work {#creative-plan}
 
-Zai organizes your request into a three-layer plan, and you can ask for changes at any time:
+Zai organizes your request into a creative brief and a structured film work (bible + story layers), and you can ask for changes at any time:
 
 | Layer | Contents |
 | --- | --- |
 | Creative brief | Intent, goals, audience, platform, duration, tone, source material, brand requirements, call to action, and hard constraints. Multiple intents can coexist, for example "tell a story" while also "showcasing a product" |
-| World model | Characters, scenes, props, products, visual style, and continuity rules |
-| Production blueprint | A set of segments; each declares its type, the intent it serves, the capabilities it needs, duration, characters on screen, and visual and audio direction |
+| Work bible | Characters and wardrobe looks, locations and states, props, products, visual style, and global continuity rules |
+| Outline, segments & shots | Episode beat outlines, segment duration, segment grammar, video route, and per-shot framing, camera motion, blocking, action, and dialogue line references |
 
 ### 4.1 Characters and looks {#characters-and-looks}
 
@@ -108,17 +108,14 @@ Each segment chooses exactly one video generation method. Zai decides it per seg
 
 ### 5.1 Storyboard-guided {#storyboard-image-route}
 
-Storyboard images are generated for the segment first, and the video is then generated using the storyboard image as the first frame.
+An opening storyboard frame is generated for the segment first, and the video is then generated using that frame as the first frame.
 
-- Composition is the most controllable, and reviewing the storyboards surfaces problems early;
-- Adjacent storyboards reference the previous segment's frame, which helps continuity;
-- Suited to dialogue scenes and segments that need precise blocking and composition.
-
-Multiple storyboards in the same sequence can also be combined into one grid storyboard, generated together, and then cut into each segment's storyboard. The grid storyboard is one way of generating storyboard images, and the platform enables it as needed: it automatically uses 2×2 or 3×3 based on the number of shots, with each cell matching the project's aspect ratio; the denser 4×4 / 5×5 grids are used only when the image resolution is 4K, because more cells mean smaller cells, which lowers video quality. Grid storyboards apply only to storyboard-guided segments.
+- Composition is the most controllable, and reviewing the storyboard frame surfaces problems early;
+- Suited to dialogue scenes, hero product framing, opening-frame control for long takes, and segments that need precise blocking and composition.
 
 ### 5.2 Reference-guided {#reference-video-route}
 
-No storyboards are generated; the reference images of characters, scenes, props, or products from the world model are passed directly to the video model.
+No opening storyboard frame is generated; the reference images of characters, locations, props, or products from the work bible are passed directly to the video model.
 
 - Fewer steps, and a more direct anchor on character or product identity;
 - Composition is less controllable than with storyboard-guided generation;

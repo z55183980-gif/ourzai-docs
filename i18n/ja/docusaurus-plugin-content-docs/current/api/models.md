@@ -22,8 +22,8 @@ update_docs: none
 | [claude-sonnet-5-5](./models/claude-sonnet-5-5.md) | 対話 | `chat.completions` |
 | [claude-opus-5-5](./models/claude-opus-5-5.md) | 対話 | `chat.completions`, `messages`, `messages.count_tokens` |
 | [gpt-image-2](./models/gpt-image-2.md) | 画像 | `images.generations`, `images.edits` |
-| [gpt-image-2.5-flare](./models/gpt-image-2.5-flare.md) | 画像 | `images.generations`, `images.edits` |
-| [gpt-image-2.5-sunburst](./models/gpt-image-2.5-sunburst.md) | 画像 | `images.generations`, `images.edits` |
+| [gpt-image-2.6-flare](./models/gpt-image-2.6-flare.md) | 画像 | `images.generations`, `images.edits` |
+| [gpt-image-2.6-sunburst](./models/gpt-image-2.6-sunburst.md) | 画像 | `images.generations`, `images.edits` |
 | [grok-imagine-image](./models/grok-imagine-image.md) | 画像 | `images.generations`, `images.edits` |
 | [grok-imagine-image-2.0](./models/grok-imagine-image-2.0.md) | 画像 | `images.generations`, `images.edits` |
 | [grok-imagine-image-quality](./models/grok-imagine-image-quality.md) | 画像 | `images.generations`, `images.edits` |

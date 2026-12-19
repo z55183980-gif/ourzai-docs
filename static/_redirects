@@ -5,3 +5,17 @@
 /guide/*                /zaidrama/:splat         301
 /en/guide/providers     /en/zaidrama/models      301
 /en/guide/*             /en/zaidrama/:splat      301
+/api/models/gpt-image-2.5-flare        /api/models/gpt-image-2.6-flare        301
+/api/models/gpt-image-2.5-sunburst     /api/models/gpt-image-2.6-sunburst     301
+/en/api/models/gpt-image-2.5-flare     /en/api/models/gpt-image-2.6-flare     301
+/en/api/models/gpt-image-2.5-sunburst  /en/api/models/gpt-image-2.6-sunburst  301
+/zh-HK/api/models/gpt-image-2.5-flare     /zh-HK/api/models/gpt-image-2.6-flare     301
+/zh-HK/api/models/gpt-image-2.5-sunburst  /zh-HK/api/models/gpt-image-2.6-sunburst  301
+/fr/api/models/gpt-image-2.5-flare     /fr/api/models/gpt-image-2.6-flare     301
+/fr/api/models/gpt-image-2.5-sunburst  /fr/api/models/gpt-image-2.6-sunburst  301
+/vi/api/models/gpt-image-2.5-flare     /vi/api/models/gpt-image-2.6-flare     301
+/vi/api/models/gpt-image-2.5-sunburst  /vi/api/models/gpt-image-2.6-sunburst  301
+/ja/api/models/gpt-image-2.5-flare     /ja/api/models/gpt-image-2.6-flare     301
+/ja/api/models/gpt-image-2.5-sunburst  /ja/api/models/gpt-image-2.6-sunburst  301
+/es/api/models/gpt-image-2.5-flare     /es/api/models/gpt-image-2.6-flare     301
+/es/api/models/gpt-image-2.5-sunburst  /es/api/models/gpt-image-2.6-sunburst  301

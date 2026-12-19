@@ -1,39 +1,39 @@
 ---
-id: gpt-image-2.5-sunburst
-title: gpt-image-2.5-sunburst — 接入指南
-description: gpt-image-2.5-sunburst — 接入指南
-sidebar_position: 8
+id: gpt-image-2.6-flare
+title: gpt-image-2.6-flare — Guide d’intégration
+description: gpt-image-2.6-flare — Guide d’intégration
+sidebar_position: 7
 update_docs: none
 ---
 
-# gpt-image-2.5-sunburst — 接入指南 {#integration}
+# gpt-image-2.6-flare — Guide d’intégration {#integration}
 
-请求中的 model 使用本页的精确 ID。只能调用下表列出的接口；未列出的接口不在此型号的接入范围内。
+Utilisez l’identifiant exact de cette page dans model. Seules les interfaces ci-dessous sont couvertes pour ce modèle.
 
-`model`: `gpt-image-2.5-sunburst`
+`model`: `gpt-image-2.6-flare`
 
-## 模型与接口 {#endpoints}
+## Modèles et interfaces {#endpoints}
 
-| 支持的接口 | HTTP |
+| Interfaces prises en charge | HTTP |
 |---|---|
 | `images.generations` | `POST /v1/images/generations` |
 | `images.edits` | `POST /v1/images/edits` |
 
-## 准备与鉴权 {#setup}
+## Préparation et authentification {#setup}
 
-所有示例从环境变量读取 ZAI_API_KEY。Python 示例使用标准库，无需安装 SDK。把密钥放在服务端，不要放入浏览器代码。请求可能计费，示例只生成少量内容。
+Les exemples lisent ZAI_API_KEY dans l’environnement. Python utilise uniquement sa bibliothèque standard. Conservez la clé sur votre serveur, jamais dans le navigateur. Les appels peuvent être facturés ; les exemples produisent de petits résultats.
 
 ```bash
 export ZAI_API_KEY="<your-api-key>"
 ```
 
-## 参数与边界 {#parameters}
+## Paramètres et limites {#parameters}
 
-下面给出本平台的最小请求配置。示例值不是所有可选值或最大限制；未在此页列出的高级参数没有经过本指南验证，不应直接套用其他厂商或型号的参数表。
+Les configurations ci-dessous sont des requêtes minimales pour cette plateforme, pas une liste exhaustive ni des limites maximales. Les paramètres avancés absents ne sont pas vérifiés ici. Ne transposez pas les limites d’un autre fournisseur ou modèle.
 
-model、prompt 必填。最小配置：n=1、size=1024x1024、response_format=b64_json。编辑使用 multipart/form-data，image 为本地 PNG 文件，prompt 描述修改。示例为单张参考图；不在此承诺多图上限、其他尺寸或 quality 的取值。
+model et prompt sont requis. Configuration minimale : n=1, size=1024x1024, response_format=b64_json. La modification utilise multipart/form-data avec un PNG local dans image et une consigne dans prompt. L’exemple utilise une image ; aucune limite multi-image, autre taille ou valeur de quality n’est promise ici.
 
-## 完整调用示例 {#example}
+## Exemple complet {#example}
 
 
 ```python
@@ -85,7 +85,7 @@ def save_image(response, name):
 
 
 body = {
-    "model": "gpt-image-2.5-sunburst",
+    "model": "gpt-image-2.6-flare",
     "prompt": "A red mug on a white table",
     "n": 1,
     "size": "1024x1024",
@@ -99,7 +99,7 @@ save_image(json.loads(call("/images/generations", body, timeout=240)), "generate
 ```bash
 curl --fail-with-body https://api.ourzai.com/v1/images/edits \
   -H "Authorization: Bearer $ZAI_API_KEY" \
-  -F 'model=gpt-image-2.5-sunburst' \
+  -F 'model=gpt-image-2.6-flare' \
   -F 'prompt=Change the mug to blue' \
   -F 'image=@input.png;type=image/png' \
   -F 'n=1' -F 'size=1024x1024' -F 'response_format=b64_json' \
@@ -110,14 +110,14 @@ curl --fail-with-body https://api.ourzai.com/v1/images/edits \
 save_image(json.loads(Path("edited.json").read_text(encoding="utf-8")), "edited")
 ```
 
-## 返回与错误处理 {#results}
+## Résultats et erreurs {#results}
 
-返回 data 数组，每项可能是 b64_json 或 url。示例解码或下载后按真实文件头保存 PNG/JPEG，不能仅按请求格式猜扩展名。下载第三方图片链接时不要发送 ZAI_API_KEY。
+Le tableau data peut contenir b64_json ou url. L’exemple décode ou télécharge puis choisit PNG/JPEG selon la signature réelle. N’envoyez jamais ZAI_API_KEY à une URL d’image tierce.
 
-此目录说明接入方式，不代表实时可用性。用 GET /v1/models 确认 Key 可见的模型，价格见控制台「模型定价」。已列出的模型仍可能因上游故障或冷却暂时返回 502/503；等待并退避重试。
+Ce catalogue décrit l’intégration, pas la disponibilité en temps réel. GET /v1/models liste les modèles accessibles avec votre clé ; les tarifs sont dans la console. Un modèle répertorié peut renvoyer 502/503 pendant une panne ou un délai de récupération. Réessayez avec un délai croissant.
 
-## 相关文档 {#related}
+## Documentation associée {#related}
 
-- [全部模型](../models.md)
-- [快速开始](../quickstart.md)
-- [错误与用量](../errors.md)
+- [Tous les modèles](../models.md)
+- [Démarrage rapide](../quickstart.md)
+- [Erreurs et consommation](../errors.md)

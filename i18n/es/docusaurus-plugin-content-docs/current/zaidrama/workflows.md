@@ -1,7 +1,7 @@
 ---
 id: workflows
 title: "Flujo de trabajo creativo"
-description: "Cómo ZaiDrama pasa de una petición al corte final: el plan de tres capas, segmentos y lotes, comprobaciones y reparación automáticas, y puntos de confirmación."
+description: "Cómo ZaiDrama pasa de una petición al corte final: propuesta creativa y obra estructurada (biblia, esquema, segmentos y planos), comprobaciones y reparación automáticas, y puntos de confirmación."
 sidebar_position: 2
 update_docs: engine-b
 ---
@@ -15,14 +15,14 @@ Como director, describe el resultado que buscas. Zai te ayuda a preparar un plan
 ```mermaid
 flowchart TD
     A["Idea / novela / guion / producto"] --> B["Propuesta creativa"]
-    B --> C["Modelo de mundo"]
-    C --> D["Plan de producción (segmentos)"]
+    B --> C["Biblia de obra (personajes, lugares, objetos, estilo)"]
+    C --> D["Esquema, segmentos y planos"]
     D --> E["Confirmación de producción"]
-    E --> F["Producción por lotes: guion → fichas de personaje → guiones gráficos → vídeo"]
+    E --> F["Producción automatizada: fichas de activos → fotogramas iniciales (si hacen falta) → vídeos de segmentos"]
     F --> G["Comprobaciones automáticas"]
     G -->|Con incidencias| H["Reparación local / nuevo rodaje"]
     H --> G
-    G --> I["Corte de episodios y entrega final"]
+    G --> I["Exportación final y entrega"]
 ```
 
 - Un proyecto tiene una única conversación con Zai que va desde la discusión del plan hasta el corte final. No hay asistentes separados de «fase de creación» y «fase de producción».
@@ -33,7 +33,7 @@ flowchart TD
 
 Cuando envías tu primer mensaje en la página de inicio (opcionalmente con imágenes y archivos de novela o guion), la plataforma crea el proyecto y abre la página del proyecto. Crear el proyecto, analizar el texto original y discutir el plan son gratuitos.
 
-Si aportas una novela o un guion, Zai realiza primero una **revisión del guion**: enumera hasta 5 problemas narrativos (episodios que faltan, agujeros de trama, personajes sin un papel claro, giros sin preparación, etc.), cada uno con el pasaje original y una solución sugerida, y tú decides si aplicarlos. Los cambios aceptados se incorporan a los requisitos de adaptación o se redactan como nuevo texto original.
+Si aportas una novela o un guion, Zai comprueba primero los **problemas bloqueantes** que impedirían al espectador seguir lo ocurrido (huecos entre episodios, contradicciones, entradas sin presentar, transiciones de estado ausentes o acciones imposibles de filmar), con una propuesta de solución para que decidas si ajustar o rodar tal como está escrito; los retoques menores no bloquean el avance.
 
 Después de importar una novela o un guion, Zai también recomienda un estilo de proyecto basado en la historia: fotorrealista, drama 3D o drama 2D. El fotorrealista es el predeterminado; puedes cambiarlo en los ajustes del proyecto.
 
@@ -67,15 +67,15 @@ Adecuada para piezas cortas de promoción de producto, demostraciones de product
 
 El producto se guarda como recurso de producto en el modelo de mundo, y aparece una página «Productos» en el proyecto. Establece primero imágenes de referencia estables del producto y después genera segmentos basados en escenarios.
 
-## 4. El plan de tres capas {#creative-plan}
+## 4. Propuesta creativa y obra estructurada {#creative-plan}
 
-Zai organiza tu petición en un plan de tres capas, y puedes pedir cambios en cualquier momento:
+Zai organiza tu petición en una propuesta creativa y una obra estructurada (biblia + historia), y puedes pedir cambios en cualquier momento:
 
 | Capa | Contenido |
 | --- | --- |
 | Brief creativo | Intención, objetivos, audiencia, plataforma, duración, tono, material original, requisitos de marca, llamada a la acción y restricciones estrictas. Pueden coexistir varias intenciones, por ejemplo «contar una historia» y a la vez «mostrar un producto» |
-| Modelo de mundo | Personajes, escenas, objetos, productos, estilo visual y reglas de continuidad |
-| Plano de producción | Un conjunto de segmentos; cada uno declara su tipo, la intención a la que sirve, las capacidades que necesita, la duración, los personajes en pantalla y la dirección visual y de audio |
+| Biblia de obra | Personajes y vestuarios, lugares y estados, objetos, productos, estilo visual y reglas globales de continuidad |
+| Esquema, segmentos y planos | Escaleta por episodio, duración, gramática y ruta de vídeo del segmento, y encuadre, cámara, posición, acción y referencias de diálogo plano a plano |
 
 ### 4.1 Personajes y apariencias {#characters-and-looks}
 
@@ -108,17 +108,14 @@ Cada segmento elige exactamente un método de generación de vídeo. Zai lo deci
 
 ### 5.1 Guiado por guion gráfico {#storyboard-image-route}
 
-Primero se generan las imágenes del guion gráfico del segmento y después se genera el vídeo usando la imagen del guion gráfico como primer fotograma.
+Primero se genera un fotograma inicial de guion gráfico para el segmento y luego se genera el vídeo a partir de ese fotograma.
 
-- La composición es la más controlable, y revisar los guiones gráficos hace aflorar los problemas pronto;
-- Los guiones gráficos adyacentes referencian el fotograma del segmento anterior, lo que ayuda a la continuidad;
-- Adecuado para escenas de diálogo y segmentos que necesitan bloqueo y composición precisos.
-
-Varios guiones gráficos de la misma secuencia también pueden combinarse en un guion gráfico en cuadrícula, generarse juntos y después cortarse en el guion gráfico de cada segmento. El guion gráfico en cuadrícula es una forma de generar imágenes de guion gráfico, y la plataforma lo habilita según sea necesario: usa automáticamente cuadrículas de 2×2 o 3×3 según el número de planos, con cada celda ajustada a la relación de aspecto del proyecto; las cuadrículas más densas de 4×4 / 5×5 se usan solo cuando la resolución de imagen es 4K, porque más celdas implican celdas más pequeñas, lo que reduce la calidad del vídeo. Los guiones gráficos en cuadrícula se aplican solo a los segmentos guiados por guion gráfico.
+- La composición es la más controlable y revisar el fotograma inicial detecta problemas pronto;
+- Adecuado para escenas de diálogo, encuadres precisos de producto, control inicial de planos secuencia y segmentos con bloqueo y composición exactos.
 
 ### 5.2 Guiado por referencia {#reference-video-route}
 
-No se generan guiones gráficos; las imágenes de referencia de personajes, escenas, objetos o productos del modelo de mundo se pasan directamente al modelo de vídeo.
+No se genera fotograma inicial de guion gráfico; las imágenes de referencia de personajes, lugares, objetos o productos de la biblia se pasan directamente al modelo de vídeo.
 
 - Menos pasos y un anclaje más directo a la identidad del personaje o del producto;
 - La composición es menos controlable que con la generación guiada por guion gráfico;

@@ -56,7 +56,7 @@ Selecciona un nodo para abrir su panel de generación:
 | Generar | Ajustes |
 | --- | --- |
 | Generar imagen | Modelo, resolución, número de imágenes, relación de aspecto, estilo; cuando la relación de aspecto se establece en «Auto», se utiliza la proporción más cercana a la primera imagen de referencia |
-| Generar vídeo | Conecta una imagen como primer fotograma (el vídeo suele seguir su forma); conecta dos o más y todas entran como referencias, usa `@` para indicar quién es quién, y el vídeo sale con la relación de aspecto seleccionada; con «Primer y último fotograma» activado, las dos primeras imágenes son los fotogramas inicial y final; resolución, duración y si se genera audio |
+| Generar vídeo | Admite texto a vídeo, primer fotograma, primer y último fotograma y modo de referencia (varias imágenes de referencia, además de vídeo y audio de referencia en los modelos compatibles); una sola imagen puede usarse como fotograma inicial o como recurso de referencia indicando su función con `@`; el encuadre del fotograma inicial depende del modelo (sigue la imagen o recorta a la proporción elegida); resolución, duración y audio según el modelo |
 | Escribir texto | Qué escribir |
 | Voz | Voz, velocidad |
 
@@ -80,10 +80,10 @@ Zai en el lienzo no asume que estás haciendo un corto dramático; escribir hist
 
 ### 5.1 Confirmar antes de generar {#approval}
 
-Cuando una generación va a costar dinero, por defecto Zai muestra primero una barra de aprobación con el coste estimado (en USD) y tu saldo, y solo se ejecuta después de que hagas clic en «Generar»; haz clic en «Ver en el lienzo» para ver primero qué nodos pretende cambiar.
+Cuando una generación va a costar dinero, por defecto Zai fija abajo una tarjeta de confirmación pendiente con el coste estimado (en USD) y los parámetros; nada se envía ni se cobra hasta que pulses Confirmar; haz clic en «Ver en el lienzo» para previsualizar qué nodos cambiarán.
 
-- En el ajuste de aprobación del panel de Zai, puedes cambiar a «Generar directamente», después de lo cual Zai ya no pregunta cada vez.
-- Si marcas «Confirmar automáticamente el resto de este turno» en la barra de aprobación, las generaciones restantes de este turno ya no muestran una tarjeta una a una mientras se mantengan dentro del límite acumulado de 0,20 $; la generación que superaría el límite se confirma como de costumbre.
+- **Modo automático (predeterminado)**: si el saldo es suficiente, los trabajos pequeños de imagen y audio de hasta 0,50 $ acumulados por turno se ejecutan automáticamente; los vídeos, trabajos mayores, reintentos en el mismo turno, cambios de un modelo bloqueado por el usuario y modelos sin restricciones no aprobados siguen requiriendo pulsar la tarjeta inferior.
+- **Confirmar cada trabajo / presupuesto personalizado**: en los ajustes del panel de Zai puedes cambiar a «Confirmar cada trabajo» o definir un límite de aprobación automática por turno (los excesos de presupuesto, reintentos del mismo turno, cambios de modelo bloqueado y modelos sin restricciones no aprobados siguen pidiendo confirmación).
 - Las acciones irreversibles, como eliminar nodos o limpiar el lienzo, siempre requieren confirmación.
 
 ## 6. Historial {#history}

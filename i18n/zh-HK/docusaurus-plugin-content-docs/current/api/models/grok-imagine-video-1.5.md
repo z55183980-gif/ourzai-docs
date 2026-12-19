@@ -30,7 +30,7 @@ export ZAI_API_KEY="<your-api-key>"
 
 以下為本平台的最小請求配置，並非所有可選值或最大限制。未列出的進階參數尚未由本指南驗證，請勿直接套用其他廠商或型號的參數表。
 
-已驗證配置：duration=6 秒、resolution=480p、aspect_ratio=16:9，以及純文字 prompt。duration 使用整數。首尾幀、reference_images、reference_audios、generate_audio、seed、watermark 不在本頁已驗證範圍，不可由其他模型推斷支援。兩款 Grok 影片模型流程相同，型號及計價各自獨立。
+已驗證配置：duration=6 秒、resolution=480p、aspect_ratio=16:9，以及純文字 prompt。duration 取 1–15 的整數；resolution 支援 480p 與 720p；aspect_ratio 支援 16:9、9:16、1:1、4:3、3:4、3:2、2:3。成片原生帶同步音軌，不接受 generate_audio。支援首幀 image、尾幀 last_frame，以及最多 7 張 reference_images（提示詞按順序從 0 編號寫作 `<IMAGE_0>`、`<IMAGE_1>`…；帶首幀時首幀佔 `<IMAGE_0>`）。不支援 reference_audios、seed 及 watermark。兩款 Grok 影片模型流程相同，型號及計價各自獨立。
 
 ## 完整呼叫範例 {#example}
 

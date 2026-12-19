@@ -56,7 +56,7 @@ Sélectionnez un nœud pour ouvrir son panneau de génération :
 | Générer | Paramètres |
 | --- | --- |
 | Générer une image | Modèle, résolution, nombre d’images, rapport hauteur/largeur, style ; lorsque le rapport hauteur/largeur est défini sur « Auto », le rapport le plus proche de la première image de référence est utilisé |
-| Générer une vidéo | Connectez une image comme première image (la vidéo suit généralement sa forme) ; connectez-en deux ou plus et elles sont toutes intégrées comme références, utilisez `@` pour indiquer qui est qui, et la vidéo est produite au rapport hauteur/largeur sélectionné ; avec « Première et dernière image » activé, les deux premières images sont les images de début et de fin ; résolution, durée et génération ou non de l’audio |
+| Générer une vidéo | Prend en charge texte vers vidéo, première image, première et dernière image et mode référence (plusieurs images de référence, plus vidéo et audio de référence sur les modèles compatibles) ; une seule image peut servir de première image ou d’élément de référence, désigné par `@` ; le cadrage de la première image dépend du modèle (suit l’image ou recadre au rapport choisi) ; résolution, durée et option audio selon le modèle |
 | Écrire du texte | Quoi écrire |
 | Parole | Voix, vitesse |
 
@@ -80,10 +80,10 @@ La toile Zai ne présuppose pas que vous réalisez une mini-série ; écrire des
 
 ### 5.1 Confirmer avant de générer {#approval}
 
-Lorsqu’une génération est payante, par défaut Zai affiche d’abord une barre d’approbation indiquant le coût estimé (en USD) et votre solde, et elle ne s’exécute qu’après que vous avez cliqué sur « Générer » ; cliquez sur « Voir sur la toile » pour voir d’abord quels nœuds elle a l’intention de modifier.
+Lorsqu’une génération est payante, par défaut Zai épingle une carte de confirmation en bas indiquant le coût estimé (en USD) et les paramètres ; rien n’est soumis ni facturé avant votre clic sur Confirmer ; cliquez sur « Voir sur la toile » pour prévisualiser les nœuds concernés.
 
-- Dans le paramètre d’approbation du panneau Zai, vous pouvez passer sur « Générer directement », après quoi Zai ne demande plus à chaque fois.
-- Si vous cochez « Confirmer automatiquement le reste de ce tour » sur la barre d’approbation, les générations restantes de ce tour n’affichent plus de carte une par une tant qu’elles restent dans le plafond cumulé de 0,20 $ ; la génération qui dépasserait le plafond est confirmée comme d’habitude.
+- **Mode auto (par défaut)** : lorsque le solde est suffisant, les petites générations d’image et d’audio jusqu’à 0,50 $ cumulés par tour s’exécutent automatiquement ; les vidéos, tâches plus coûteuses, relances dans le même tour, remplacements d’un modèle verrouillé et modèles sans restriction non autorisés demandent toujours un clic de confirmation.
+- **Confirmation à chaque tâche / budget personnalisé** : dans les paramètres du panneau Zai, vous pouvez passer en « Confirmer chaque tâche » ou fixer un plafond d’approbation automatique par tour (les dépassements, relances du même tour, remplacements de modèle verrouillé et modèles sans restriction non autorisés restent soumis à confirmation).
 - Les actions irréversibles telles que la suppression de nœuds ou l’effacement de la toile nécessitent toujours une confirmation.
 
 ## 6. Historique {#history}

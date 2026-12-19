@@ -22,8 +22,8 @@ This catalog describes integration, not live availability. GET /v1/models lists 
 | [claude-sonnet-5-5](./models/claude-sonnet-5-5.md) | Chat | `chat.completions` |
 | [claude-opus-5-5](./models/claude-opus-5-5.md) | Chat | `chat.completions`, `messages`, `messages.count_tokens` |
 | [gpt-image-2](./models/gpt-image-2.md) | Image | `images.generations`, `images.edits` |
-| [gpt-image-2.5-flare](./models/gpt-image-2.5-flare.md) | Image | `images.generations`, `images.edits` |
-| [gpt-image-2.5-sunburst](./models/gpt-image-2.5-sunburst.md) | Image | `images.generations`, `images.edits` |
+| [gpt-image-2.6-flare](./models/gpt-image-2.6-flare.md) | Image | `images.generations`, `images.edits` |
+| [gpt-image-2.6-sunburst](./models/gpt-image-2.6-sunburst.md) | Image | `images.generations`, `images.edits` |
 | [grok-imagine-image](./models/grok-imagine-image.md) | Image | `images.generations`, `images.edits` |
 | [grok-imagine-image-2.0](./models/grok-imagine-image-2.0.md) | Image | `images.generations`, `images.edits` |
 | [grok-imagine-image-quality](./models/grok-imagine-image-quality.md) | Image | `images.generations`, `images.edits` |

@@ -1,7 +1,7 @@
 ---
 id: workflows
 title: "Flux de travail créatif"
-description: "Comment ZaiDrama passe d'une demande à la version finale : le plan en trois couches, les segments et les lots, les vérifications et réparations automatiques, ainsi que les points de confirmation."
+description: "Comment ZaiDrama passe d'une demande à la version finale : brief créatif et œuvre structurée (bible, plan, segments et plans), vérifications et réparations automatiques, et points de confirmation."
 sidebar_position: 2
 update_docs: engine-b
 ---
@@ -15,14 +15,14 @@ En tant que réalisateur, décrivez le résultat souhaité. Zai vous aide à ét
 ```mermaid
 flowchart TD
     A["Idée / roman / scénario / produit"] --> B["Brief créatif"]
-    B --> C["Modèle de monde"]
-    C --> D["Plan de production (segments)"]
+    B --> C["Bible de l'œuvre (personnages, lieux, accessoires, style)"]
+    C --> D["Plan, segments et plans"]
     D --> E["Confirmation de production"]
-    E --> F["Production par lots : scénario → fiches de personnage → storyboards → vidéo"]
+    E --> F["Production automatisée : fiches d'actifs → images de storyboard (au besoin) → vidéos de segments"]
     F --> G["Vérifications automatiques"]
     G -->|Anomalies détectées| H["Réparation locale / reprise"]
     H --> G
-    G --> I["Découpage en épisodes et livraison finale"]
+    G --> I["Export final et livraison"]
 ```
 
 - Un projet possède une seule conversation Zai qui va de la discussion du plan jusqu'à la version finale. Il n'y a pas d'assistants séparés pour l'« étape de création » et l'« étape de production ».
@@ -33,7 +33,7 @@ flowchart TD
 
 Lorsque vous envoyez votre premier message sur la page d'accueil (éventuellement avec des images et des fichiers de roman ou de scénario), la plateforme crée le projet et ouvre la page du projet. La création du projet, l'analyse du texte source et la discussion du plan sont gratuites.
 
-Si vous fournissez un roman ou un scénario, Zai effectue d'abord une **révision du script** : il liste jusqu'à 5 problèmes narratifs (épisodes manquants, incohérences de l'intrigue, personnages sans rôle clair, retournements sans préparation, etc.), chacun accompagné du passage original et d'une correction suggérée, et vous décidez de les appliquer ou non. Les modifications acceptées sont intégrées aux exigences d'adaptation, ou consignées comme nouveau texte source.
+Si vous fournissez un roman ou un scénario, Zai vérifie d'abord les **problèmes bloquants** qui empêcheraient les spectateurs de suivre l'histoire (épisodes manquants, contradictions, entrées non introduites, transitions d'état manquantes ou actions non filmables), avec une proposition de correction pour décider d'ajuster ou de filmer tel quel ; les retouches mineures ne bloquent pas la suite.
 
 Après l'importation d'un roman ou d'un scénario, Zai recommande également un style de projet basé sur l'histoire — Photoréaliste, Drame 3D ou Drame 2D. Le style photoréaliste est le style par défaut ; vous pouvez le modifier dans les paramètres du projet.
 
@@ -67,15 +67,15 @@ Adapté aux courts métrages de promotion de produits, aux démonstrations de pr
 
 Le produit est enregistré comme ressource produit dans le modèle du monde, et une page « Produits » apparaît dans le projet. Établissez d'abord des images de référence stables du produit, puis générez des segments basés sur des scénarios.
 
-## 4. Le plan en trois couches {#creative-plan}
+## 4. Brief créatif et œuvre structurée {#creative-plan}
 
-Zai organise votre demande en un plan à trois couches, et vous pouvez demander des modifications à tout moment :
+Zai organise votre demande en un brief créatif et une œuvre structurée (bible + histoire), modifiables à tout moment :
 
 | Couche | Contenu |
 | --- | --- |
 | Brief créatif | Intention, objectifs, public, plateforme, durée, ton, matériel source, exigences de marque, appel à l'action et contraintes strictes. Plusieurs intentions peuvent coexister, par exemple « raconter une histoire » tout en « présentant un produit » |
-| Modèle du monde | Personnages, scènes, accessoires, produits, style visuel et règles de continuité |
-| Plan de production | Un ensemble de segments ; chacun déclare son type, l'intention qu'il sert, les capacités dont il a besoin, sa durée, les personnages à l'écran et les directives visuelles et audio |
+| Bible de l'œuvre | Personnages et tenues, lieux et états, accessoires, produits, style visuel et règles globales de continuité |
+| Plan, segments et plans | Découpage par épisode, durée, grammaire de segment, voie vidéo, et cadrage, mouvement de caméra, placement, action et références de dialogue plan par plan |
 
 ### 4.1 Personnages et apparences {#characters-and-looks}
 
@@ -108,17 +108,14 @@ Chaque segment choisit exactement une méthode de génération vidéo. Zai la d�
 
 ### 5.1 Guidé par storyboard {#storyboard-image-route}
 
-Les images de storyboard sont d'abord générées pour le segment, puis la vidéo est générée en utilisant l'image du storyboard comme première image.
+Une image de storyboard d'ouverture est d'abord générée pour le segment, puis utilisée comme première image de la vidéo.
 
-- La composition est la plus contrôlable, et la révision des storyboards fait remonter les problèmes tôt ;
-- Les storyboards adjacents font référence à l'image du segment précédent, ce qui favorise la continuité ;
-- Adapté aux scènes de dialogue et aux segments nécessitant un cadrage et une composition précis.
-
-Plusieurs storyboards d'une même séquence peuvent également être combinés en un seul storyboard en grille, générés ensemble, puis découpés en storyboards de chaque segment. Le storyboard en grille est un moyen de générer des images de storyboard, et la plateforme l'active selon les besoins : elle utilise automatiquement 2×2 ou 3×3 en fonction du nombre de plans, chaque cellule correspondant au rapport d'aspect du projet ; les grilles plus denses 4×4 / 5×5 ne sont utilisées que lorsque la résolution de l'image est en 4K, car plus de cellules signifie des cellules plus petites, ce qui réduit la qualité vidéo. Les storyboards en grille ne s'appliquent qu'aux segments guidés par storyboard.
+- La composition est la plus contrôlable, et la révision de l'image d'ouverture révèle les problèmes tôt ;
+- Adapté aux scènes de dialogue, aux cadrages produit précis, au contrôle d'ouverture des plans-séquences et aux segments exigeant un placement exact.
 
 ### 5.2 Guidé par référence {#reference-video-route}
 
-Aucun storyboard n'est généré ; les images de référence des personnages, scènes, accessoires ou produits du modèle du monde sont transmises directement au modèle vidéo.
+Aucune image de storyboard d'ouverture n'est générée ; les images de référence des personnages, lieux, accessoires ou produits de la bible sont transmises directement au modèle vidéo.
 
 - Moins d'étapes, et un ancrage plus direct sur l'identité du personnage ou du produit ;
 - La composition est moins contrôlable qu'avec la génération guidée par storyboard ;

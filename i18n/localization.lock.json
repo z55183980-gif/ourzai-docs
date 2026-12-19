@@ -35,13 +35,13 @@
     "source": "docs/api/models/gpt-6-sol.md",
     "sha256": "eade71e0f1b88751225d2f3e440d14969a15335a1f58a70987ce4f5c072608e7"
   },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-flare.md": {
-    "source": "docs/api/models/gpt-image-2.5-flare.md",
-    "sha256": "16c8b16aacb02ee01c6b74de7df138f6d5b5e93382ee12b0ccd25fe5a61bcf40"
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md": {
+    "source": "docs/api/models/gpt-image-2.6-flare.md",
+    "sha256": "e91de5cb4496ca57d3753db3a9db4bd9e9517695f0ebd4434425c5be6d0fe4a6"
   },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-sunburst.md": {
-    "source": "docs/api/models/gpt-image-2.5-sunburst.md",
-    "sha256": "911a129155348e65d83eb35832f13c7f3c1a6e025b090103cf0254dbee2bd5ac"
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md": {
+    "source": "docs/api/models/gpt-image-2.6-sunburst.md",
+    "sha256": "e8e0f6cd8a528ec9c3c4aef730022854c5bc02eca6c33debdf9e83ede79b5f24"
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md": {
     "source": "docs/api/models/gpt-image-2.md",
@@ -61,7 +61,7 @@
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md": {
     "source": "docs/api/models/grok-imagine-video-1.5.md",
-    "sha256": "9a676cbb08c7628819ad51d7d9a96baf53644a5553818dcb1520d1848520b9d1"
+    "sha256": "4a43c12c8b37548315ca9868b56c52ad74a0683037133f485ef641b1ebe9e98b"
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md": {
     "source": "docs/api/models/grok-imagine-video.md",
@@ -69,7 +69,7 @@
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md": {
     "source": "docs/api/models/minimax-h3.md",
-    "sha256": "7506313fcc41c8bc95ca4f0672874586cbc9d231c6f2c64450fb49fd0c76e4aa"
+    "sha256": "5fd0f10c0d3254199ccc9cecb8a706e550ab500f3cd4928ce9695b4ba94960da"
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
     "source": "docs/api/models/seedance-2.0-mini.md",
@@ -77,7 +77,7 @@
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models.md": {
     "source": "docs/api/models.md",
-    "sha256": "c885a2b78e33b007e3cf21687140b5e4afd7cf5816ec7dd5a963efc0d2823f2b"
+    "sha256": "6410254948129260be5ee4b09745c58f60b1456c65ecb4300c33c3c34d8d5cc4"
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/quickstart.md": {
     "source": "docs/api/quickstart.md",
@@ -153,7 +153,7 @@
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
     "source": "docs/zaidrama/canvas.md",
-    "sha256": "b3a3a57d1e5e49b322cb22a72d2123c2649b5dcee8a5f9af5cbf7998c08d5d31"
+    "sha256": "7936e4a59eec7acf12aa49dee6a0e28d4133d17d9c796424eddf816d44c020e4"
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "docs/zaidrama/faq.md",
@@ -173,7 +173,7 @@
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
     "source": "docs/zaidrama/workflows.md",
-    "sha256": "43a63da817918d6cfeec736f351b568e40e343423437184098c7e1b0caf665d4"
+    "sha256": "05fd0406267edecabbbf8b9ddd41bf23362753d2215778b1606ade51e881ce2c"
   },
   "i18n/zh-HK/code.json": {
     "source": "i18n/zh-Hans/code.json",
@@ -227,13 +227,13 @@
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md",
     "sha256": "7e082e742e1c1620810d5eb8a0209646c0f6b7b32df0257ecf8a81022d29c45f"
   },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-flare.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-flare.md",
-    "sha256": "1504ea735f024e3320509f98eb28e94e9cf8940aeed1bf4e38297efae6947520"
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md",
+    "sha256": "e6f955ffdd4cd6aa9efd3c357e0eeb122d98f7942e5e67a1aa1bf3c0466a1686"
   },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-sunburst.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-sunburst.md",
-    "sha256": "483c74635c0d2866816e82a358e2917e94860da4ba59fdeaa34d5754bbd061d4"
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md",
+    "sha256": "3da5b29c5f6d41d634c0025d12d9cb19e34689474cb584c01b127109f19057ca"
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md",
@@ -253,7 +253,7 @@
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md",
-    "sha256": "16aef1a51484ad0d27feb66422178cdea2abad7708525f2d47c6ba7d53bdd777"
+    "sha256": "3ecb92dd3d8a43f020069b5751726a3b671b426005b78d99dea613fef1be4ac2"
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md",
@@ -261,7 +261,7 @@
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md",
-    "sha256": "09980c6276852dca42f0124e79ccbb974acac1d1b494924b307e7a53e93ed82a"
+    "sha256": "e836af15782cb19a78631ada08318d51ec5fd6e4ecdde4a15b15f505271f8a8e"
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md",
@@ -269,7 +269,7 @@
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/api/models.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models.md",
-    "sha256": "26b5ee703ff2b8ea4b78f551afd4b880f5b3064c6379f901725463741add213f"
+    "sha256": "23ea278dd7bac4eee16ff400ad83367545939e55c75395220284974bb7ffc31e"
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/api/quickstart.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/quickstart.md",
@@ -345,7 +345,7 @@
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
-    "sha256": "6efadc634fc85cc05031fae1fce37841a1455a46259ad621409d00694485d233"
+    "sha256": "0ac89be2d81d0ac7f3b6f1e757db02f543ec506b9caa231f5d53f9e94f0e08a6"
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
@@ -365,7 +365,7 @@
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/workflows.md",
-    "sha256": "70e6ef2e3588b996f65ebe55fcb95fbfc7e368ae685905fb908795b9c1dae9ee"
+    "sha256": "df67d8cc1c6d6e7e66b91aedfdba30e00165160b580d1d57ef5fceac362e29f6"
   },
   "i18n/fr/code.json": {
     "source": "i18n/en/code.json",
@@ -419,13 +419,13 @@
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md",
     "sha256": "7e082e742e1c1620810d5eb8a0209646c0f6b7b32df0257ecf8a81022d29c45f"
   },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-flare.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-flare.md",
-    "sha256": "1504ea735f024e3320509f98eb28e94e9cf8940aeed1bf4e38297efae6947520"
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md",
+    "sha256": "e6f955ffdd4cd6aa9efd3c357e0eeb122d98f7942e5e67a1aa1bf3c0466a1686"
   },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-sunburst.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-sunburst.md",
-    "sha256": "483c74635c0d2866816e82a358e2917e94860da4ba59fdeaa34d5754bbd061d4"
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md",
+    "sha256": "3da5b29c5f6d41d634c0025d12d9cb19e34689474cb584c01b127109f19057ca"
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md",
@@ -445,7 +445,7 @@
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md",
-    "sha256": "16aef1a51484ad0d27feb66422178cdea2abad7708525f2d47c6ba7d53bdd777"
+    "sha256": "3ecb92dd3d8a43f020069b5751726a3b671b426005b78d99dea613fef1be4ac2"
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md",
@@ -453,7 +453,7 @@
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md",
-    "sha256": "09980c6276852dca42f0124e79ccbb974acac1d1b494924b307e7a53e93ed82a"
+    "sha256": "e836af15782cb19a78631ada08318d51ec5fd6e4ecdde4a15b15f505271f8a8e"
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md",
@@ -461,7 +461,7 @@
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/api/models.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models.md",
-    "sha256": "26b5ee703ff2b8ea4b78f551afd4b880f5b3064c6379f901725463741add213f"
+    "sha256": "23ea278dd7bac4eee16ff400ad83367545939e55c75395220284974bb7ffc31e"
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/api/quickstart.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/quickstart.md",
@@ -537,7 +537,7 @@
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
-    "sha256": "6efadc634fc85cc05031fae1fce37841a1455a46259ad621409d00694485d233"
+    "sha256": "0ac89be2d81d0ac7f3b6f1e757db02f543ec506b9caa231f5d53f9e94f0e08a6"
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
@@ -557,7 +557,7 @@
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/workflows.md",
-    "sha256": "70e6ef2e3588b996f65ebe55fcb95fbfc7e368ae685905fb908795b9c1dae9ee"
+    "sha256": "df67d8cc1c6d6e7e66b91aedfdba30e00165160b580d1d57ef5fceac362e29f6"
   },
   "i18n/vi/code.json": {
     "source": "i18n/en/code.json",
@@ -611,13 +611,13 @@
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md",
     "sha256": "7e082e742e1c1620810d5eb8a0209646c0f6b7b32df0257ecf8a81022d29c45f"
   },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-flare.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-flare.md",
-    "sha256": "1504ea735f024e3320509f98eb28e94e9cf8940aeed1bf4e38297efae6947520"
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md",
+    "sha256": "e6f955ffdd4cd6aa9efd3c357e0eeb122d98f7942e5e67a1aa1bf3c0466a1686"
   },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-sunburst.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-sunburst.md",
-    "sha256": "483c74635c0d2866816e82a358e2917e94860da4ba59fdeaa34d5754bbd061d4"
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md",
+    "sha256": "3da5b29c5f6d41d634c0025d12d9cb19e34689474cb584c01b127109f19057ca"
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md",
@@ -637,7 +637,7 @@
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md",
-    "sha256": "16aef1a51484ad0d27feb66422178cdea2abad7708525f2d47c6ba7d53bdd777"
+    "sha256": "3ecb92dd3d8a43f020069b5751726a3b671b426005b78d99dea613fef1be4ac2"
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md",
@@ -645,7 +645,7 @@
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md",
-    "sha256": "09980c6276852dca42f0124e79ccbb974acac1d1b494924b307e7a53e93ed82a"
+    "sha256": "e836af15782cb19a78631ada08318d51ec5fd6e4ecdde4a15b15f505271f8a8e"
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md",
@@ -653,7 +653,7 @@
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/api/models.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models.md",
-    "sha256": "26b5ee703ff2b8ea4b78f551afd4b880f5b3064c6379f901725463741add213f"
+    "sha256": "23ea278dd7bac4eee16ff400ad83367545939e55c75395220284974bb7ffc31e"
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/api/quickstart.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/quickstart.md",
@@ -729,7 +729,7 @@
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
-    "sha256": "6efadc634fc85cc05031fae1fce37841a1455a46259ad621409d00694485d233"
+    "sha256": "0ac89be2d81d0ac7f3b6f1e757db02f543ec506b9caa231f5d53f9e94f0e08a6"
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
@@ -749,7 +749,7 @@
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/workflows.md",
-    "sha256": "70e6ef2e3588b996f65ebe55fcb95fbfc7e368ae685905fb908795b9c1dae9ee"
+    "sha256": "df67d8cc1c6d6e7e66b91aedfdba30e00165160b580d1d57ef5fceac362e29f6"
   },
   "i18n/ja/code.json": {
     "source": "i18n/en/code.json",
@@ -803,13 +803,13 @@
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md",
     "sha256": "7e082e742e1c1620810d5eb8a0209646c0f6b7b32df0257ecf8a81022d29c45f"
   },
-  "i18n/es/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-flare.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-flare.md",
-    "sha256": "1504ea735f024e3320509f98eb28e94e9cf8940aeed1bf4e38297efae6947520"
+  "i18n/es/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md",
+    "sha256": "e6f955ffdd4cd6aa9efd3c357e0eeb122d98f7942e5e67a1aa1bf3c0466a1686"
   },
-  "i18n/es/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-sunburst.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.5-sunburst.md",
-    "sha256": "483c74635c0d2866816e82a358e2917e94860da4ba59fdeaa34d5754bbd061d4"
+  "i18n/es/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md",
+    "sha256": "3da5b29c5f6d41d634c0025d12d9cb19e34689474cb584c01b127109f19057ca"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md",
@@ -829,7 +829,7 @@
   },
   "i18n/es/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md",
-    "sha256": "16aef1a51484ad0d27feb66422178cdea2abad7708525f2d47c6ba7d53bdd777"
+    "sha256": "3ecb92dd3d8a43f020069b5751726a3b671b426005b78d99dea613fef1be4ac2"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md",
@@ -837,7 +837,7 @@
   },
   "i18n/es/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md",
-    "sha256": "09980c6276852dca42f0124e79ccbb974acac1d1b494924b307e7a53e93ed82a"
+    "sha256": "e836af15782cb19a78631ada08318d51ec5fd6e4ecdde4a15b15f505271f8a8e"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md",
@@ -845,7 +845,7 @@
   },
   "i18n/es/docusaurus-plugin-content-docs/current/api/models.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models.md",
-    "sha256": "26b5ee703ff2b8ea4b78f551afd4b880f5b3064c6379f901725463741add213f"
+    "sha256": "23ea278dd7bac4eee16ff400ad83367545939e55c75395220284974bb7ffc31e"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/api/quickstart.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/quickstart.md",
@@ -921,7 +921,7 @@
   },
   "i18n/es/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
-    "sha256": "6efadc634fc85cc05031fae1fce37841a1455a46259ad621409d00694485d233"
+    "sha256": "0ac89be2d81d0ac7f3b6f1e757db02f543ec506b9caa231f5d53f9e94f0e08a6"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
@@ -941,7 +941,7 @@
   },
   "i18n/es/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/workflows.md",
-    "sha256": "70e6ef2e3588b996f65ebe55fcb95fbfc7e368ae685905fb908795b9c1dae9ee"
+    "sha256": "df67d8cc1c6d6e7e66b91aedfdba30e00165160b580d1d57ef5fceac362e29f6"
   },
   "i18n/es/code.json": {
     "source": "i18n/en/code.json",

@@ -1,39 +1,39 @@
 ---
-id: gpt-image-2.5-flare
-title: gpt-image-2.5-flare — Integration guide
-description: gpt-image-2.5-flare — Integration guide
-sidebar_position: 7
+id: gpt-image-2.6-sunburst
+title: gpt-image-2.6-sunburst — Guide d’intégration
+description: gpt-image-2.6-sunburst — Guide d’intégration
+sidebar_position: 8
 update_docs: none
 ---
 
-# gpt-image-2.5-flare — Integration guide {#integration}
+# gpt-image-2.6-sunburst — Guide d’intégration {#integration}
 
-Use the exact model ID shown on this page. Only the endpoints below are covered; unlisted endpoints are outside this model’s documented integration scope.
+Utilisez l’identifiant exact de cette page dans model. Seules les interfaces ci-dessous sont couvertes pour ce modèle.
 
-`model`: `gpt-image-2.5-flare`
+`model`: `gpt-image-2.6-sunburst`
 
-## Models and endpoints {#endpoints}
+## Modèles et interfaces {#endpoints}
 
-| Supported endpoints | HTTP |
+| Interfaces prises en charge | HTTP |
 |---|---|
 | `images.generations` | `POST /v1/images/generations` |
 | `images.edits` | `POST /v1/images/edits` |
 
-## Setup and authentication {#setup}
+## Préparation et authentification {#setup}
 
-All examples read ZAI_API_KEY from the environment. Python examples use the standard library and require no SDK. Keep keys on your server, never in browser code. Requests may incur charges; the examples generate small outputs.
+Les exemples lisent ZAI_API_KEY dans l’environnement. Python utilise uniquement sa bibliothèque standard. Conservez la clé sur votre serveur, jamais dans le navigateur. Les appels peuvent être facturés ; les exemples produisent de petits résultats.
 
 ```bash
 export ZAI_API_KEY="<your-api-key>"
 ```
 
-## Parameters and boundaries {#parameters}
+## Paramètres et limites {#parameters}
 
-The configurations below are minimal requests for this platform, not an exhaustive list of values or maximum limits. Advanced parameters omitted here have not been verified for this guide. Do not copy parameter limits from another provider or model.
+Les configurations ci-dessous sont des requêtes minimales pour cette plateforme, pas une liste exhaustive ni des limites maximales. Les paramètres avancés absents ne sont pas vérifiés ici. Ne transposez pas les limites d’un autre fournisseur ou modèle.
 
-model and prompt are required. Minimal configuration: n=1, size=1024x1024, response_format=b64_json. Editing uses multipart/form-data with a local PNG in image and a prompt describing the change. This example uses one reference image; it does not promise multi-image limits, other sizes, or quality values.
+model et prompt sont requis. Configuration minimale : n=1, size=1024x1024, response_format=b64_json. La modification utilise multipart/form-data avec un PNG local dans image et une consigne dans prompt. L’exemple utilise une image ; aucune limite multi-image, autre taille ou valeur de quality n’est promise ici.
 
-## Complete request example {#example}
+## Exemple complet {#example}
 
 
 ```python
@@ -85,7 +85,7 @@ def save_image(response, name):
 
 
 body = {
-    "model": "gpt-image-2.5-flare",
+    "model": "gpt-image-2.6-sunburst",
     "prompt": "A red mug on a white table",
     "n": 1,
     "size": "1024x1024",
@@ -99,7 +99,7 @@ save_image(json.loads(call("/images/generations", body, timeout=240)), "generate
 ```bash
 curl --fail-with-body https://api.ourzai.com/v1/images/edits \
   -H "Authorization: Bearer $ZAI_API_KEY" \
-  -F 'model=gpt-image-2.5-flare' \
+  -F 'model=gpt-image-2.6-sunburst' \
   -F 'prompt=Change the mug to blue' \
   -F 'image=@input.png;type=image/png' \
   -F 'n=1' -F 'size=1024x1024' -F 'response_format=b64_json' \
@@ -110,14 +110,14 @@ curl --fail-with-body https://api.ourzai.com/v1/images/edits \
 save_image(json.loads(Path("edited.json").read_text(encoding="utf-8")), "edited")
 ```
 
-## Results and error handling {#results}
+## Résultats et erreurs {#results}
 
-The data array may contain b64_json or url. The example decodes or downloads the image and chooses PNG/JPEG from its actual signature. Do not infer the extension from the requested response format. Never send ZAI_API_KEY to a third-party image URL.
+Le tableau data peut contenir b64_json ou url. L’exemple décode ou télécharge puis choisit PNG/JPEG selon la signature réelle. N’envoyez jamais ZAI_API_KEY à une URL d’image tierce.
 
-This catalog describes integration, not live availability. GET /v1/models lists models visible to your key; current prices are in the console. Listed models can still return 502/503 during upstream failures or cooldowns. Wait and retry with backoff.
+Ce catalogue décrit l’intégration, pas la disponibilité en temps réel. GET /v1/models liste les modèles accessibles avec votre clé ; les tarifs sont dans la console. Un modèle répertorié peut renvoyer 502/503 pendant une panne ou un délai de récupération. Réessayez avec un délai croissant.
 
-## Related documentation {#related}
+## Documentation associée {#related}
 
-- [All models](../models.md)
-- [Quickstart](../quickstart.md)
-- [Errors and usage](../errors.md)
+- [Tous les modèles](../models.md)
+- [Démarrage rapide](../quickstart.md)
+- [Erreurs et consommation](../errors.md)

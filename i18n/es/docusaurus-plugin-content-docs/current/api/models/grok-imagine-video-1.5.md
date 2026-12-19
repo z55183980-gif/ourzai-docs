@@ -30,7 +30,7 @@ export ZAI_API_KEY="<your-api-key>"
 
 Estas configuraciones son solicitudes mínimas para esta plataforma, no una lista exhaustiva ni límites máximos. Los parámetros avanzados omitidos no se han verificado aquí. No copies los límites de otro proveedor o modelo.
 
-Configuración verificada: duration=6 segundos, resolution=480p, aspect_ratio=16:9 y prompt de texto. duration es entero. Los fotogramas inicial/final, reference_images, reference_audios, generate_audio, seed y watermark no están verificados aquí. No deduzcas compatibilidad de otros modelos. Ambos modelos de vídeo Grok siguen este flujo, con ID y precios independientes.
+Configuración verificada: duration=6 segundos, resolution=480p, aspect_ratio=16:9 y prompt de texto. duration es un entero de 1 a 15; resolution admite 480p y 720p; aspect_ratio admite 16:9, 9:16, 1:1, 4:3, 3:4, 3:2 y 2:3. El vídeo incluye de forma nativa una pista de audio sincronizada; no se acepta generate_audio. Admite fotograma inicial image, last_frame y hasta 7 reference_images (citadas en el prompt desde 0 como `<IMAGE_0>`, `<IMAGE_1>`…; cuando hay fotograma inicial, este ocupa `<IMAGE_0>`). No son compatibles reference_audios, seed ni watermark. Ambos modelos de vídeo Grok siguen este flujo, con ID y precios independientes.
 
 ## Ejemplo completo {#example}
 

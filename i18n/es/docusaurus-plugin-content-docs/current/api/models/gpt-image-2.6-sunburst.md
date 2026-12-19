@@ -1,16 +1,16 @@
 ---
-id: gpt-image-2.5-sunburst
-title: gpt-image-2.5-sunburst — Guía de integración
-description: gpt-image-2.5-sunburst — Guía de integración
+id: gpt-image-2.6-sunburst
+title: gpt-image-2.6-sunburst — Guía de integración
+description: gpt-image-2.6-sunburst — Guía de integración
 sidebar_position: 8
 update_docs: none
 ---
 
-# gpt-image-2.5-sunburst — Guía de integración {#integration}
+# gpt-image-2.6-sunburst — Guía de integración {#integration}
 
 Usa el ID exacto de esta página en model. Solo las interfaces de la tabla forman parte de la integración documentada para este modelo.
 
-`model`: `gpt-image-2.5-sunburst`
+`model`: `gpt-image-2.6-sunburst`
 
 ## Modelos e interfaces {#endpoints}
 
@@ -85,7 +85,7 @@ def save_image(response, name):
 
 
 body = {
-    "model": "gpt-image-2.5-sunburst",
+    "model": "gpt-image-2.6-sunburst",
     "prompt": "A red mug on a white table",
     "n": 1,
     "size": "1024x1024",
@@ -99,7 +99,7 @@ save_image(json.loads(call("/images/generations", body, timeout=240)), "generate
 ```bash
 curl --fail-with-body https://api.ourzai.com/v1/images/edits \
   -H "Authorization: Bearer $ZAI_API_KEY" \
-  -F 'model=gpt-image-2.5-sunburst' \
+  -F 'model=gpt-image-2.6-sunburst' \
   -F 'prompt=Change the mug to blue' \
   -F 'image=@input.png;type=image/png' \
   -F 'n=1' -F 'size=1024x1024' -F 'response_format=b64_json' \
