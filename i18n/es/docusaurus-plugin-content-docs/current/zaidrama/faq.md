@@ -23,7 +23,7 @@ Este artículo cubre las preguntas más comunes sobre cuentas, producción y des
 
 En la página de inicio, haz clic en «Comenzar a crear», regístrate o inicia sesión con una cuenta unificada de la plataforma y entra en la página principal. Escribe en el cuadro de entrada qué vídeo quieres hacer o adjunta una novela, un guion e imágenes de referencia. Al enviar el primer mensaje se crea un proyecto y accedes a su página. Este paso no genera ningún cargo.
 
-Además de la aplicación web, ZaiDrama ofrece aplicaciones nativas para **macOS (Universal DMG)**, **Windows (64 bits)** y **Android (APK)**, disponibles para descargar desde la página de inicio o en **Ajustes** dentro de la aplicación. La aplicación para **iOS** llegará próximamente (en revisión en App Store).
+Además de la aplicación web, ZaiDrama ofrece aplicaciones nativas para **macOS (Universal DMG)**, **Windows (64 bits)**, **iOS (App Store)** y **Android (APK)**, disponibles desde la página de inicio o en el App Store.
 
 ### ¿Cómo inicio sesión? ¿Qué hago si olvido mi contraseña? {#default-login}
 
@@ -212,7 +212,7 @@ El paquete editable solo incluye el contenido generado correctamente. Para los s
 
 ### ¿Hay una aplicación móvil? {#mobile-app-support}
 
-ZaiDrama está disponible en la web y como aplicaciones nativas: **macOS (Universal DMG)**, **Windows (64 bits)** y **Android (APK)** ya están disponibles para descargar desde la página de inicio o en Ajustes de la aplicación, mientras que **iOS** llegará próximamente (en revisión en App Store). También puedes acceder desde el navegador móvil, aunque revisar lotes y editar lienzos grandes resulta más cómodo en escritorio.
+ZaiDrama está disponible en la web y como aplicaciones nativas: **macOS (Universal DMG)** y **Windows (64 bits)** en escritorio, e **iOS (App Store)** y **Android (APK)** en dispositivos móviles, disponibles desde la página de inicio o en el App Store. También puedes acceder desde el navegador móvil, aunque revisar lotes y editar lienzos grandes resulta más cómodo en escritorio.
 
 ### ¿Puedo usarla comercialmente o crear sobre ella? {#commercial-use}
 

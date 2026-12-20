@@ -23,7 +23,7 @@ Cet article couvre les questions les plus courantes concernant les comptes, la p
 
 Sur la page d'accueil, cliquez sur « Commencer à créer », inscrivez-vous ou connectez-vous avec un compte de plateforme unifié, puis accédez à la page d'accueil. Saisissez dans le champ de saisie la vidéo que vous souhaitez réaliser, ou joignez un roman, un script et des images de référence. L'envoi du premier message crée un projet et vous amène à la page du projet. Cette étape n'engendre aucun frais.
 
-En plus de l'application web, ZaiDrama propose des applications natives pour **macOS (Universal DMG)**, **Windows (64 bits)** et **Android (APK)**, téléchargeables depuis la page d'accueil ou dans **Paramètres** au sein de l'application. L'application **iOS** arrive bientôt (en cours de validation sur l'App Store).
+En plus de l'application web, ZaiDrama propose des applications natives pour **macOS (Universal DMG)**, **Windows (64 bits)**, **iOS (App Store)** et **Android (APK)**, disponibles depuis la page d'accueil ou sur l'App Store.
 
 ### Comment se connecter ? Que faire en cas d'oubli du mot de passe ? {#default-login}
 
@@ -212,7 +212,7 @@ Le package modifiable ne comprend que le contenu généré avec succès. Pour le
 
 ### Existe-t-il une application mobile ? {#mobile-app-support}
 
-ZaiDrama est disponible sur le web et en applications natives : **macOS (Universal DMG)**, **Windows (64 bits)** et **Android (APK)** sont disponibles en téléchargement depuis la page d'accueil ou les Paramètres de l'application, et **iOS** arrive bientôt (en cours de validation sur l'App Store). Vous pouvez également y accéder depuis un navigateur mobile, même si l'examen des lots et l'édition de grands canevas restent plus confortables sur ordinateur.
+ZaiDrama est disponible sur le web et en applications natives : **macOS (Universal DMG)** et **Windows (64 bits)** sur ordinateur, ainsi qu'**iOS (App Store)** et **Android (APK)** sur mobile, téléchargeables depuis la page d'accueil ou sur l'App Store. Vous pouvez également y accéder depuis un navigateur mobile, même si l'examen des lots et l'édition de grands canevas restent plus confortables sur ordinateur.
 
 ### Puis-je l'utiliser à des fins commerciales ou construire dessus ? {#commercial-use}
 

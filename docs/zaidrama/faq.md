@@ -23,7 +23,7 @@ update_docs: engine-b
 
 在落地页点「开始创作」，注册或登录统一平台账号后进入首页，在输入框里说出你想做的视频，或附上小说、剧本和参考图。发送第一句话就会建好项目并进入项目页，这一步不产生费用。
 
-除了网页版外，ZaiDrama 也提供原生客户端：支持 **macOS（Universal DMG）**、**Windows（64 位）** 与 **Android（APK）**，可在官网首页或应用内「设置」中直接下载安装；**iOS 客户端**即将推出（App Store 审核中）。
+除了网页版外，ZaiDrama 也提供 **macOS（Universal DMG）**、**Windows（64 位）**、**iOS（App Store）** 与 **Android（APK）** 原生客户端，可通过官网首页下载或前往 App Store 获取。
 
 ### 怎样登录？忘记密码怎么办？ {#default-login}
 
@@ -212,7 +212,7 @@ update_docs: engine-b
 
 ### 有手机 App 吗？ {#mobile-app-support}
 
-ZaiDrama 同时支持网页版与原生客户端：桌面端已提供 **macOS（Universal DMG）** 与 **Windows（64 位）** 安装包，移动端已提供 **Android（APK）** 客户端，可在官网首页或应用内「设置」下载；**iOS 客户端**即将推出（App Store 审核中）。手机也可以直接通过浏览器访问，但复杂批次审阅与大型画布编排仍推荐在桌面端进行。
+ZaiDrama 同时提供网页版与原生客户端：桌面端支持 **macOS（Universal DMG）** 与 **Windows（64 位）**，移动端支持 **iOS（App Store）** 与 **Android（APK）**，可通过官网首页下载或前往 App Store 安装。手机也可以直接通过浏览器访问，但复杂批次审阅与大型画布编排仍推荐在桌面端进行。
 
 ### 可以商用或二次开发吗？ {#commercial-use}
 

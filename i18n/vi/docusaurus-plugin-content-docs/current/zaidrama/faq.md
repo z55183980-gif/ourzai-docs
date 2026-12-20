@@ -23,7 +23,7 @@ Bài viết này tổng hợp các câu hỏi thường gặp nhất về tài k
 
 Trên trang đích, hãy nhấp vào "Bắt đầu sáng tạo", đăng ký hoặc đăng nhập bằng tài khoản nền tảng hợp nhất, sau đó vào trang chủ. Nhập loại video bạn muốn làm vào ô nhập liệu, hoặc đính kèm tiểu thuyết, kịch bản và ảnh tham chiếu. Gửi tin nhắn đầu tiên sẽ tạo một dự án và đưa bạn đến trang dự án. Bước này không phát sinh bất kỳ khoản phí nào.
 
-Bên cạnh ứng dụng web, ZaiDrama còn cung cấp các ứng dụng gốc cho **macOS (Universal DMG)**, **Windows (64-bit)** và **Android (APK)**, có thể tải xuống trực tiếp từ trang chủ hoặc mục **Cài đặt** trong ứng dụng. Ứng dụng **iOS** sẽ sớm ra mắt (đang trong quá trình xét duyệt trên App Store).
+Bên cạnh ứng dụng web, ZaiDrama còn cung cấp các ứng dụng gốc cho **macOS (Universal DMG)**, **Windows (64-bit)**, **iOS (App Store)** và **Android (APK)**, có thể tải xuống từ trang chủ hoặc trên App Store.
 
 ### Làm sao để đăng nhập? Quên mật khẩu thì phải làm gì? {#default-login}
 
@@ -212,7 +212,7 @@ Gói chỉnh sửa chỉ bao gồm nội dung được tạo thành công. Với
 
 ### Có ứng dụng di động không? {#mobile-app-support}
 
-ZaiDrama có mặt trên web và dưới dạng ứng dụng gốc: **macOS (Universal DMG)**, **Windows (64-bit)** và **Android (APK)** hiện đã có thể tải xuống từ trang chủ hoặc mục Cài đặt trong ứng dụng, còn **iOS** sẽ sớm ra mắt (đang xét duyệt trên App Store). Bạn vẫn có thể truy cập từ trình duyệt di động, nhưng việc xem lại các lô và chỉnh sửa canvas lớn vẫn thuận tiện nhất trên máy tính để bàn.
+ZaiDrama có mặt trên web và dưới dạng ứng dụng gốc: **macOS (Universal DMG)** và **Windows (64-bit)** trên máy tính, cùng **iOS (App Store)** và **Android (APK)** trên thiết bị di động, có thể tải xuống từ trang chủ hoặc trên App Store. Bạn vẫn có thể truy cập từ trình duyệt di động, nhưng việc xem lại các lô và chỉnh sửa canvas lớn vẫn thuận tiện nhất trên máy tính để bàn.
 
 ### Tôi có thể dùng cho mục đích thương mại hoặc xây dựng thêm trên đó không? {#commercial-use}
 

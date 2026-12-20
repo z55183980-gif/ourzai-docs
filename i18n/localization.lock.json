@@ -157,7 +157,7 @@
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "docs/zaidrama/faq.md",
-    "sha256": "f2cf56829659b7a9fe3b60455e2c04d2654e946966cbaaaaf622013dbcd00b11"
+    "sha256": "652b64b8c8729001450ae6844db3591b49be7dd88e5f2b7086fa1f3fe4141c57"
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
     "source": "docs/zaidrama/getting-started.md",
@@ -349,7 +349,7 @@
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
-    "sha256": "d771dbef1dd99c2b5666bcf2a99e6ea0b8db75cffa46fe7d7210a2c9fb339fe9"
+    "sha256": "dfbaeb4689ca52bb5158c79bc44847a42a576a1ce610395bf2868f8141a1418c"
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
@@ -541,7 +541,7 @@
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
-    "sha256": "d771dbef1dd99c2b5666bcf2a99e6ea0b8db75cffa46fe7d7210a2c9fb339fe9"
+    "sha256": "dfbaeb4689ca52bb5158c79bc44847a42a576a1ce610395bf2868f8141a1418c"
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
@@ -733,7 +733,7 @@
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
-    "sha256": "d771dbef1dd99c2b5666bcf2a99e6ea0b8db75cffa46fe7d7210a2c9fb339fe9"
+    "sha256": "dfbaeb4689ca52bb5158c79bc44847a42a576a1ce610395bf2868f8141a1418c"
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
@@ -925,7 +925,7 @@
   },
   "i18n/es/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
-    "sha256": "d771dbef1dd99c2b5666bcf2a99e6ea0b8db75cffa46fe7d7210a2c9fb339fe9"
+    "sha256": "dfbaeb4689ca52bb5158c79bc44847a42a576a1ce610395bf2868f8141a1418c"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",

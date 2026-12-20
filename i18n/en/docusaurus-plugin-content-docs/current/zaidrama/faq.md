@@ -23,7 +23,7 @@ This article covers the most common account, production, and download questions 
 
 On the landing page, click "Start Creating", register or log in with a ZAI account, then enter the home page. Type what video you want to make in the input box, or attach a novel, script, and reference images. Sending the first message creates a project and takes you to the project page. This step does not incur any charges.
 
-In addition to the web app, ZaiDrama offers native apps for **macOS (Universal DMG)**, **Windows (64-bit)**, and **Android (APK)**, available to download from the homepage or in-app **Settings**. The **iOS app** is coming soon (under App Store review).
+In addition to the web app, ZaiDrama offers native apps for **macOS (Universal DMG)**, **Windows (64-bit)**, **iOS (App Store)**, and **Android (APK)**, available from the homepage or the App Store.
 
 ### How do I log in? What if I forget my password? {#default-login}
 
@@ -212,7 +212,7 @@ The editable package only includes successfully generated content. For missing s
 
 ### Is there a mobile app? {#mobile-app-support}
 
-ZaiDrama is available on the web and as native apps: **macOS (Universal DMG)**, **Windows (64-bit)**, and **Android (APK)** are live and downloadable from the homepage or in-app Settings, while **iOS** is coming soon (under App Store review). You can also access ZaiDrama from a mobile browser, though reviewing batches and editing large canvases are best done on desktop.
+ZaiDrama is available on the web and as native apps: **macOS (Universal DMG)** and **Windows (64-bit)** on desktop, and **iOS (App Store)** and **Android (APK)** on mobile, downloadable from the homepage or the App Store. You can also access ZaiDrama from a mobile browser, though reviewing batches and editing large canvases are best done on desktop.
 
 ### Can I use it commercially or build on it? {#commercial-use}
 
