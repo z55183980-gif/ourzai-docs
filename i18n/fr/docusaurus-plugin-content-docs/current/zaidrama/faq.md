@@ -1,234 +1,228 @@
 ---
 id: faq
 title: FAQ ZaiDrama
-description: Foire aux questions sur les comptes, l'avancement de la production, les reprises, le canevas, la voix off et les téléchargements dans l'application de création ZaiDrama.
+description: "Foire aux questions sur les comptes, la production ClipOrder, les reprises, le Canevas créatif, l'audio et les exports dans ZaiDrama."
 sidebar_position: 5
 update_docs: engine-b
 ---
 
 # FAQ ZaiDrama {#faq}
 
-Cet article couvre les questions les plus courantes concernant les comptes, la production et les téléchargements dans l'application de création ZaiDrama. Si c'est la première fois que vous l'utilisez, nous vous recommandons de commencer par le [Guide de démarrage ZaiDrama](./getting-started.md). Pour les comptes et soldes de la plateforme, consultez [Compte, solde et assistance](../platform/account.md).
+Réponses aux questions les plus fréquentes sur les comptes, la production, le Canevas créatif, l'audio et les exports dans ZaiDrama. Si vous débutez, commencez par [Bien démarrer avec ZaiDrama](./getting-started.md). Pour les détails sur le compte unifié et le solde, consultez [Compte, solde et assistance](../platform/account.md).
 
-## Quelles limites de capacités dois-je comprendre avant d'utiliser ZaiDrama ? {#capability-boundaries}
+## Quelles limites dois-je connaître avant d'utiliser ZaiDrama ? {#capability-boundaries}
 
-- La génération de médias est planifiée par la plateforme à travers les services de modèles en amont. La vitesse de génération, la disponibilité et les politiques de contenu peuvent évoluer selon l'état actuel des services.
-- Zai fait avancer automatiquement la plupart des étapes, mais pour le contenu long, nous recommandons tout de même de vérifier le plan, les fiches de référence des personnages et les segments clés. ZaiDrama vise à améliorer les créateurs, pas à remplacer leur jugement.
-- Différents modèles vidéo prennent en charge différentes limites concernant le nombre d'images de référence, la durée, les pistes audio et la résolution.
-- Il suffit d'ouvrir le site Web et de se connecter pour commencer. Aucune installation de logiciel ni clé API tierce n'est requise.
+- La génération multimédia passe par des modèles gérés par la plateforme ; la vitesse, la disponibilité et les politiques de contenu dépendent de l'état en direct des modèles.
+- Zai automatise la majeure partie de l'analyse et de la rédaction, tout en vous laissant les choix créatifs, la validation des ressources et les confirmations de dépenses.
+- Les modèles vidéo diffèrent selon le nombre maximal d'images de référence, la prise en charge de l'image de fin, les durées, les pistes audio et les résolutions.
+- Connectez-vous sur le web ou via les applications natives — aucune clé API tierce n'est requise.
 
-## Inscription, connexion et compte {#install-deploy-update}
+## Comptes, connexion et applications {#install-deploy-update}
 
-### Comment les utilisateurs classiques commencent-ils ? {#how-to-install}
+### Comment démarrer ? {#how-to-install}
 
-Sur la page d'accueil, cliquez sur « Commencer à créer », inscrivez-vous ou connectez-vous avec un compte de plateforme unifié, puis accédez à la page d'accueil. Saisissez dans le champ de saisie la vidéo que vous souhaitez réaliser, ou joignez un roman, un script et des images de référence. L'envoi du premier message crée un projet et vous amène à la page du projet. La création du projet n'entraîne pas de frais distincts ; discuter avec Zai et générer des images, des vidéos et de l'audio sont déduits du même solde en USD selon l'utilisation réelle.
+Cliquez sur **Commencer à créer** sur la page d'accueil, connectez-vous avec votre compte unifié, puis décrivez votre objectif ou joignez un roman, un scénario ou des images de référence depuis l'accueil. Votre premier message crée le projet et ouvre l'espace de travail. La création d'un projet est gratuite ; le chat et la génération multimédia partagent un même solde en USD au paiement à l'usage.
 
-En plus de l'application web, ZaiDrama propose des applications natives pour **macOS (Universal DMG)**, **Windows (64 bits)**, **iOS (App Store)** et **Android (APK)**, disponibles depuis la page d'accueil ou sur l'App Store.
+Des applications natives sont disponibles pour **macOS (Universal DMG)**, **Windows (64 bits / Microsoft Store)**, **iOS (App Store)** et **Android (APK)** en plus de l'application web.
 
-### Comment se connecter ? Que faire en cas d'oubli du mot de passe ? {#default-login}
+### Comment me connecter ou réinitialiser mon mot de passe ? {#default-login}
 
-- La boîte de dialogue de connexion prend en charge la connexion par e-mail ou nom d'utilisateur. Il n'y a pas de compte par défaut ; vous devez d'abord vous inscrire.
-- Si vous oubliez votre mot de passe, cliquez sur « Mot de passe oublié ? » dans la boîte de dialogue de connexion et réinitialisez-le avec un code de vérification envoyé par e-mail.
-- Si vous êtes déjà connecté et souhaitez changer de mot de passe, allez dans « Espace personnel » dans le menu du compte et cliquez sur « Changer le mot de passe ».
-- En entrant depuis ourzai.com via « Espace de création », vous n'aurez pas besoin de ressaisir votre mot de passe si vous disposez déjà d'une session valide. ZaiDrama et la plateforme ZAI partagent le même compte.
+- Connectez-vous avec votre adresse e-mail ou nom d'utilisateur et votre mot de passe, ou via OAuth tiers.
+- Utilisez **Mot de passe oublié ?** dans la boîte de dialogue de connexion pour le réinitialiser via un code de vérification par e-mail.
+- Modifiez votre mot de passe une fois connecté depuis **Profil** dans le menu du compte.
+- Accéder depuis **Creative Studio** sur ourzai.com réutilise automatiquement votre session active.
 
-Ne partagez jamais votre mot de passe ou votre code de vérification avec quiconque via le chat.
+Ne partagez jamais vos mots de passe ni vos codes de vérification dans le chat.
 
-### Comment consulter les appareils connectés ou supprimer mon compte ? {#account-security}
+### Comment consulter les appareils actifs ou supprimer mon compte ? {#account-security}
 
-Dans « Espace personnel », sous « Appareils connectés », vous pouvez voir tous les appareils connectés et cliquer sur « Se déconnecter » pour chaque appareil. « Supprimer le compte » se trouve également dans l'Espace personnel.
+Ouvrez **Profil → Appareils** pour consulter et déconnecter individuellement vos appareils ; la suppression du compte se trouve également dans **Profil**.
 
-### Que faire si les pages de la plateforme ne s'ouvrent pas ou si les requêtes échouent ? {#page-request-failure}
+### Que faire si une page ne se charge pas ou si une requête échoue ? {#page-request-failure}
 
-Vérifiez d'abord votre connexion réseau et votre état de connexion, puis actualisez la page et réessayez. Si un seul projet ou une seule génération échoue, vérifiez la raison de l'échec indiquée dans la conversation ou sur la page des lots. En cas d'échecs persistants, contactez l'assistance en ligne via « Aide et commentaires » dans le menu du compte, en indiquant l'heure et la page où le problème est survenu (vous pouvez joindre des captures d'écran). Ne téléversez pas de fichiers d'environnement et ne collez pas d'identifiants dans le chat.
+Vérifiez votre connexion et actualisez la page. Pour une tâche individuelle en échec, consultez le reçu d'erreur dans le chat ou sur la timeline des clips. En cas de problème persistant, contactez l'assistance via **Aide et commentaires** en joignant l'horodatage et des captures d'écran.
 
-### Comment la plateforme se met-elle à jour ? Vais-je perdre mes projets ? {#platform-updates}
+### Comment la plateforme se met-elle à jour ? Vais-je perdre mon travail ? {#platform-updates}
 
-Le site Web se met à jour automatiquement ; les utilisateurs n'ont pas besoin d'installer de correctifs. Pendant les mises à jour, les vidéos déjà soumises aux services de modèles continuent d'attendre leurs résultats. Un petit nombre de tâches d'image en cours peuvent être marquées comme interrompues et devront être régénérées. Les sorties terminées ne seront pas silencieusement écrasées par de nouvelles versions.
+Les versions web et les paquets web des applications de bureau se mettent à jour automatiquement. Les tâches vidéo déjà soumises se rétablissent automatiquement après un redémarrage, et les rendus terminés ne sont jamais écrasés silencieusement.
 
-### Où sont stockés les projets ? Comment les sauvegarder ? {#where-is-data}
+### Où sont stockés les projets et comment les sauvegarder ? {#where-is-data}
 
-Les projets, les ressources et les résultats de génération sont stockés sur la plateforme. Nous vous recommandons de télécharger le contenu que vous souhaitez conserver à long terme. Vous pouvez utiliser **« Exporter le package du projet »** dans « Paramètres du projet » pour télécharger une archive ZIP regroupant les ressources, canevas et documents du projet, ainsi que télécharger à tout moment les vidéos finales, les packages modifiables par épisode et l'audio de narration. Les données de compte et de solde ne sont incluses dans aucun téléchargement.
+Les projets, ressources et sorties sont stockés dans le cloud. Téléchargez tout ce que vous souhaitez conserver à long terme : exportez une archive complète du projet au format ZIP depuis **Paramètres du projet**, ou exportez des MP4, des sous-titres et des bundles de projet Jianying modifiables depuis n'importe quel `Cut`.
 
-### Que faire si le stockage est plein ? {#storage-full}
+### Que faire si mon stockage est plein ? {#storage-full}
 
-Dans le menu du compte, sous « Stockage », vérifiez la limite de capacité et l'utilisation par projet. Utilisez « Nettoyer l'historique » pour supprimer les versions historiques dont vous n'avez plus besoin (seules les versions historiques sont supprimées ; les versions actuellement utilisées sont conservées).
+Ouvrez **Stockage** dans le menu du compte pour consulter l'utilisation par projet et utilisez **Nettoyer l'historique** afin de supprimer les anciennes versions inutilisées tout en conservant les versions actuellement sélectionnées.
 
-## Converser avec Zai {#setup-and-assistant}
+## Travailler avec Zai {#setup-and-assistant}
 
-### Quelles informations d'identification dois-je configurer avant de commencer la production ? {#required-credentials}
+### Dois-je configurer des identifiants avant de commencer ? {#required-credentials}
 
-Aucune. Les utilisateurs classiques n'ont besoin que d'un compte de plateforme unifié. Les capacités de conversation, de texte/image/vidéo/voix et les ressources de tâches de Zai sont toutes fournies par la plateforme.
+Non. Un compte de plateforme unifié suffit — les capacités de chat, d'image, de vidéo et d'audio sont hébergées par la plateforme.
 
-### Comment faire démarrer ou reprendre la production à Zai ? {#start-or-resume-assistant}
+### Comment demander à Zai de démarrer ou poursuivre la production ? {#start-or-resume-assistant}
 
-Énoncez simplement votre objectif directement dans la conversation Zai du projet, par exemple « Commencer la production » ou « Continuer à tourner le reste ». Zai examinera d'abord l'avancement actuel du projet et reprendra là où il s'était arrêté. Lorsqu'il a besoin de votre décision, il affiche une carte de question ou une carte de confirmation au-dessus du champ de saisie.
+Dites-le directement à Zai dans le chat du projet (par exemple « lance la production » ou « continue avec les clips restants »). Zai vérifie l'état actuel du projet et reprend à partir de ce qui manque, en affichant des cartes de question ou de confirmation si nécessaire.
 
-### Zai va-t-il dépenser de l'argent sans me demander ? {#assistant-spending}
+### Zai va-t-il dépenser de l'argent sans demander ? {#assistant-spending}
 
-Il ne dépassera pas le périmètre que vous approuvez :
+Jamais au-delà de votre périmètre approuvé :
 
-- Avant le début du tournage, Zai vous donne un devis. Après avoir cliqué sur « Approuver et démarrer », les étapes comprises dans ce budget s'exécutent automatiquement sans autre interruption.
-- Lorsque le budget de tournage est dépassé ou que le budget de reprise est insuffisant, une carte de confirmation apparaît à nouveau.
-- Les étapes de planification et de discussion, comme l'analyse du texte source, l'organisation du plan ou la rédaction de la première version du script, n'affichent pas de carte de confirmation multimédia et sont effectuées directement (facturées sur votre solde selon l'utilisation du chat).
-- Lorsque Zai souhaite écraser un contenu que vous avez modifié manuellement, il vous demande également votre consentement au préalable.
+- les exécutions de production et les reprises ciblées affichent d'abord un devis en USD en direct et ne réservent les fonds qu'après votre approbation ;
+- les actions dépassant une autorisation approuvée ou déclenchant une génération importante ou en lot redemandent confirmation ;
+- l'analyse des sources, l'organisation des ressources et la rédaction initiale des `ClipOrder` s'exécutent directement sans carte de confirmation multimédia ;
+- l'écrasement d'un contenu modifié manuellement demande toujours confirmation au préalable.
 
-### Puis-je ne tourner qu'une partie d'abord ? {#partial-production}
+### Puis-je ne tourner qu'une partie du projet dans un premier temps ? {#partial-production}
 
-Oui. Dites à Zai « Tourne d'abord l'épisode 1 » ou « Tourne seulement les deux premiers segments ». Le devis et le budget ne couvriront que ces segments, et les storyboards et vidéos suivants resteront dans ce périmètre. Une fois terminé, dites à Zai de continuer avec le reste.
+Oui. Demandez à Zai de « générer uniquement les fiches de personnages », « tourner d'abord l'épisode 1 » ou « ne tourner que les deux premiers clips ». Les devis et l'exécution restent strictement dans ce périmètre.
 
-### Si je modifie directement des éléments sur l'espace de travail, Zai le sait-il ? {#workbench-edits}
+### Zai sait-il lorsque je modifie des éléments dans l'établi ? {#workbench-edits}
 
-Oui. Lorsque vous ajoutez de nouveaux éléments à la bibliothèque de ressources, Zai les lit d'abord et vous demande comment vous souhaitez les utiliser. Des actions comme le changement de version ou la recomposition laissent une trace dans la conversation que Zai verra avant son prochain tour. Lorsque Zai souhaite écraser un contenu que vous avez modifié, il demande d'abord une confirmation, en listant chaque modification « ancien → nouveau » sur la carte.
+Oui. Les modifications de ressources, les changements de `ClipOrder` et les changements de version de prise sont enregistrés dans l'état du projet afin que Zai travaille à partir de vos dernières modifications et vous demande confirmation avant d'écraser des champs modifiés manuellement.
 
-### Que faire si Zai ne démarre pas ou si les requêtes expirent ? {#assistant-startup-failure}
+### Que faire si Zai ne répond plus ou expire ? {#assistant-startup-failure}
 
-Actualisez d'abord la page. Zai se reconnecte automatiquement en cas de perte de connexion, et le tour en cours ne sera pas interrompu. Si cela ne fonctionne toujours pas, notez l'heure et contactez l'assistance en ligne via « Aide et commentaires ».
+Actualisez la page ; la connexion reprend automatiquement sans perdre le tour en cours. Si le problème persiste, notez l'heure et contactez **Aide et commentaires**.
 
 ## Modèles et fournisseurs {#providers-models-api}
 
-### Quels modèles ZaiDrama prend-il en charge ? Puis-je les choisir moi-même ? {#supported-providers}
+### Quels modèles ZaiDrama prend-il en charge, et puis-je les choisir ? {#supported-providers}
 
-La plateforme sélectionne les modèles pour chaque invocation en fonction de la tâche (texte vers image, image vers vidéo, référence vers vidéo, narration, etc.). La plage disponible est indiquée sur la page produit. Vous pouvez choisir parmi les candidats disponibles de la plateforme dans les paramètres d'épisode (Mode Pro) et la voix off de narration sous « Paramètres du projet », ainsi que dans le panneau de génération du canevas créatif. Le modèle de conversation de Zai ne peut pas être sélectionné. Voir [Modèles et capacités](./models.md).
+La plateforme orchestre les modèles par usage (texte vers image, image vers image, vidéo guidée par images ou multi-références, narration, BGM, SFX/foley, etc.). Vous pouvez choisir parmi les candidats actifs dans **Paramètres du projet** et dans le panneau du nœud du canevas ; le modèle de chat de Zai est géré par la plateforme. Voir [Modèles et capacités](./models.md).
 
-### Puis-je utiliser mon propre fournisseur de modèles dans ZaiDrama ? {#custom-provider-setup}
+### Puis-je brancher mes propres fournisseurs de modèles ? {#custom-provider-setup}
 
-Non. ZaiDrama fournit des modèles prêts à l'emploi et ne prend pas en charge l'ajout de vos propres fournisseurs de modèles.
+Non. ZaiDrama héberge le routage des modèles de manière centralisée et ne prend pas en charge les fournisseurs personnalisés.
 
-- Pour appeler les modèles de la plateforme depuis votre propre programme : créez une clé API dans la console développeur et définissez base_url sur `https://api.ourzai.com/v1`. Voir le [Guide de démarrage rapide de l'API](../api/quickstart.md).
-- L'option « Paramètres → Jetons d'accès » de ZaiDrama crée des jetons permettant à des outils externes et aux clients MCP d'accéder à ZaiDrama lui-même, ce qui est différent des clés API de la console développeur.
+- Pour appeler les modèles de la plateforme depuis votre propre code, créez une clé API dans la console développeur (`https://api.ourzai.com/v1`) — voir le [Démarrage rapide de l'API](../api/quickstart.md).
+- Les jetons d'accès personnels (`zdr-...`) créés dans **Paramètres → Jetons d'accès** servent aux outils externes ou aux clients MCP pour se connecter à ZaiDrama lui-même.
 
-### Que faire si la génération échoue ? {#auth-rate-limit-timeout}
+### Que faire si une génération échoue ? {#auth-rate-limit-timeout}
 
-Vérifiez d'abord la raison de l'échec : la carte de soumission dans la conversation et la page des lots indiquent toutes deux quels éléments ont échoué et pourquoi. La plateforme réessaie automatiquement lorsque les services en amont sont limités en débit ou temporairement indisponibles. Si les nouvelles tentatives ne suffisent pas, ne refaites que les segments concernés ; ne soumettez pas à nouveau tout le lot. Si un délai d'attente survient après la soumission, la tâche en amont a peut-être déjà été créée. Ne réessayez pas aveuglément en succession rapide : attendez un peu et vérifiez les résultats, puis contactez l'assistance si le problème persiste.
+Consultez la raison de l'échec dans le reçu du chat ou sur la timeline des clips. Les erreurs transitoires en amont sont réessayées automatiquement ; si un clip échoue toujours, lancez une reprise ciblée sur ce clip au lieu de soumettre à nouveau tout le lot.
 
-## Flux de travail du projet et production {#project-workflow-and-tasks}
+## Flux de travail et production {#project-workflow-and-tasks}
 
-### Dois-je d'abord choisir le mode narration, épisode ou publicité ? {#choose-mode-and-route}
+### Dois-je d'abord choisir un mode narration, drame ou publicité ? {#choose-mode-and-route}
 
-Non. Les projets n'ont pas de mode de contenu ni d'itinéraire de génération verrouillé après la création. Zai décide du type de chaque segment (performance, narration, vitrine, etc.) et de la méthode de génération vidéo (guidée par storyboard ou guidée par référence) en fonction du matériel. Vous pouvez les mélanger dans le même épisode. Voir [Flux de travail de création](./workflows.md).
+Non. Tous les travaux vidéo et de série reposent sur des `ClipOrder` unifiés, où chaque clip déduit ou déclare sa voie d'exécution (`frames`, `references` ou `t2v`) et peut être combiné librement au sein d'un même épisode. Voir [Flux de travail créatif](./workflows.md).
 
 ### Quels formats de fichiers sources sont pris en charge ? {#supported-source-formats}
 
-- Fichiers : `.txt`, `.md`, `.docx`, `.epub`, `.pdf`. Chaque fichier doit faire moins de 50 Mo, jusqu'à 5 fichiers par pièce jointe.
-- Images : PNG, JPG, WebP. Chaque image doit faire moins de 5 Mo, jusqu'à 5 images par pièce jointe.
-- Vous pouvez joindre des fichiers et des images directement dans le champ de saisie de Zai sur la page d'accueil ou dans un projet. Vous pouvez également utiliser « Téléverser un fichier source » sur la page Scripts du projet.
-- Coller un texte très long le réduit automatiquement en une carte « Texte collé », qui est enregistrée comme texte source lors de l'envoi.
+- Documents : `.txt`, `.md`, `.docx`, `.epub`, `.pdf` (≤ 50 Mo chacun, 5 maximum par message) ;
+- Images : PNG, JPG, WebP (≤ 5 Mo chacune, 5 maximum par message) ;
+- Un texte long collé se réduit en carte source et est enregistré comme fichier source du projet.
 
-Les PDF numérisés n'ont pas de texte extractible et nécessitent d'abord une OCR. Convertissez les anciens fichiers `.doc` en `.docx` avant de les téléverser.
+Les PDF numérisés nécessitent d'abord une reconnaissance optique (OCR) ; les anciens fichiers `.doc` doivent être convertis en `.docx`.
 
-### Où puis-je vérifier l'avancement de la production ? {#production-progress}
+### Où suivre l'avancement de la production ? {#production-progress}
 
-- L'étiquette d'état au centre de la barre supérieure, comme « Production en cours · Storyboards 8/11 » ou « Décision requise ».
-- La progression en cinq étapes, « Décision requise » et « Dernières sorties » dans l'onglet « Vue d'ensemble » de l'espace de travail.
-- La page Lots pour des aperçus lot par lot. Chaque segment indique le prompt envoyé au modèle vidéo et la raison de l'échec le cas échéant.
+Suivez en temps réel les clips en file d'attente, en cours, prêts et en échec depuis les reçus du chat et la timeline des clips dans l'établi.
 
-### Pourquoi la production est-elle bloquée ? {#stage-blocked}
+### Pourquoi la production s'est-elle arrêtée ? {#stage-blocked}
 
-Raisons courantes :
+Causes fréquentes :
 
-- Une étape attend votre confirmation (Vue d'ensemble indique « Une étape nécessite votre confirmation », avec la carte de confirmation au-dessus de la boîte de dialogue).
-- Un personnage a plusieurs apparences, mais certains segments n'ont pas encore d'apparence sélectionnée.
-- Certains segments d'une étape ont échoué et nécessitent que vous décidiez de réessayer ou de réviser.
-- Le périmètre de tournage actuel est terminé ; pour continuer avec plus de contenu, dites-le à Zai.
+- une carte de confirmation de devis ou de question attend votre réponse au-dessus de la zone de saisie ;
+- un clip a échoué à une vérification `Blocker` ou à la validation des spécifications et nécessite un ajustement ;
+- le périmètre d'exécution approuvé est terminé et Zai attend votre feu vert pour lancer la série de clips suivante.
 
-### Comment mettre en pause, reprendre ou annuler la production ? {#task-states}
+### Comment mettre en pause, reprendre ou annuler une exécution ? {#task-states}
 
-Dites-le simplement à Zai dans la conversation, par exemple « Pause », « Continue » ou « Annule cette production ». Après une annulation et une reprise, seules les parties annulées ou manquantes sont refaites ; les résultats terminés sont conservés et réutilisés.
+Demandez à Zai dans le chat de mettre en pause, reprendre ou annuler. La reprise poursuit les tâches inachevées sans double facturation ; l'annulation stoppe uniquement les tâches non soumises et libère les réservations tout en conservant les sorties terminées.
 
-### Que faire si je ne veux refaire qu'un seul segment ? {#reshoot-segment}
+### Comment reprendre un seul clip ? {#reshoot-segment}
 
-Dans la conversation, précisez quel segment et comment le modifier, par exemple « Rends-la plus froide dans le segment 3 ». Zai affiche une comparaison ancien → nouveau des modifications. Après votre confirmation, seule la vidéo de ce segment est refaite. Les reprises utilisent le budget de reprise, distinct du budget de tournage initial ; s'il est insuffisant, Zai demande à nouveau une confirmation.
+Indiquez à Zai quel clip modifier et comment, ou cliquez sur **Reprendre** sur ce clip. Après confirmation du devis, seul ce clip est régénéré sous forme d'une nouvelle version de prise.
 
-### Comment empêcher qu'une version satisfaisante soit régénérée et remplacée ? {#pin-version}
+### Comment éviter qu'une version qui me plaît ne soit remplacée ? {#pin-version}
 
-Dans l'« Historique des versions » de cette ressource, cliquez sur « Verrouiller la version actuelle ». Une fois verrouillée, les résultats régénérés ne vont que dans les candidats de l'historique et ne remplacent pas automatiquement la version actuelle. Vous pouvez également cliquer sur « Passer à cette version » à tout moment pour revenir à un résultat antérieur.
+Sélectionnez la prise souhaitée dans le sélecteur de versions. Les versions sélectionnées sont protégées par un numéro de séquence monotone afin que d'anciennes tâches encore en cours n'écrasent jamais votre choix, et les prises antérieures restent disponibles.
 
 ## Visuels, vidéo et audio {#visuals-video-audio}
 
 ### Comment améliorer la cohérence des personnages ? {#character-consistency}
 
-Confirmez d'abord la fiche de référence du personnage (une image contenant un gros plan tête-épaules ainsi que des vues complètes de face, de profil et de dos), puis générez les storyboards et les vidéos. La bibliothèque de ressources globale prend en charge la recherche et la réutilisation entre projets. Lorsqu'une définition de ressource change, les storyboards et vidéos existants ne sont pas silencieusement écrasés ; ils sont marqués comme antérieurs au contenu actuel, et vous décidez de refaire le tournage ou non.
+Validez la fiche principale du personnage avant de lancer les clips vidéo, et réutilisez vos ressources entre projets via la bibliothèque de ressources globale. La mise à jour d'une fiche marque les clips concernés comme obsolètes via le hachage de contenu, sans jamais les écraser silencieusement.
 
-### Que faire si un personnage change de tenue dans l'histoire ? {#character-looks}
+### Comment gérer les changements de tenue d'un personnage ? {#character-looks}
 
-Ajoutez une nouvelle **apparence** pour le personnage : dans les détails du personnage de la bibliothèque de ressources, cliquez sur « Ajouter une apparence », renseignez la coiffure, les vêtements et les accessoires, puis générez une fiche de référence (la fiche de référence de l'apparence principale est d'abord requise). Ensuite, dans le script, sélectionnez la tenue que ce personnage porte pour chaque segment. Les segments sans sélection s'arrêteront à l'étape du script. Vous pouvez également demander à Zai de rédiger les apparences et de remplir les sélections d'apparence pour les segments.
+Enregistrez chaque tenue comme une ressource personnage distincte dans le même `group` que l'apparence principale, et référencez explicitement son `@[key]` dans le prompt du `ClipOrder` pour préserver la cohérence du visage d'une tenue à l'autre.
 
-### Comment rendre les segments adjacents plus cohérents ? {#shot-continuity}
+### Comment maintenir la continuité visuelle entre clips adjacents ? {#shot-continuity}
 
-Verrouillez les personnages, les décors et les apparences avant de générer les vidéos. Gardez cohérents le lieu, l'heure, les vêtements et les descriptions des personnages. Les segments guidés par storyboard utilisent l'image du storyboard du segment précédent comme référence pour la continuité.
+Réutilisez des ressources partagées de personnages, de lieux et d'accessoires avec un éclairage et des tenues cohérents ; pour des transitions fluides, transmettez la dernière image du clip précédent comme image de début du clip suivant.
 
-### Comment fonctionnent les premières et dernières images ? {#first-and-last-frame}
+### Comment fonctionnent les images de début et de fin ? {#first-and-last-frame}
 
-Dans les projets, les segments guidés par storyboard utilisent l'image du storyboard comme première image de la vidéo ; les dernières images ne sont pas utilisées. Pour contrôler à la fois les premières et dernières images, activez « Première/Dernière image » sur un nœud vidéo dans le [Canevas créatif](./canvas.md) (selon que le modèle sélectionné le prend en charge).
+Les `ClipOrder` (voie `frames`) comme les nœuds vidéo du Canevas créatif prennent en charge l'image de début et une image de fin optionnelle dès lors que le modèle sélectionné accepte une image de fin.
 
-### Pourquoi des personnes apparaissent-elles dans les images de conception de décor ? {#people-in-scene-images}
+### Pourquoi des personnes apparaissent-elles sur une fiche de lieu ? {#people-in-scene-images}
 
-Les images de conception de décor sont invitées à exclure les personnes, mais les modèles d'image peuvent ne pas s'y conformer entièrement. Vous pouvez régénérer l'image du décor ou utiliser l'édition d'image pour supprimer les personnes.
+Les modèles d'image ignorent parfois les consignes excluant les personnages. Régénérez la ressource de lieu ou utilisez l'outil de retouche par masque du canevas pour retirer les silhouettes indésirables.
 
-### ZaiDrama prend-il en charge la voix off ? {#voice-over-support}
+### Quelles fonctionnalités audio et de voix off sont prises en charge ? {#voice-over-support}
 
-- **Les dialogues** sont prononcés directement par le modèle vidéo.
-- **La narration** est choisie dans les paramètres d'épisode sous « Paramètres du projet » : doublage en post-production (par défaut, la vidéo finale exclut la voix de narration) ou doublage TTS (narration synthétisée par la plateforme). Le modèle de doublage, la voix et la vitesse sont également ajustés dans « Paramètres du projet » sous « Voix off de narration ».
-- Le lecteur de segment de narration permet de basculer entre « Vidéo originale » et « Superposition TTS ».
+- **Dialogues** : générés directement par les modèles vidéo compatibles avec l'audio.
+- **Narration** : choisissez le doublage en post-production ou la voix off TTS intégrée (avec réglages de voix et de vitesse) dans **Paramètres du projet**.
+- **BGM / SFX / Foley / Chansons** : générez de la musique de fond, des effets sonores, des bruitages et des chansons avec paroles directement dans le chat ou sur le canevas, puis mixez-les avec atténuation automatique (auto-ducking) sur la timeline multipiste du `Cut`.
 
-### Puis-je ajuster le style des sous-titres ? {#subtitle-style}
+### Puis-je personnaliser les sous-titres et leur alignement ? {#subtitle-style}
 
-Oui. Dans « Paramètres du projet → Style des sous-titres », ajustez la taille de police, la position verticale, la couleur et la police. L'aperçu montre exactement ce qui sera incrusté dans la vidéo finale, avec effet à partir de la composition suivante.
+Oui. Configurez la police, la taille, la couleur et la position dans **Paramètres du projet → Style des sous-titres**, avec un alignement temporel des sous-titres basé sur l'ASR inclus dans les exports MP4 et Jianying.
 
 ## Canevas créatif {#creative-canvas}
 
-### Qu'est-ce que le Canevas créatif ? En quoi diffère-t-il des projets ? {#canvas-vs-project}
+### Quel est le lien entre le Canevas créatif et les projets ? {#canvas-vs-project}
 
-Le Canevas créatif est une toile infinie basée sur des nœuds où vous placez texte, images, vidéo et audio pour générer directement dessus. Il prend en charge les canevas autonomes comme les canevas liés à un projet (via l'onglet « Canevas » de l'établi), ainsi que la collaboration multijoueur en temps réel et les espaces d'équipe. Utilisez les projets pour tourner une série complète en plusieurs épisodes, et combinez-les avec le canevas pour explorer des visuels, créer des vidéos courtes autonomes ou collaborer en temps réel. Les deux partagent des ressources via la bibliothèque de ressources globale. Voir [Canevas créatif](./canvas.md).
+Le Canevas créatif est directement intégré dans l'onglet **Canevas** de chaque projet, partageant les mêmes fichiers sources, ressources et conversation Zai unifiée. Utilisez-le pour itérer librement sur des images, vidéos et pistes audio, collaborer ou construire directement vers un montage final. Voir [Canevas créatif](./canvas.md).
 
-### Zai dépensera-t-il directement de l'argent dans le canevas ? {#canvas-approval}
+### Zai dépense-t-il de l'argent automatiquement sur le canevas ? {#canvas-approval}
 
-Pas au-delà de vos Autorisations d'exécution : chaque fois que Zai déclenche une génération multimédia payante nécessitant une confirmation, une carte apparaît avec le coût estimé en USD et les paramètres. Si votre solde est insuffisant, la carte propose un bouton direct « Recharger » et actualise votre solde automatiquement après le paiement. Vous pouvez changer de mode dans « Paramètres → Autorisations » :
+Il respecte toujours votre mode dans **Paramètres → Autorisations d'exécution** :
 
-- **Vérification** : demande une confirmation avant chaque génération payante et action sensible.
-- **Auto** (par défaut) : exécute automatiquement les petites générations d'images/audio jusqu'à 0,50 $ et les vidéos uniques jusqu'à 0,10 $ sur une fenêtre glissante de 24 heures, avec une seule confirmation par lot.
-- **Turbo** : exécute automatiquement la génération d'images, de vidéos et d'audio dans la limite de votre plafond glissant personnalisé sur 24 heures.
+- **Toujours demander** : confirme avant chaque génération facturable ou action sensible ;
+- **Auto (par défaut)** : lorsque le solde est suffisant, exécute automatiquement les petits appels image/audio jusqu'à 0,50 $ et les vidéos uniques jusqu'à 0,10 $ sur une fenêtre glissante de 24 heures, tout en demandant confirmation pour les tâches plus importantes ou les lots ;
+- **Pleine vitesse** : s'exécute automatiquement dans la limite de votre plafond budgétaire personnalisé sur 24 heures.
 
-Les actions irréversibles comme la suppression de nœuds ou l'effacement du canevas nécessitent toujours une confirmation (les clics manuels de génération sur les nœuds du canevas ne dépendent pas des niveaux de l'agent).
+Les actions irréversibles (suppression de nœuds, effacement du canevas) demandent toujours confirmation ; les clics manuels sur les boutons de génération des nœuds ne sont pas régis par les niveaux d'autorisation de l'agent.
 
-### Puis-je partager ou sauvegarder le canevas ? {#canvas-share-export}
+### Puis-je partager ou sauvegarder un canevas ? {#canvas-share-export}
 
-- Prend en charge la collaboration multijoueur en temps réel et les espaces d'équipe, y compris les liens d'invitation par rôle, les invitations à usage unique et les commentaires par image.
-- « Partager » génère également un lien public distinct en lecture seule que d'autres peuvent consulter sans se connecter ; vous pouvez le révoquer à tout moment.
-- Le canevas peut être exporté sous forme de zip et importé depuis un zip.
-- L'« Historique des versions » vous permet de prévisualiser, nommer, restaurer des instantanés ou enregistrer sous un nouveau canevas.
+- Prend en charge la collaboration multijoueur en temps réel, les commentaires par image, les Portefeuilles partagés d'équipe et les liens d'invitation par rôle ou à usage unique ;
+- **Partager** crée un lien public révocable en lecture seule ne nécessitant aucune connexion ;
+- Exportez/importez des archives ZIP de canevas et restaurez des instantanés nommés via **Historique des versions**.
 
-## Coût, données et téléchargements {#cost-data-export}
+## Facturation, données et exports {#cost-data-export}
 
-### Où puis-je vérifier mon solde et mes dépenses ? {#view-and-control-cost}
+### Où consulter mon solde et mes dépenses ? {#view-and-control-cost}
 
-« Facturation et solde » dans le menu du compte en bas à gauche de la barre latérale est accessible sur toutes les pages (y compris dans l'espace de travail d'un projet) : il affiche votre solde en USD et ouvre le solde disponible, les montants gelés, le détail d'utilisation, l'historique des achats et la recharge. Le badge de solde de la barre supérieure n'apparaît que sur l'Accueil et la Bibliothèque d'actifs, et les cartes de confirmation avec solde insuffisant proposent aussi un bouton direct « Recharger ». Discuter avec Zai et générer des médias puisent dans ce même solde. Le solde s'affiche avec 2 décimales (tronqué), tandis que chaque frais affiche 4 décimales. Les récompenses quotidiennes et de parrainage se trouvent dans « Centre de récompenses » du menu du compte.
+Ouvrez **Facturation et solde** dans le menu du compte en bas à gauche depuis n'importe quelle page pour voir votre solde disponible, vos montants réservés, le détail des débits et les options de recharge. Les récompenses quotidiennes et de parrainage se trouvent dans **Récompenses**.
 
-### Que puis-je télécharger ? {#project-zip-vs-full-backup}
+### Que puis-je exporter ? {#project-zip-vs-full-backup}
 
-- **Package du projet (ZIP)** : cliquez sur **« Exporter le package du projet »** dans « Paramètres du projet » pour télécharger une archive ZIP contenant les ressources, canevas et documents du projet.
-- **Vidéo finale** : page Lots → vue « Révision » → « Vidéo d'épisode » → « Télécharger » pour cet épisode.
-- **Package modifiable** : « Télécharger le package modifiable » dans le lecteur du segment vidéo. C'est un zip contenant la vidéo, l'audio de narration, les sous-titres (`.vtt` / `.srt`) et un fichier de description pour une édition ultérieure dans d'autres logiciels.
-- **Audio de narration** : « Télécharger l'audio » dans l'historique des versions de la narration.
+- **MP4 final** : exportez un épisode ou une vidéo complète depuis n'importe quel `Cut` (avec audio multipiste, transitions et sous-titres) ;
+- **Bundle de projet Jianying** : bundle modifiable contenant les clips vidéo, l'audio multipiste et les sous-titres alignés ;
+- **Archive du projet (ZIP)** : exportez l'ensemble du projet (ressources, canevas et fichiers sources) depuis **Paramètres du projet** ;
+- **Médias individuels** : téléchargez directement les fichiers image, vidéo et audio d'origine.
 
-### Pourquoi le package modifiable manque-t-il des segments ? {#project-export-missing-clips}
+### Que se passe-t-il s'il manque des clips lors de l'export d'un Cut ? {#project-export-missing-clips}
 
-Le package modifiable ne comprend que le contenu généré avec succès. Pour les segments manquants, vérifiez la raison de l'échec sur la page des lots, refaites ou régénérez, puis téléchargez à nouveau.
+L'export d'un `Cut` n'omet jamais silencieusement de clips : il liste explicitement chaque clip manquant afin que vous puissiez les générer d'abord ou confirmer explicitement l'export des seuls clips terminés.
 
-### Existe-t-il une application mobile ? {#mobile-app-support}
+### Existe-t-il des applications natives de bureau et mobiles ? {#mobile-app-support}
 
-ZaiDrama est disponible sur le web et en applications natives : **macOS (Universal DMG)** et **Windows (64 bits)** sur ordinateur, ainsi qu'**iOS (App Store)** et **Android (APK)** sur mobile, téléchargeables depuis la page d'accueil ou sur l'App Store. Vous pouvez également y accéder depuis un navigateur mobile, même si l'examen des lots et l'édition de grands canevas restent plus confortables sur ordinateur.
+Oui. En plus du web, ZaiDrama propose des applications natives pour **macOS (Universal DMG)**, **Windows (64 bits / Microsoft Store)**, **iOS (App Store)** et **Android (APK)**.
 
-### Puis-je utiliser les œuvres à des fins commerciales ? ZaiDrama est-il open source ? {#commercial-use}
+### Puis-je utiliser les œuvres exportées à des fins commerciales ? ZaiDrama est-il open source ? {#commercial-use}
 
-Les droits d'utilisation des œuvres que vous créez et exportez légalement dans ZaiDrama sont régis par les Conditions d'utilisation de la plateforme. La plateforme ZaiDrama est un logiciel commercial propriétaire à code fermé. Pour l'intégration, utilisez [MCP](./mcp.md) ou l'[API développeur](../api/quickstart.md).
+Les droits d'utilisation des œuvres que vous créez et exportez légalement dans ZaiDrama sont régis par les Conditions d'utilisation de la plateforme. La plateforme ZaiDrama elle-même est un logiciel propriétaire à code fermé. Pour les demandes entreprise, contactez l'assistance via **Aide et commentaires**, ou intégrez via [MCP](./mcp.md) et l'[API développeur](../api/quickstart.md).
 
-## Bonnes pratiques de qualité et de coût {#quality-and-cost-best-practices}
+## Bonnes pratiques qualité et coûts {#quality-and-cost-best-practices}
 
-1. Tournez d'abord quelques segments pour valider le style artistique, les personnages et le rythme avant de passer à l'échelle supérieure.
-2. Finalisez les fiches de référence des personnages et les apparences avant de générer en lot les storyboards et les vidéos.
-3. Gardez cohérents le lieu, l'heure, les vêtements et les descriptions des personnages entre les segments adjacents.
-4. Ne référencez que les ressources dont le segment actuel a réellement besoin ; trop d'images de référence diluent les contraintes.
-5. Si un seul segment pose problème, ne refaites que ce segment ; verrouillez rapidement les versions satisfaisantes.
-6. Planifiez le périmètre de production en fonction du solde et des détails dans « Facturation et solde ».
+1. Validez d'abord le style sur quelques clips ou fiches de ressources avant de lancer la production vidéo en volume.
+2. Enregistrez les variantes de tenues d'un personnage dans le même `group` et référencez-les via `@[key]`.
+3. Ne transmettez à chaque clip que les ressources nécessaires pour éviter de diluer les contraintes visuelles.
+4. Utilisez des reprises ciblées pour ajuster un seul clip plutôt que de relancer tout un épisode.
+5. Surveillez **Facturation et solde** ainsi que les devis préalables pour respecter votre budget.

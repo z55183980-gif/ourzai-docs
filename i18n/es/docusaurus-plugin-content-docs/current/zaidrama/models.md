@@ -1,88 +1,83 @@
 ---
 id: models
-title: Modelos y capacidades de ZaiDrama
-description: Cómo selecciona modelos por propósito la app creativa ZaiDrama en cada generación, y cómo elegir modelos, ajustar parámetros y resolver problemas de generación.
+title: Modelos y capacidades en ZaiDrama
+description: "Cómo enruta ZaiDrama los modelos por caso de uso en imagen, vídeo, audio y texto, además de límites de capacidades, modelos sin restricciones opcionales y resolución de problemas."
 sidebar_position: 4
 update_docs: engine-b
 ---
 
-# Modelos y capacidades de ZaiDrama {#providers}
+# Modelos y capacidades en ZaiDrama {#providers}
 
-Esta página explica cómo elegir modelos, entender sus capacidades y resolver problemas de generación en ZaiDrama. Para llamar a los modelos de la plataforma directamente desde tu propia aplicación, consulta [Inicio rápido de la API](../api/quickstart.md).
+Esta página explica cómo selecciona ZaiDrama los modelos según el caso de uso, cómo funcionan los límites de capacidades y cómo resolver incidencias de generación. Para llamar a los modelos de la plataforma directamente desde tu propio código, consulta la [Guía rápida de la API](../api/quickstart.md).
 
-No necesitas preparar ninguna clave de API de terceros para crear en ZaiDrama. ZaiDrama selecciona modelos **por propósito** en cada llamada, y tú solo tomas decisiones en algunos lugares a partir de los candidatos que ofrece la plataforma.
+No necesitas claves de API de terceros para crear en ZaiDrama. La plataforma enruta cada llamada según su **caso de uso** y te permite elegir entre los candidatos activos en los ajustes del proyecto y en el panel de generación del lienzo.
 
-## 1. Selección de modelos por propósito {#model-usages}
+## 1. Casos de uso de modelos {#model-usages}
 
-Cada llamada a un modelo pertenece a un propósito fijo:
+Cada llamada a un modelo pertenece a un caso de uso definido:
 
-| Categoría | Propósito | Qué hace |
+| Categoría | Caso de uso | Tareas habituales |
 | --- | --- | --- |
-| Texto | Tareas simples | Resúmenes del texto de origen, análisis de imágenes de estilo, comprobaciones de coherencia |
-| Texto | Tareas complejas | Guiones, planificación por lotes, escritura en el lienzo |
-| Texto | Asistente del lienzo | Zai actuando en tu nombre en el lienzo creativo |
-| Texto | Comprensión visual y de audio del lienzo | Zai del lienzo viendo imágenes, vídeos y audio en los nodos |
-| Texto | Recuperación web | Zai del lienzo consultando la web cuando necesita información en tiempo real |
-| Imagen | Texto a imagen | Imágenes de personajes, imágenes de escenas, imágenes de guion gráfico y otras generaciones de imagen solo a partir de texto |
-| Imagen | Imagen a imagen | Generación de imágenes con imágenes de referencia y edición de imágenes |
-| Vídeo | Imagen a vídeo | Vídeos impulsados por los primeros fotogramas del guion gráfico y diseños de cuadrícula |
-| Vídeo | Referencia a vídeo | Generación de vídeos directamente a partir de imágenes de referencia de personajes, escenas, atrezo o productos |
-| Audio | Narración | Locuciones de narración y vistas previas de voz de personajes |
+| Texto | Simple / Complejo (`text.simple` / `text.complex`) | Análisis de fuentes, notas de producción, redacción por episodio, escritura en el lienzo |
+| Texto | Asistente de proyecto y lienzo (`text.project_agent`) | Conversación unificada con Zai y orquestación de herramientas entre proyecto y lienzo |
+| Texto | Inspección y revisión multimodal (`text.canvas_view` / `text.vision_review`) | Inspección de nodos de imagen, vídeo y audio o revisión de resultados |
+| Texto | Búsqueda web y de imágenes (`text.web_search` / `text.image_search`) | Recopilación de material de referencia en tiempo real |
+| Imagen | Texto a imagen (`image.t2i`) | Hojas de personaje, ubicaciones, atrezo y fotogramas iniciales a partir de texto |
+| Imagen | Imagen a imagen (`image.i2i`) | Generación guiada por referencias, variantes de vestuario, multiángulo y relleno con máscara (*inpainting*) |
+| Vídeo | Vídeo guiado por fotogramas (`video.i2v`) | Vídeo guiado por un fotograma inicial (o fotogramas inicial y final) |
+| Vídeo | Vídeo multirreferencia (`video.r2v`) | Vídeo guiado por referencias de personaje, ubicación y atrezo/producto |
+| Audio | Narración (`audio.narration`) | Síntesis de voz en off TTS y muestras de voz de personajes |
+| Audio | Música / SFX / Foley (`audio.bgm` / `audio.sfx` / `audio.foley`) | Música de fondo, canciones con letra, efectos ambientales y foley de acción |
 
-Cuando usas la selección predeterminada, la plataforma elige el modelo disponible en ese momento para el propósito correspondiente.
+Con los valores predeterminados activados, la plataforma elige automáticamente un modelo disponible que cumpla las restricciones de la solicitud.
 
 ## 2. Dónde puedes elegir modelos {#user-model-selection}
 
-| Ubicación | Qué puedes elegir |
+| Ubicación | Opciones configurables |
 | --- | --- |
-| Ajustes del proyecto → Parámetros del episodio → Modo automático | Sin selección de modelo; solo eliges "Calidad de vídeo" (Rápida / Estándar / Alta calidad) y la relación de aspecto. La plataforma elige los modelos según el nivel de calidad |
-| Ajustes del proyecto → Parámetros del episodio → Modo profesional | Elige modelos y resoluciones por separado para imagen a vídeo, referencia a vídeo, texto a imagen e imagen a imagen; por defecto, "Seguir enrutamiento global" |
-| Ajustes del proyecto → Locución de narración | Modelo de narración predeterminado, voz de narración y velocidad de habla |
-| Lienzo creativo → Panel de generación del nodo | El modelo usado para esta generación |
+| Ajustes del proyecto → Modelos y parámetros | Modelos predeterminados de imagen, vídeo y narración, resolución, relación de aspecto, voz y velocidad |
+| Lienzo creativo → Panel de generación del nodo | Modelo y parámetros específicos para la generación actual de imagen, vídeo o audio |
+| Preferencias de generación de la cuenta | Modelos multimedia predeterminados y permisos de ejecución para nuevos proyectos y lienzos |
 
-- Los menús desplegables muestran los modelos disponibles actualmente para ese propósito.
-- Cuando un modelo especificado en el proyecto no está disponible temporalmente, la interfaz muestra "El modelo especificado en el proyecto no está disponible actualmente." Puedes volver a "Seguir enrutamiento global."
-- El modelo de conversación de Zai y otros propósitos de texto los configura la plataforma; los usuarios no pueden elegirlos.
-- La página personal de "Ajustes" no tiene opciones de modelo.
+- Los desplegables muestran únicamente los modelos disponibles actualmente para ese caso de uso.
+- Si un modelo elegido deja de estar disponible temporalmente, la interfaz te avisa con claridad para que vuelvas a la ruta predeterminada o selecciones otro candidato.
+- Los modelos de chat y de análisis interno de Zai los gestiona la plataforma.
 
-Para tu primera producción, conviene validar el estilo y los resultados con un número reducido de clips antes de ampliar el alcance.
+## 3. Límites de capacidades {#capability-boundaries}
 
-## 3. Límites de las capacidades {#capability-boundaries}
+Las capacidades se declaran por modelo en lugar de inferirse por proveedor. Los controles que aparecen en el panel de generación reflejan las capacidades exactas de cada modelo:
 
-La plataforma declara las capacidades por modelo concreto, en lugar de inferirlas del proveedor en su conjunto. Las siguientes son categorías de capacidades; cuáles admite un modelo concreto depende de las opciones realmente disponibles en el panel de generación y en los desplegables:
+- **Imagen**: Texto a imagen, imagen a imagen (referencias e *inpainting*), resoluciones compatibles, relaciones de aspecto y fondos transparentes;
+- **Vídeo**: Texto a vídeo, fotograma inicial, fotograma final, imágenes multirreferencia (los límites varían según el modelo), vídeo/audio de referencia, duraciones, resoluciones y relaciones de aspecto compatibles;
+- **Pista de audio en vídeo**: Algunos modelos permiten activar o desactivar el audio, otros generan audio siempre y otros son mudos;
+- **Audio**: Narración TTS (voz y velocidad), BGM, SFX, foley y canciones con letra.
 
-- **Texto**: salida estructurada, comprensión de imágenes (entrada de imagen);
-- **Imagen**: texto a imagen, imagen a imagen (generación y edición con imágenes de referencia), resoluciones y relaciones de aspecto admitidas;
-- **Vídeo**: imagen a vídeo (impulsado por el primer fotograma; algunos modelos admiten fotogramas finales), referencia a vídeo (varias imágenes de referencia, con número y tipo según el modelo), audio de referencia, duración, resoluciones y relaciones de aspecto admitidas;
-- **Pista de audio del vídeo**: algunos modelos te permiten elegir si se genera una pista de audio, algunos siempre producen sonido y algunos son siempre silenciosos;
-- **Voz**: TTS y voces seleccionables; la velocidad de habla se ajusta en los ajustes del proyecto o en los nodos de voz del lienzo.
+Las solicitudes que superen las capacidades declaradas de un modelo (como pasar un fotograma final a un modelo sin soporte de fotograma final o superar los límites del prompt) fallan de antemano antes de facturarse: nunca se degradan ni se truncan silenciosamente.
 
-Las solicitudes que superan las capacidades declaradas de un modelo (por ejemplo, pasar un fotograma final a un modelo que no admite fotogramas finales) se rechazan explícitamente antes del envío, y nunca se cambian silenciosamente por un modelo que no elegiste.
+## 4. Modelos sin restricciones opcionales y política de contenido {#uncensored-models}
 
-## 4. Modelos sin restricciones y políticas de contenido {#uncensored-models}
-
-De forma predeterminada se utilizan modelos estándar. Las cuentas de adultos elegibles (18+) pueden contactar con el soporte en línea para activar los **modelos de imagen y vídeo sin restricciones (Uncensored)** y, una vez habilitados, definir una política por proyecto o por lienzo:
+De forma predeterminada se utilizan modelos estándar. Las cuentas verificadas de adultos mayores de 18 años que cumplan los requisitos pueden contactar con el soporte en línea para activar los **Modelos de imagen y vídeo sin restricciones** y elegir después una política por proyecto o por lienzo:
 
 | Política | Etiqueta en la interfaz | Comportamiento |
 | --- | --- | --- |
-| `off` | Estándar | Usa únicamente modelos estándar (predeterminado) |
-| `on_demand` | Bajo demanda | Prioriza modelos estándar; cambia a un modelo sin restricciones solo cuando la solicitud supera los límites de los modelos estándar |
-| `prefer_uncensored` | Siempre | Prioriza modelos de imagen y vídeo sin restricciones para la generación |
+| `off` | Estándar | Solo modelos estándar (predeterminado) |
+| `on_demand` | Bajo demanda | Primero modelos estándar; cambia a modelos sin restricciones solo cuando es necesario |
+| `prefer_uncensored` | Siempre | Da prioridad a los modelos de imagen y vídeo sin restricciones |
 
-Sea cual sea la política elegida, todas las generaciones de pago muestran siempre una cotización clara y una solicitud de confirmación antes de ejecutarse.
+Las generaciones de pago bajo cualquier política siguen mostrando un presupuesto previo y una solicitud de confirmación antes de ejecutarse.
 
-## 5. Tarifas y créditos {#credits-and-usage}
+## 5. Créditos y facturación {#credits-and-usage}
 
-Los usuarios deben consultar el saldo disponible y los detalles del saldo en "Facturación y saldo", dentro del menú de la cuenta. La plataforma registra el propósito, el modelo, el estado y el coste (en USD) de cada generación; cada generación se cobra como "tarifa × uso", con una precisión de 0,0001 $ y un mínimo de 0,0001 $. Los resultados del cobro se reflejan en los detalles del saldo.
+Tu saldo disponible y el registro detallado de movimientos están en **Facturación y saldo** dentro del menú de cuenta. Cada generación se factura en USD como `tarifa × uso` con precisión de hasta 0,0001 USD (mínimo 0,0001 USD).
 
-Si encuentras un saldo insuficiente o cargos anómalos, anota el nombre del proyecto y la hora en que ocurrió y contacta con el soporte en línea a través de "Ayuda y comentarios". No hagas clic repetidamente en generar ni intentes eludir las comprobaciones de créditos.
+Si tienes saldo bajo o dudas de facturación, anota el nombre del proyecto y la hora exacta y contacta con soporte desde **Ayuda y comentarios** en lugar de reintentar repetidamente.
 
 ## 6. Resolución de problemas {#troubleshooting}
 
-### Lado del usuario {#user-troubleshooting}
+### Del lado del usuario {#user-troubleshooting}
 
-- **Falta un modelo en el desplegable**: el modelo no se ofrece para este propósito o no está disponible temporalmente;
-- **El modelo especificado en el proyecto no está disponible**: vuelve a "Seguir enrutamiento global" o elige otro candidato;
-- **La generación falló**: lee primero el motivo del fallo indicado en la página de conversación o de lote, y reintenta solo los clips afectados;
-- **Lleva demasiado tiempo en cola**: las tareas se programan de manera uniforme desde la plataforma; no las vuelvas a enviar;
-- **Saldo insuficiente**: comprueba tu saldo y los detalles en "Facturación y saldo".
+- **El modelo no aparece en el desplegable**: No se ofrece para ese caso de uso o no está disponible temporalmente;
+- **El modelo seleccionado no está disponible**: Vuelve a la ruta predeterminada de la plataforma o selecciona otro modelo disponible;
+- **La generación falló**: Revisa el motivo del fallo en el recibo del chat o en la línea de tiempo de clips y repite únicamente el clip afectado;
+- **Espera larga en cola**: Los trabajos se programan de forma asíncrona; evita enviar solicitudes duplicadas;
+- **Saldo insuficiente**: Recarga en **Facturación y saldo** o directamente desde la tarjeta de confirmación.

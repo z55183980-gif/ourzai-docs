@@ -1,88 +1,83 @@
 ---
 id: models
-title: Mô hình và khả năng của ZaiDrama
-description: Cách ứng dụng sáng tạo ZaiDrama chọn mô hình theo mục đích cho từng lượt tạo, cũng như cách chọn mô hình, điều chỉnh tham số và xử lý sự cố khi tạo nội dung.
+title: Mô hình và Khả năng trong ZaiDrama
+description: "Cách ZaiDrama định tuyến mô hình theo mục đích sử dụng cho hình ảnh, video, âm thanh và văn bản, cùng ranh giới khả năng, mô hình không giới hạn tùy chọn và xử lý sự cố."
 sidebar_position: 4
 update_docs: engine-b
 ---
 
-# Mô hình và khả năng của ZaiDrama {#providers}
+# Mô hình và Khả năng trong ZaiDrama {#providers}
 
-Trang này giải thích cách chọn mô hình, hiểu khả năng của chúng và xử lý sự cố khi tạo nội dung trong ZaiDrama. Để gọi trực tiếp các mô hình nền tảng từ ứng dụng của riêng bạn, hãy xem [Bắt đầu nhanh với API](../api/quickstart.md).
+Trang này giải thích cách ZaiDrama chọn mô hình theo mục đích sử dụng, cơ chế ranh giới khả năng và cách xử lý khi gặp sự cố trong quá trình tạo nội dung. Để gọi trực tiếp các mô hình của nền tảng từ mã nguồn của bạn, xem [Bắt đầu nhanh với API](../api/quickstart.md).
 
-Bạn không cần chuẩn bị bất kỳ khóa API bên thứ ba nào để sáng tạo trong ZaiDrama. ZaiDrama chọn mô hình **theo mục đích** cho mỗi lần gọi, và bạn chỉ cần đưa ra lựa chọn ở một vài vị trí từ các ứng viên mà nền tảng cung cấp.
+Bạn không cần khóa API của bên thứ ba để sáng tạo trong ZaiDrama. Nền tảng định tuyến mọi lệnh gọi theo **mục đích sử dụng** và cho phép bạn chọn từ các ứng viên đang mở trong cài đặt dự án và bảng tạo trên canvas.
 
-## 1. Chọn mô hình theo mục đích {#model-usages}
+## 1. Mục đích sử dụng mô hình {#model-usages}
 
-Mỗi lần gọi mô hình đều thuộc về một mục đích cố định:
+Mỗi lệnh gọi mô hình đều thuộc một mục đích sử dụng xác định:
 
-| Danh mục | Mục đích | Chức năng |
+| Danh mục | Mục đích sử dụng | Tác vụ điển hình |
 | --- | --- | --- |
-| Văn bản | Tác vụ đơn giản | Tóm tắt văn bản nguồn, phân tích ảnh phong cách, kiểm tra tính nhất quán |
-| Văn bản | Tác vụ phức tạp | Kịch bản, lập kế hoạch hàng loạt, viết trên canvas |
-| Văn bản | Trợ lý canvas | Zai thay mặt bạn hành động trong canvas sáng tạo |
-| Văn bản | Hiểu hình ảnh và âm thanh trên canvas | Zai trên canvas xem hình ảnh, video và âm thanh trong các nút |
-| Văn bản | Truy xuất web | Zai trên canvas truy vấn web khi cần thông tin thời gian thực |
-| Hình ảnh | Văn bản thành hình ảnh | Ảnh nhân vật, ảnh bối cảnh, ảnh phân cảnh và các lượt tạo hình ảnh khác chỉ từ văn bản |
-| Hình ảnh | Hình ảnh thành hình ảnh | Tạo hình ảnh với ảnh tham chiếu và chỉnh sửa hình ảnh |
-| Video | Hình ảnh thành video | Video được điều khiển bởi khung hình đầu tiên của phân cảnh và bố cục lưới |
-| Video | Tham chiếu thành video | Tạo video trực tiếp từ ảnh tham chiếu nhân vật, bối cảnh, đạo cụ hoặc sản phẩm |
-| Âm thanh | Tường thuật | Lồng tiếng tường thuật và xem trước giọng nhân vật |
+| Văn bản | Đơn giản / Phức tạp (`text.simple` / `text.complex`) | Phân tích nguồn, ghi chú sản xuất, soạn thảo theo tập, viết trên canvas |
+| Văn bản | Trợ lý dự án & canvas (`text.project_agent`) | Hội thoại Zai thống nhất và điều phối công cụ xuyên suốt dự án và canvas |
+| Văn bản | Kiểm tra & Đánh giá đa phương thức (`text.canvas_view` / `text.vision_review`) | Quan sát các nút hình ảnh, video, âm thanh hoặc rà soát kết quả đầu ra |
+| Văn bản | Tìm kiếm web & hình ảnh (`text.web_search` / `text.image_search`) | Thu thập tư liệu tham khảo thời gian thực |
+| Hình ảnh | Văn bản thành hình ảnh (`image.t2i`) | Bảng tham chiếu nhân vật, bối cảnh, đạo cụ, khung hình đầu từ văn bản |
+| Hình ảnh | Hình ảnh thành hình ảnh (`image.i2i`) | Tạo theo tham chiếu, biến thể trang phục, đa góc nhìn, chỉnh sửa vùng chọn (inpainting) |
+| Video | Video dẫn hướng khung hình (`video.i2v`) | Video tạo từ khung hình đầu (hoặc khung hình đầu/cuối) |
+| Video | Video đa tham chiếu (`video.r2v`) | Video tạo từ ảnh tham chiếu nhân vật, bối cảnh và đạo cụ/sản phẩm |
+| Âm thanh | Lời dẫn (`audio.narration`) | Tổng hợp giọng lồng tiếng TTS và mẫu giọng nhân vật |
+| Âm thanh | Nhạc nền / SFX / Foley (`audio.bgm` / `audio.sfx` / `audio.foley`) | Nhạc nền, bài hát có lời, hiệu ứng âm thanh môi trường và âm thanh động tác (foley) |
 
-Khi bạn dùng lựa chọn mặc định, nền tảng sẽ chọn mô hình hiện có sẵn cho mục đích tương ứng.
+Khi bật mặc định, nền tảng tự động chọn một mô hình khả dụng đáp ứng đủ các ràng buộc của yêu cầu.
 
 ## 2. Nơi bạn có thể chọn mô hình {#user-model-selection}
 
-| Vị trí | Những gì bạn có thể chọn |
+| Vị trí | Tùy chọn có thể cấu hình |
 | --- | --- |
-| Cài đặt dự án → Tham số tập → Chế độ tự động | Không chọn mô hình; chỉ chọn "Chất lượng video" (Nhanh / Tiêu chuẩn / Chất lượng cao) và tỷ lệ khung hình. Nền tảng chọn mô hình theo mức chất lượng |
-| Cài đặt dự án → Tham số tập → Chế độ chuyên nghiệp | Chọn mô hình và độ phân giải riêng cho hình ảnh thành video, tham chiếu thành video, văn bản thành hình ảnh và hình ảnh thành hình ảnh; mặc định là "Tuân theo định tuyến toàn cục" |
-| Cài đặt dự án → Lồng tiếng tường thuật | Mô hình tường thuật mặc định, giọng tường thuật và tốc độ nói |
-| Canvas sáng tạo → Bảng tạo nút | Mô hình được dùng cho lượt tạo này |
+| Cài đặt dự án → Mô hình & Tham số (Project Settings → Models & Parameters) | Mô hình mặc định cho hình ảnh, video và lời dẫn, độ phân giải, tỷ lệ khung hình, giọng đọc và tốc độ |
+| Không gian sáng tạo → Bảng tạo nút (Creative Canvas → Node Generation Panel) | Mô hình và tham số cụ thể cho lượt tạo hình ảnh, video hoặc âm thanh hiện tại |
+| Tùy chọn tạo mặc định của tài khoản (Account Generation Preferences) | Mô hình phương tiện mặc định và quyền thực thi cho các dự án và canvas mới |
 
-- Menu thả xuống hiển thị các mô hình hiện có sẵn cho mục đích đó.
-- Khi một mô hình được chỉ định trong dự án tạm thời không khả dụng, giao diện hiển thị "Mô hình được chỉ định trong dự án hiện không khả dụng." Bạn có thể chuyển lại về "Tuân theo định tuyến toàn cục."
-- Mô hình hội thoại của Zai và các mục đích văn bản khác do nền tảng cấu hình; người dùng không thể chọn.
-- Trang "Cài đặt" cá nhân không có tùy chọn mô hình.
-
-Đối với tác phẩm đầu tiên, bạn nên xác thực phong cách và kết quả bằng một số lượng nhỏ clip trước khi mở rộng phạm vi.
+- Danh sách thả xuống chỉ hiển thị các mô hình hiện đang khả dụng cho mục đích sử dụng tương ứng.
+- Nếu mô hình bạn chọn tạm thời không khả dụng, giao diện sẽ thông báo rõ ràng để bạn chuyển về tuyến mặc định hoặc chọn một ứng viên khác.
+- Mô hình trò chuyện và các mô hình phân tích nội bộ của Zai do nền tảng quản lý.
 
 ## 3. Ranh giới khả năng {#capability-boundaries}
 
-Nền tảng khai báo khả năng theo từng mô hình cụ thể, thay vì suy luận từ nhà cung cấp nói chung. Sau đây là các danh mục khả năng; mô hình cụ thể hỗ trợ danh mục nào tùy thuộc vào các tùy chọn thực sự có sẵn trong bảng tạo và menu thả xuống:
+Khả năng được khai báo theo từng mô hình cụ thể thay vì suy đoán theo nhà cung cấp. Các điều khiển hiển thị trên bảng tạo luôn phản ánh đúng khả năng thực tế của mô hình đó:
 
-- **Văn bản**: đầu ra có cấu trúc, hiểu hình ảnh (đầu vào hình ảnh);
-- **Hình ảnh**: văn bản thành hình ảnh, hình ảnh thành hình ảnh (tạo và chỉnh sửa với ảnh tham chiếu), độ phân giải và tỷ lệ khung hình được hỗ trợ;
-- **Video**: hình ảnh thành video (điều khiển bởi khung hình đầu tiên, một số mô hình hỗ trợ khung hình cuối), tham chiếu thành video (nhiều ảnh tham chiếu, số lượng và loại tùy theo mô hình), âm thanh tham chiếu, thời lượng, độ phân giải và tỷ lệ khung hình được hỗ trợ;
-- **Bản âm thanh video**: một số mô hình cho phép bạn chọn có tạo bản âm thanh hay không, một số luôn tạo âm thanh và một số luôn im lặng;
-- **Giọng nói**: TTS và giọng nói có thể chọn; tốc độ nói được điều chỉnh trong cài đặt dự án hoặc nút giọng nói trên canvas.
+- **Hình ảnh**: Văn bản thành hình ảnh, hình ảnh thành hình ảnh (tham chiếu & inpainting), độ phân giải hỗ trợ, tỷ lệ khung hình và nền trong suốt;
+- **Video**: Văn bản thành video, khung hình đầu, khung hình cuối, nhiều ảnh tham chiếu (giới hạn tùy từng mô hình), video/âm thanh tham chiếu, thời lượng, độ phân giải và tỷ lệ khung hình hỗ trợ;
+- **Bản âm thanh video**: Một số mô hình cho bật/tắt âm thanh, một số luôn tạo âm thanh và một số chỉ tạo video không tiếng;
+- **Âm thanh**: Giọng lồng tiếng TTS (giọng đọc và tốc độ), BGM, SFX, foley và bài hát có lời.
 
-Các yêu cầu vượt quá khả năng đã khai báo của mô hình (ví dụ: truyền khung hình cuối cho một mô hình không hỗ trợ khung hình cuối) sẽ bị từ chối rõ ràng trước khi gửi và không bao giờ bị âm thầm thay thế bằng một mô hình mà bạn không chọn.
+Các yêu cầu vượt quá khả năng đã khai báo của mô hình (chẳng hạn truyền khung hình cuối cho mô hình không hỗ trợ khung hình cuối, hoặc vượt quá giới hạn câu lệnh) sẽ báo lỗi ngay trước khi tính phí — không bao giờ âm thầm hạ cấp hay cắt xén.
 
-## 4. Mô hình không giới hạn và chính sách nội dung {#uncensored-models}
+## 4. Mô hình không giới hạn tùy chọn và chính sách nội dung {#uncensored-models}
 
-Mặc định nền tảng sử dụng các mô hình tiêu chuẩn. Tài khoản người lớn đủ điều kiện (18+) có thể liên hệ hỗ trợ trực tuyến để kích hoạt **mô hình ảnh và video không giới hạn (Uncensored)**, sau khi được bật có thể thiết lập chính sách riêng cho từng dự án hoặc từng canvas:
+Các mô hình tiêu chuẩn được dùng theo mặc định. Tài khoản người lớn từ 18 tuổi trở lên đã xác minh và đủ điều kiện có thể liên hệ hỗ trợ trực tuyến để kích hoạt **Mô hình hình ảnh và video không giới hạn (Uncensored)**, sau đó chọn chính sách riêng cho từng dự án hoặc từng canvas:
 
 | Chính sách | Nhãn giao diện | Hành vi |
 | --- | --- | --- |
-| `off` | Tiêu chuẩn | Chỉ sử dụng các mô hình tiêu chuẩn (mặc định) |
-| `on_demand` | Theo nhu cầu | Ưu tiên mô hình tiêu chuẩn; chỉ chuyển sang mô hình không giới hạn khi yêu cầu vượt ra ngoài giới hạn của mô hình tiêu chuẩn |
-| `prefer_uncensored` | Luôn ưu tiên | Ưu tiên sử dụng mô hình ảnh và video không giới hạn khi tạo nội dung |
+| `off` | Tiêu chuẩn (Standard) | Chỉ sử dụng các mô hình tiêu chuẩn (mặc định) |
+| `on_demand` | Theo nhu cầu (On demand) | Dùng mô hình tiêu chuẩn trước; chỉ chuyển sang mô hình không giới hạn khi cần thiết |
+| `prefer_uncensored` | Luôn ưu tiên (Always) | Ưu tiên các mô hình hình ảnh và video không giới hạn |
 
-Dù chọn chính sách nào, mọi lượt tạo có tính phí đều luôn hiển thị báo giá rõ ràng và yêu cầu xác nhận trước khi chạy.
+Mọi lượt tạo có tính phí ở bất kỳ chính sách nào vẫn luôn hiển thị báo giá trước và lời nhắc xác nhận trước khi thực thi.
 
-## 5. Phí và tín dụng {#credits-and-usage}
+## 5. Số dư và thanh toán {#credits-and-usage}
 
-Người dùng nên tham khảo số dư khả dụng và chi tiết số dư trong "Thanh toán & Số dư" dưới menu tài khoản. Nền tảng ghi lại mục đích, mô hình, trạng thái và chi phí (bằng USD) của mỗi lượt tạo; mỗi lượt tạo được tính phí theo "đơn giá × mức sử dụng," chính xác đến $0,0001 với mức tối thiểu là $0,0001. Kết quả tính phí được phản ánh trong chi tiết số dư.
+Số dư khả dụng và sổ chi tiết giao dịch nằm trong mục **Thanh toán & Số dư (Billing & Balance)** ở menu tài khoản. Mỗi lượt tạo được tính bằng USD theo công thức `đơn giá × mức sử dụng` chính xác đến $0.0001 (tối thiểu $0.0001).
 
-Nếu bạn gặp phải tình trạng số dư không đủ hoặc khoản phí bất thường, hãy ghi lại tên dự án và thời điểm xảy ra, sau đó liên hệ bộ phận hỗ trợ trực tuyến qua "Trợ giúp & Phản hồi." Không nhấp tạo liên tục hoặc cố gắng vượt qua kiểm tra tín dụng.
+Nếu gặp vấn đề về số dư thấp hoặc thắc mắc thanh toán, hãy ghi lại tên dự án và mốc thời gian rồi liên hệ hỗ trợ qua **Trợ giúp & Phản hồi (Help & Feedback)** thay vì bấm thử lại liên tục.
 
 ## 6. Xử lý sự cố {#troubleshooting}
 
 ### Phía người dùng {#user-troubleshooting}
 
-- **Một mô hình bị thiếu trong menu thả xuống**: mô hình đó không được cung cấp cho mục đích này, hoặc tạm thời không khả dụng;
-- **Mô hình được chỉ định trong dự án không khả dụng**: chuyển lại về "Tuân theo định tuyến toàn cục" hoặc chọn một ứng viên khác;
-- **Tạo không thành công**: trước tiên hãy đọc lý do thất bại được nêu trên trang hội thoại hoặc trang hàng loạt, và chỉ thử lại các clip bị ảnh hưởng;
-- **Xếp hàng quá lâu**: các tác vụ được nền tảng lập lịch đồng nhất; không gửi lại;
-- **Số dư không đủ**: kiểm tra số dư và chi tiết trong "Thanh toán & Số dư."
+- **Thiếu mô hình trong danh sách thả xuống**: Mô hình không được mở cho mục đích sử dụng đó hoặc đang tạm thời không khả dụng;
+- **Mô hình đã chọn không khả dụng**: Chuyển lại về tuyến mặc định của nền tảng hoặc chọn một mô hình khả dụng khác;
+- **Tạo nội dung thất bại**: Kiểm tra lý do lỗi trong biên nhận trò chuyện hoặc dòng thời gian clip và chỉ quay lại riêng clip bị ảnh hưởng;
+- **Hàng đợi chờ lâu**: Tác vụ được lập lịch bất đồng bộ — tránh gửi trùng lặp;
+- **Số dư không đủ**: Nạp thêm tại **Thanh toán & Số dư (Billing & Balance)** hoặc trực tiếp từ thẻ xác nhận.

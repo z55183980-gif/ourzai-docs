@@ -1,234 +1,228 @@
 ---
 id: faq
 title: Câu hỏi thường gặp về ZaiDrama
-description: Các câu hỏi thường gặp về tài khoản, tiến độ sản xuất, quay lại, canvas, lồng tiếng và tải xuống trong ứng dụng sáng tạo ZaiDrama.
+description: "Các câu hỏi thường gặp về tài khoản, quy trình sản xuất ClipOrder, quay lại cục bộ, Không gian sáng tạo, âm thanh và xuất tệp trong ZaiDrama."
 sidebar_position: 5
 update_docs: engine-b
 ---
 
 # Câu hỏi thường gặp về ZaiDrama {#faq}
 
-Bài viết này tổng hợp các câu hỏi thường gặp nhất về tài khoản, quy trình sản xuất và tải xuống trong ứng dụng sáng tạo ZaiDrama. Nếu đây là lần đầu bạn sử dụng, chúng tôi khuyên bạn nên bắt đầu với [Hướng dẫn bắt đầu với ZaiDrama](./getting-started.md). Để biết thông tin về tài khoản nền tảng và số dư, hãy xem [Tài khoản, Số dư và Hỗ trợ](../platform/account.md).
+Giải đáp các câu hỏi phổ biến nhất về tài khoản, sản xuất, Không gian sáng tạo, âm thanh và xuất tệp trong ZaiDrama. Nếu bạn mới sử dụng, hãy bắt đầu với [Hướng dẫn bắt đầu với ZaiDrama](./getting-started.md). Để biết chi tiết về tài khoản hợp nhất và số dư, xem [Tài khoản, Số dư & Hỗ trợ](../platform/account.md).
 
-## Tôi cần hiểu những giới hạn khả năng nào trước khi dùng ZaiDrama? {#capability-boundaries}
+## Tôi nên biết những giới hạn nào trước khi dùng ZaiDrama? {#capability-boundaries}
 
-- Việc tạo nội dung đa phương tiện được nền tảng lên lịch qua các dịch vụ mô hình upstream. Tốc độ tạo, tính khả dụng và chính sách nội dung có thể thay đổi theo trạng thái dịch vụ hiện tại.
-- Zai tự động thực hiện hầu hết các bước, nhưng với nội dung dạng dài, chúng tôi vẫn khuyên bạn nên xem lại kế hoạch, bảng tham chiếu nhân vật và các phân đoạn chính. ZaiDrama hướng tới việc nâng cao năng lực của người sáng tạo, chứ không thay thế khả năng đánh giá của bạn.
-- Các mô hình video khác nhau hỗ trợ các giới hạn khác nhau về số lượng ảnh tham chiếu, thời lượng, số bản âm thanh và độ phân giải.
-- Chỉ cần mở trang web và đăng nhập là có thể bắt đầu. Không cần cài đặt phần mềm hay khóa API của bên thứ ba.
+- Việc tạo phương tiện được định tuyến qua các mô hình do nền tảng quản lý; tốc độ, tính khả dụng và chính sách nội dung phụ thuộc vào trạng thái mô hình tại thời điểm chạy.
+- Zai tự động hóa hầu hết khâu phân tích và soạn thảo, đồng thời để bạn nắm quyền quyết định sáng tạo, phê duyệt tài nguyên và xác nhận chi tiêu.
+- Các mô hình video khác nhau về giới hạn số lượng ảnh tham chiếu, hỗ trợ khung hình cuối, thời lượng, bản âm thanh và độ phân giải.
+- Chỉ cần đăng nhập trên web hoặc ứng dụng gốc — không cần khóa API của bên thứ ba.
 
-## Đăng ký, Đăng nhập và Tài khoản {#install-deploy-update}
+## Tài khoản, đăng nhập và ứng dụng {#install-deploy-update}
 
-### Người dùng thông thường bắt đầu như thế nào? {#how-to-install}
+### Tôi bắt đầu như thế nào? {#how-to-install}
 
-Trên trang đích, hãy nhấp vào "Bắt đầu sáng tạo", đăng ký hoặc đăng nhập bằng tài khoản nền tảng hợp nhất, sau đó vào trang chủ. Nhập loại video bạn muốn làm vào ô nhập liệu, hoặc đính kèm tiểu thuyết, kịch bản và ảnh tham chiếu. Gửi tin nhắn đầu tiên sẽ tạo một dự án và đưa bạn đến trang dự án. Việc tạo dự án không thu phí riêng; trò chuyện với Zai và tạo hình ảnh, video, âm thanh đều trừ vào cùng một số dư USD theo mức sử dụng thực tế.
+Nhấp **Start Creating** trên trang đích, đăng nhập bằng tài khoản hợp nhất của bạn, rồi nhập mục tiêu hoặc đính kèm tiểu thuyết, kịch bản hay ảnh tham chiếu ngay trên trang chủ. Tin nhắn đầu tiên sẽ tạo dự án và mở không gian làm việc. Tạo dự án hoàn toàn miễn phí; trò chuyện và tạo phương tiện dùng chung một số dư USD trả phí theo mức dùng.
 
-Bên cạnh ứng dụng web, ZaiDrama còn cung cấp các ứng dụng gốc cho **macOS (Universal DMG)**, **Windows (64-bit)**, **iOS (App Store)** và **Android (APK)**, có thể tải xuống từ trang chủ hoặc trên App Store.
+Ứng dụng gốc hiện có mặt trên **macOS (Universal DMG)**, **Windows (64-bit / Microsoft Store)**, **iOS (App Store)** và **Android (APK)** song song với ứng dụng web.
 
-### Làm sao để đăng nhập? Quên mật khẩu thì phải làm gì? {#default-login}
+### Làm sao để đăng nhập hoặc đặt lại mật khẩu? {#default-login}
 
-- Hộp thoại đăng nhập hỗ trợ đăng nhập bằng email hoặc tên người dùng. Không có tài khoản mặc định; bạn cần đăng ký trước.
-- Nếu quên mật khẩu, hãy nhấp vào "Quên mật khẩu?" trong hộp thoại đăng nhập và đặt lại bằng mã xác minh qua email.
-- Nếu bạn đã đăng nhập và muốn đổi mật khẩu, hãy vào "Trung tâm cá nhân" trong menu tài khoản và nhấp vào "Đổi mật khẩu".
-- Khi truy cập từ ourzai.com qua "Không gian sáng tạo", bạn sẽ không cần nhập lại mật khẩu nếu phiên đăng nhập vẫn còn hiệu lực. ZaiDrama và nền tảng ZAI dùng chung một tài khoản.
+- Đăng nhập bằng email/tên người dùng và mật khẩu, hoặc OAuth bên thứ ba.
+- Dùng **Forgot password?** trong hộp thoại đăng nhập để đặt lại qua mã xác minh email.
+- Đổi mật khẩu khi đã đăng nhập tại mục **Hồ sơ (Profile)** trong menu tài khoản.
+- Truy cập từ **Creative Studio** trên ourzai.com sẽ tự động dùng lại phiên đăng nhập hiện có của bạn.
 
-Tuyệt đối không chia sẻ mật khẩu hoặc mã xác minh của bạn với bất kỳ ai qua trò chuyện.
+Tuyệt đối không chia sẻ mật khẩu hoặc mã xác minh trong cuộc trò chuyện.
 
-### Làm sao để xem các thiết bị đã đăng nhập hoặc xóa tài khoản? {#account-security}
+### Làm sao để xem các thiết bị đang hoạt động hoặc xóa tài khoản? {#account-security}
 
-Trong "Trung tâm cá nhân", mục "Thiết bị đăng nhập", bạn có thể xem tất cả thiết bị đã đăng nhập và nhấp "Đăng xuất" trên từng thiết bị. "Xóa tài khoản" cũng nằm trong Trung tâm cá nhân.
+Mở **Profile → Devices** để kiểm tra và đăng xuất từng thiết bị riêng lẻ; tùy chọn xóa tài khoản cũng nằm trong mục **Profile**.
 
-### Tôi nên làm gì nếu trang nền tảng không mở được hoặc yêu cầu thất bại? {#page-request-failure}
+### Nếu trang không tải được hoặc yêu cầu thất bại thì sao? {#page-request-failure}
 
-Trước tiên, hãy kiểm tra kết nối mạng và trạng thái đăng nhập, sau đó làm mới trang và thử lại. Nếu chỉ một dự án hoặc lần tạo cụ thể thất bại, hãy kiểm tra lý do thất bại được nêu trong hội thoại hoặc trang lô. Với các lỗi kéo dài, hãy liên hệ hỗ trợ trực tuyến qua mục "Trợ giúp & Phản hồi" trong menu tài khoản, ghi rõ thời gian và trang xảy ra lỗi (bạn có thể đính kèm ảnh chụp màn hình). Không tải lên tệp môi trường hoặc dán thông tin xác thực vào khung trò chuyện.
+Kiểm tra kết nối mạng và tải lại trang. Nếu chỉ một tác vụ bị lỗi, hãy xem biên nhận lỗi trong khung trò chuyện hoặc trên dòng thời gian clip. Với các sự cố kéo dài, hãy liên hệ hỗ trợ qua **Trợ giúp & Phản hồi (Help & Feedback)** kèm mốc thời gian và ảnh chụp màn hình.
 
-### Nền tảng cập nhật như thế nào? Tôi có bị mất dự án không? {#platform-updates}
+### Nền tảng cập nhật như thế nào? Tôi có bị mất công việc đang làm không? {#platform-updates}
 
-Trang web tự động cập nhật; người dùng không cần cài đặt gói cập nhật. Trong quá trình cập nhật, các video đã gửi đến dịch vụ mô hình sẽ tiếp tục chờ kết quả. Một số ít tác vụ hình ảnh đang xử lý có thể bị đánh dấu là gián đoạn và cần được tạo lại. Các kết quả đã hoàn tất sẽ không bị ghi đè âm thầm bởi phiên bản mới.
+Bản web và gói web trên ứng dụng máy tính được cập nhật tự động. Các tác vụ video đã gửi sẽ tự động khôi phục sau khi khởi động lại, và các kết quả đã hoàn thành không bao giờ bị ghi đè âm thầm.
 
-### Dự án được lưu ở đâu? Làm sao để sao lưu? {#where-is-data}
+### Dự án được lưu ở đâu và làm sao để sao lưu? {#where-is-data}
 
-Dự án, tài nguyên và kết quả tạo được lưu trên nền tảng. Chúng tôi khuyên bạn nên tải xuống nội dung cần giữ lâu dài. Bạn có thể dùng **"Xuất gói dự án"** trong "Cài đặt dự án" để tải tệp lưu trữ ZIP chứa tài nguyên, canvas và tài liệu của dự án, đồng thời tải xuống video hoàn chỉnh, gói chỉnh sửa theo tập và âm thanh tường thuật bất cứ lúc nào. Dữ liệu tài khoản và số dư không nằm trong bất kỳ gói tải xuống nào.
+Dự án, tài nguyên và tệp xuất ra đều được lưu trên đám mây. Hãy tải xuống mọi thứ bạn muốn lưu giữ lâu dài: xuất tệp lưu trữ ZIP toàn bộ dự án từ **Cài đặt dự án (Project Settings)**, hoặc xuất tệp MP4, phụ đề và gói dự án Jianying có thể chỉnh sửa từ bất kỳ `Cut` nào.
 
-### Nếu bộ nhớ đầy thì sao? {#storage-full}
+### Nếu bộ nhớ của tôi bị đầy thì sao? {#storage-full}
 
-Trong menu tài khoản, mục "Bộ nhớ", hãy kiểm tra giới hạn dung lượng và mức sử dụng của từng dự án. Dùng "Dọn lịch sử" để xóa các phiên bản lịch sử bạn không còn cần (chỉ phiên bản lịch sử bị xóa; phiên bản hiện đang dùng được giữ lại).
+Mở **Bộ nhớ (Storage)** trong menu tài khoản để kiểm tra dung lượng từng dự án và dùng **Dọn lịch sử (Clean History)** để xóa các phiên bản cũ không dùng đến trong khi vẫn giữ nguyên các phiên bản đang chọn.
 
-## Trò chuyện với Zai {#setup-and-assistant}
+## Làm việc với Zai {#setup-and-assistant}
 
-### Tôi cần cấu hình thông tin xác thực nào trước khi bắt đầu sản xuất? {#required-credentials}
+### Tôi có cần cấu hình thông tin xác thực trước khi bắt đầu không? {#required-credentials}
 
-Không cần gì cả. Người dùng thông thường chỉ cần một tài khoản nền tảng hợp nhất. Khả năng hội thoại, tạo văn bản/hình ảnh/video/giọng nói và tài nguyên tác vụ của Zai đều do nền tảng cung cấp.
+Không. Bạn chỉ cần một tài khoản nền tảng hợp nhất — mọi khả năng trò chuyện, hình ảnh, video và âm thanh đều do nền tảng cung cấp.
 
-### Làm sao để Zai bắt đầu hoặc tiếp tục sản xuất? {#start-or-resume-assistant}
+### Làm sao để yêu cầu Zai bắt đầu hoặc tiếp tục sản xuất? {#start-or-resume-assistant}
 
-Chỉ cần nêu trực tiếp mục tiêu của bạn trong hội thoại Zai của dự án, chẳng hạn "Bắt đầu sản xuất" hoặc "Tiếp tục quay các phần còn lại". Zai sẽ xem xét tiến độ hiện tại của dự án trước rồi tiếp tục từ chỗ đã dừng. Khi cần bạn quyết định, Zai sẽ hiển thị thẻ câu hỏi hoặc thẻ xác nhận phía trên ô nhập liệu.
+Hãy nhắn trực tiếp cho Zai trong khung trò chuyện của dự án (ví dụ: "bắt đầu sản xuất" hoặc "tiếp tục với các clip còn lại"). Zai sẽ kiểm tra trạng thái hiện tại của dự án và làm tiếp từ phần còn thiếu, đồng thời hiển thị thẻ câu hỏi hoặc thẻ xác nhận khi cần.
 
 ### Zai có tự ý tiêu tiền mà không hỏi tôi không? {#assistant-spending}
 
-Zai sẽ không vượt quá phạm vi bạn đã phê duyệt:
+Không vượt quá phạm vi bạn đã phê duyệt:
 
-- Trước khi bắt đầu quay, Zai sẽ đưa cho bạn báo giá. Sau khi bạn nhấp "Phê duyệt & Bắt đầu", các bước trong ngân sách đó sẽ chạy tự động mà không bị gián đoạn thêm.
-- Khi vượt quá ngân sách quay hoặc ngân sách làm lại không đủ, thẻ xác nhận sẽ xuất hiện lại.
-- Các bước lập kế hoạch và trò chuyện như phân tích văn bản nguồn, sắp xếp kế hoạch hoặc viết bản nháp kịch bản đầu tiên không hiển thị thẻ xác nhận đa phương tiện và được thực hiện trực tiếp (trừ vào số dư theo mức sử dụng trò chuyện).
-- Khi Zai muốn ghi đè nội dung bạn đã chỉnh sửa thủ công, Zai cũng sẽ xin sự đồng ý của bạn trước.
+- Các lượt chạy sản xuất và quay lại cục bộ luôn hiển thị báo giá USD trực tiếp trước và chỉ tạm giữ chi phí sau khi bạn phê duyệt;
+- Các thao tác vượt quá mức đã phê duyệt hoặc kích hoạt tạo hàng loạt/quy mô lớn sẽ hỏi xác nhận lại;
+- Các bước phân tích nguồn, sắp xếp tài nguyên và soạn `ClipOrder` ban đầu chạy trực tiếp mà không hiện thẻ xác nhận tạo phương tiện;
+- Ghi đè lên nội dung bạn đã tự chỉnh sửa luôn hỏi trước.
 
-### Tôi có thể chỉ quay một phần trước không? {#partial-production}
+### Tôi có thể chỉ quay trước một phần dự án không? {#partial-production}
 
-Có. Hãy nói với Zai "Quay tập 1 trước" hoặc "Chỉ quay hai phân đoạn đầu". Báo giá và ngân sách sẽ chỉ bao gồm các phân đoạn đó, và các bảng phân cảnh cũng như video tiếp theo sẽ nằm trong phạm vi đó. Sau khi hoàn tất, hãy bảo Zai tiếp tục phần còn lại.
+Có. Hãy bảo Zai "chỉ tạo bảng nhân vật thôi", "quay tập 1 trước" hoặc "chỉ quay hai clip đầu tiên". Báo giá và quá trình thực thi sẽ tuân thủ nghiêm ngặt trong phạm vi đó.
 
-### Nếu tôi chỉnh sửa trực tiếp trên không gian làm việc, Zai có biết không? {#workbench-edits}
+### Zai có biết khi tôi chỉnh sửa trong bàn làm việc không? {#workbench-edits}
 
-Có. Khi bạn thêm mục mới vào thư viện tài nguyên, Zai sẽ đọc chúng trước và hỏi bạn muốn dùng chúng thế nào. Các hành động như chuyển phiên bản hoặc tổng hợp lại sẽ để lại bản ghi trong hội thoại để Zai xem trước lượt tiếp theo. Khi Zai muốn ghi đè nội dung bạn đã chỉnh sửa, Zai sẽ yêu cầu xác nhận trước và liệt kê từng thay đổi "cũ → mới" trên thẻ.
+Có. Mọi chỉnh sửa tài nguyên, thay đổi `ClipOrder` và chuyển đổi phiên bản take đều được ghi nhận vào trạng thái dự án để Zai làm việc dựa trên bản mới nhất của bạn và luôn hỏi trước khi ghi đè các trường bạn đã chỉnh sửa thủ công.
 
-### Nếu Zai không khởi động hoặc yêu cầu hết thời gian chờ thì sao? {#assistant-startup-failure}
+### Nếu Zai ngừng phản hồi hoặc hết thời gian chờ thì sao? {#assistant-startup-failure}
 
-Trước tiên hãy làm mới trang. Zai tự động kết nối lại nếu mất kết nối và lượt hiện tại sẽ không bị gián đoạn. Nếu vẫn không hoạt động, hãy ghi lại thời gian và liên hệ hỗ trợ trực tuyến qua "Trợ giúp & Phản hồi".
+Hãy tải lại trang; kết nối sẽ tự động khôi phục mà không làm mất lượt đang chạy. Nếu tình trạng vẫn tiếp diễn, hãy ghi lại thời điểm và liên hệ **Trợ giúp & Phản hồi (Help & Feedback)**.
 
-## Mô hình và Nhà cung cấp {#providers-models-api}
+## Mô hình và nhà cung cấp {#providers-models-api}
 
-### ZaiDrama hỗ trợ những mô hình nào? Tôi có thể tự chọn không? {#supported-providers}
+### ZaiDrama hỗ trợ những mô hình nào và tôi có thể tự chọn không? {#supported-providers}
 
-Nền tảng sẽ chọn mô hình cho từng lần gọi dựa trên tác vụ (văn bản thành hình ảnh, hình ảnh thành video, tham chiếu thành video, tường thuật, v.v.). Phạm vi khả dụng được hiển thị trên trang sản phẩm. Bạn có thể chọn từ các ứng viên khả dụng của nền tảng trong tham số tập (Chế độ Pro) và phần lồng tiếng tường thuật thuộc "Cài đặt dự án", cũng như bảng tạo của canvas sáng tạo. Mô hình hội thoại của Zai không thể chọn. Xem [Mô hình và Khả năng](./models.md).
+Nền tảng điều phối mô hình theo mục đích sử dụng (văn bản thành hình ảnh, hình ảnh thành hình ảnh, video dẫn hướng khung hình và đa tham chiếu, lời dẫn, nhạc nền BGM, SFX/foley, v.v.). Bạn có thể chọn từ danh sách ứng viên đang mở trong **Cài đặt dự án (Project Settings)** và bảng điều khiển nút trên canvas; mô hình trò chuyện của Zai do nền tảng quản lý. Xem [Mô hình và Khả năng](./models.md).
 
-### Tôi có thể dùng nhà cung cấp mô hình của riêng mình trong ZaiDrama không? {#custom-provider-setup}
+### Tôi có thể kết nối nhà cung cấp mô hình của riêng mình không? {#custom-provider-setup}
 
-Không. ZaiDrama cung cấp các mô hình sẵn sàng sử dụng và không hỗ trợ thêm nhà cung cấp mô hình của riêng bạn.
+Không. ZaiDrama quản lý định tuyến mô hình tập trung và không hỗ trợ nhà cung cấp tùy chỉnh.
 
-- Để gọi mô hình nền tảng từ chương trình của bạn: hãy tạo khóa API trong bảng điều khiển dành cho nhà phát triển và đặt base_url thành `https://api.ourzai.com/v1`. Xem [Bắt đầu nhanh với API](../api/quickstart.md).
-- Tùy chọn "Cài đặt → Mã truy cập" (Access tokens) trong ZaiDrama tạo mã truy cập để công cụ bên ngoài và máy khách MCP truy cập chính ZaiDrama, khác với khóa API của bảng điều khiển dành cho nhà phát triển.
+- Để gọi các mô hình của nền tảng từ mã nguồn của bạn, hãy tạo khóa API trong bảng điều khiển nhà phát triển (`https://api.ourzai.com/v1`) — xem [Bắt đầu nhanh với API](../api/quickstart.md).
+- Mã truy cập cá nhân (`zdr-...`) tạo tại **Settings → Access Tokens** dành cho các công cụ bên ngoài hoặc máy khách MCP kết nối trực tiếp vào ZaiDrama.
 
-### Tôi nên làm gì nếu việc tạo thất bại? {#auth-rate-limit-timeout}
+### Tôi nên làm gì nếu một lượt tạo thất bại? {#auth-rate-limit-timeout}
 
-Trước tiên, hãy kiểm tra lý do thất bại: thẻ gửi trong hội thoại và trang lô đều nêu rõ mục nào thất bại và vì sao. Nền tảng tự động thử lại khi các dịch vụ upstream bị giới hạn tốc độ hoặc tạm thời không khả dụng. Nếu việc thử lại không hiệu quả, hãy quay lại chỉ những phân đoạn bị ảnh hưởng; đừng gửi lại toàn bộ lô. Nếu xảy ra hết thời gian chờ sau khi gửi, tác vụ upstream có thể đã được tạo. Đừng mù quáng thử lại liên tục — hãy đợi một chút và kiểm tra kết quả, sau đó liên hệ hỗ trợ nếu sự cố vẫn tiếp diễn.
+Kiểm tra lý do lỗi trong biên nhận trò chuyện hoặc dòng thời gian clip. Các lỗi tạm thời từ dịch vụ nguồn sẽ được tự động thử lại; nếu clip vẫn thất bại, hãy chạy quay lại cục bộ chỉ cho clip đó thay vì gửi lại toàn bộ lô.
 
-## Quy trình dự án và Sản xuất {#project-workflow-and-tasks}
+## Quy trình và sản xuất {#project-workflow-and-tasks}
 
-### Tôi có cần chọn chế độ kể chuyện, tập phim hay quảng cáo trước không? {#choose-mode-and-route}
+### Tôi có cần chọn trước chế độ kể chuyện, phim ngắn hay quảng cáo không? {#choose-mode-and-route}
 
-Không. Dự án không có chế độ nội dung và không có lộ trình tạo bị khóa sau khi tạo. Zai quyết định loại của từng phân đoạn (diễn xuất, tường thuật, giới thiệu, v.v.) và phương pháp tạo video (theo bảng phân cảnh hoặc theo tham chiếu) dựa trên tư liệu. Bạn có thể kết hợp chúng trong cùng một tập. Xem [Quy trình sáng tạo](./workflows.md).
+Không. Mọi tác phẩm video và phim nhiều tập đều dùng `ClipOrder` thống nhất, trong đó mỗi clip tự suy luận hoặc khai báo tuyến thực thi riêng (`frames`, `references` hoặc `t2v`) và có thể kết hợp tự do trong cùng một tập. Xem [Quy trình sáng tạo](./workflows.md).
 
 ### Những định dạng tệp nguồn nào được hỗ trợ? {#supported-source-formats}
 
-- Tệp: `.txt`, `.md`, `.docx`, `.epub`, `.pdf`. Mỗi tệp phải dưới 50MB, tối đa 5 tệp mỗi lần đính kèm.
-- Hình ảnh: PNG, JPG, WebP. Mỗi ảnh phải dưới 5MB, tối đa 5 ảnh mỗi lần đính kèm.
-- Bạn có thể đính kèm tệp và ảnh trực tiếp trong ô nhập liệu Zai trên trang chủ hoặc trong dự án. Bạn cũng có thể dùng "Tải lên tệp nguồn" trên trang Kịch bản của dự án.
-- Dán một văn bản rất dài sẽ tự động thu gọn thành thẻ "Văn bản đã dán", được lưu dưới dạng văn bản nguồn khi gửi.
+- Tài liệu: `.txt`, `.md`, `.docx`, `.epub`, `.pdf` (≤ 50 MB mỗi tệp, tối đa 5 tệp mỗi tin nhắn);
+- Hình ảnh: PNG, JPG, WebP (≤ 5 MB mỗi ảnh, tối đa 5 ảnh mỗi tin nhắn);
+- Văn bản dài được dán sẽ tự thu gọn thành thẻ nguồn và được lưu thành tệp nguồn của dự án.
 
-PDF đã quét không có văn bản trích xuất được và cần chạy OCR trước. Hãy chuyển các tệp `.doc` cũ sang `.docx` trước khi tải lên.
+Tệp PDF dạng quét ảnh cần chạy OCR trước; các tệp `.doc` cũ nên chuyển đổi sang `.docx`.
 
-### Tôi có thể xem tiến độ sản xuất ở đâu? {#production-progress}
+### Tôi có thể theo dõi tiến độ sản xuất ở đâu? {#production-progress}
 
-- Nhãn trạng thái ở giữa thanh trên cùng, chẳng hạn "Đang sản xuất · Bảng phân cảnh 8/11" hoặc "Cần bạn quyết định".
-- Tiến độ năm giai đoạn, mục "Cần bạn quyết định" và "Kết quả mới nhất" trên tab "Tổng quan" của không gian làm việc.
-- Trang Lô để xem trước theo từng lô. Mỗi phân đoạn hiển thị lời nhắc đã gửi đến mô hình video và lý do thất bại nếu có.
+Theo dõi các clip đang xếp hàng, đang chạy, sẵn sàng và bị lỗi theo thời gian thực ngay từ các biên nhận trong khung trò chuyện và dòng thời gian clip trong bàn làm việc.
 
-### Tại sao quá trình sản xuất bị đình trệ? {#stage-blocked}
+### Tại sao quá trình sản xuất bị dừng lại? {#stage-blocked}
 
-Các lý do phổ biến:
+Các nguyên nhân phổ biến:
 
-- Một bước đang chờ bạn xác nhận (tab Tổng quan hiển thị "Một bước cần bạn xác nhận", kèm thẻ xác nhận phía trên hộp thoại).
-- Một nhân vật có nhiều tạo hình, nhưng một số phân đoạn chưa chọn tạo hình.
-- Một số phân đoạn trong một giai đoạn thất bại và cần bạn quyết định thử lại hay sửa lại.
-- Phạm vi quay hiện tại đã hoàn tất; để tiếp tục thêm, hãy nói với Zai.
+- Một thẻ xác nhận báo giá hoặc thẻ câu hỏi đang chờ bạn phản hồi phía trên ô nhập trò chuyện;
+- Một clip không đạt kiểm tra mức `Blocker` hoặc kiểm tra đặc tả và cần điều chỉnh;
+- Phạm vi lượt chạy đã phê duyệt đã hoàn tất và Zai đang chờ bạn ra lệnh bắt đầu nhóm clip tiếp theo.
 
-### Làm sao để tạm dừng, tiếp tục hoặc hủy sản xuất? {#task-states}
+### Làm sao để tạm dừng, tiếp tục hoặc hủy một lượt chạy? {#task-states}
 
-Chỉ cần nói với Zai trong hội thoại, chẳng hạn "Tạm dừng", "Tiếp tục" hoặc "Hủy lần sản xuất này". Sau khi hủy rồi tiếp tục, chỉ những phần bị hủy hoặc thiếu mới được làm lại; các kết quả đã hoàn tất được giữ lại và tái sử dụng.
+Nhắn cho Zai trong khung trò chuyện để tạm dừng, tiếp tục hoặc hủy. Việc tiếp tục sẽ chạy nốt các tác vụ chưa hoàn thành mà không tính phí hai lần; việc hủy chỉ dừng các tác vụ chưa gửi đi và giải phóng khoản tạm giữ trong khi vẫn giữ nguyên các kết quả đã hoàn thành.
 
-### Nếu tôi chỉ muốn quay lại một phân đoạn thì sao? {#reshoot-segment}
+### Làm sao để quay lại chỉ một clip? {#reshoot-segment}
 
-Trong hội thoại, hãy nêu rõ phân đoạn nào và thay đổi thế nào, chẳng hạn "Làm cô ấy lạnh lùng hơn ở phân đoạn 3". Zai sẽ hiển thị so sánh cũ → mới của các thay đổi. Sau khi bạn xác nhận, chỉ video của phân đoạn đó được làm lại. Việc quay lại dùng ngân sách làm lại riêng biệt với ngân sách quay ban đầu; nếu không đủ, Zai sẽ xin xác nhận lại.
+Cho Zai biết bạn muốn đổi clip nào và đổi ra sao, hoặc nhấp **Quay lại (Retake)** trên clip đó. Sau khi xác nhận báo giá, chỉ riêng clip đó được tạo lại thành một phiên bản take mới.
 
-### Làm sao để ngăn một phiên bản ưng ý bị tạo lại và thay thế? {#pin-version}
+### Làm sao để giữ một phiên bản tôi thích không bị thay thế? {#pin-version}
 
-Trong "Lịch sử phiên bản" của tài nguyên đó, hãy nhấp "Khóa phiên bản hiện tại". Sau khi khóa, các kết quả tạo lại chỉ vào danh sách ứng viên lịch sử và không tự động thay thế phiên bản hiện tại. Bạn cũng có thể nhấp "Chuyển sang phiên bản này" bất cứ lúc nào để quay lại kết quả trước đó.
+Chọn phiên bản take bạn ưng ý trong trình chuyển phiên bản. Phiên bản đang chọn được bảo vệ bằng bộ đếm thứ tự đơn điệu để các tác vụ cũ đang chạy không bao giờ ghi đè lựa chọn của bạn, trong khi các take trước đó vẫn luôn sẵn sàng để quay lại.
 
-## Hình ảnh, Video và Âm thanh {#visuals-video-audio}
+## Hình ảnh, video và âm thanh {#visuals-video-audio}
 
 ### Làm sao để cải thiện độ nhất quán của nhân vật? {#character-consistency}
 
-Trước tiên, hãy xác nhận bảng tham chiếu nhân vật (một ảnh chứa cận cảnh đầu và vai cùng các góc toàn thân trước, bên và sau), sau đó tạo bảng phân cảnh và video. Thư viện tài nguyên toàn cục hỗ trợ tìm kiếm và tái sử dụng giữa các dự án. Khi định nghĩa tài nguyên thay đổi, các bảng phân cảnh và video hiện có không bị ghi đè âm thầm; chúng được đánh dấu là cũ hơn nội dung hiện tại và bạn quyết định có quay lại hay không.
+Hãy xác nhận bảng tham chiếu nhân vật chính trước khi chạy tạo video, và tái sử dụng tài nguyên xuyên dự án thông qua thư viện tài nguyên toàn cục. Khi cập nhật bảng tham chiếu, các clip bị ảnh hưởng sẽ được đánh dấu lỗi thời theo mã băm nội dung mà không bao giờ bị ghi đè âm thầm.
 
-### Nếu nhân vật thay đổi trang phục trong câu chuyện thì sao? {#character-looks}
+### Làm sao để xử lý thay đổi trang phục của nhân vật? {#character-looks}
 
-Hãy thêm một **tạo hình** mới cho nhân vật: trong chi tiết nhân vật của thư viện tài nguyên, nhấp "Thêm tạo hình", điền kiểu tóc, quần áo và phụ kiện, rồi tạo bảng tham chiếu (bảng tham chiếu của tạo hình chính là bắt buộc trước). Sau đó, trong kịch bản, hãy chọn trang phục mà nhân vật này mặc cho từng phân đoạn. Các phân đoạn chưa chọn sẽ dừng ở bước kịch bản. Bạn cũng có thể nhờ Zai viết các tạo hình và điền lựa chọn tạo hình cho các phân đoạn.
+Đăng ký từng bộ trang phục thành một tài nguyên nhân vật riêng thuộc cùng `group` với tạo hình chính, và tham chiếu tường minh mã `@[key]` của nó trong câu lệnh `ClipOrder` để giữ gương mặt nhất quán giữa các bộ trang phục.
 
-### Làm sao để các phân đoạn liền kề mạch lạc hơn? {#shot-continuity}
+### Làm sao để giữ các clip liền kề liên tục về mặt hình ảnh? {#shot-continuity}
 
-Hãy khóa nhân vật, bối cảnh và tạo hình trước khi tạo video. Giữ cho mô tả địa điểm, thời gian, trang phục và nhân vật nhất quán. Các phân đoạn theo bảng phân cảnh sẽ tham chiếu ảnh bảng phân cảnh của phân đoạn trước để đảm bảo tính liên tục.
+Tái sử dụng chung các tài nguyên nhân vật, bối cảnh và đạo cụ với ánh sáng và trang phục nhất quán; để chuyển cảnh mượt mà, hãy đưa khung hình cuối của clip trước làm khung hình đầu cho clip tiếp theo.
 
-### Khung hình đầu và cuối hoạt động thế nào? {#first-and-last-frame}
+### Khung hình đầu và khung hình cuối hoạt động như thế nào? {#first-and-last-frame}
 
-Trong dự án, các phân đoạn theo bảng phân cảnh dùng ảnh bảng phân cảnh làm khung đầu của video; khung cuối không được dùng. Để kiểm soát cả khung đầu lẫn khung cuối, hãy bật "Khung đầu/cuối" trên một nút video trong [Canvas sáng tạo](./canvas.md) (tùy thuộc vào việc mô hình đã chọn có hỗ trợ hay không).
+Cả `ClipOrder` (tuyến `frames`) lẫn các nút video trên Không gian sáng tạo đều hỗ trợ khung hình đầu và tùy chọn khung hình cuối bất cứ khi nào mô hình được chọn hỗ trợ đầu vào khung hình cuối.
 
-### Tại sao có người xuất hiện trong ảnh thiết kế bối cảnh? {#people-in-scene-images}
+### Tại sao lại có người xuất hiện trong ảnh bối cảnh? {#people-in-scene-images}
 
-Ảnh thiết kế bối cảnh được tạo với yêu cầu loại trừ người, nhưng mô hình hình ảnh có thể không tuân thủ hoàn toàn. Bạn có thể tạo lại ảnh bối cảnh hoặc dùng công cụ chỉnh sửa ảnh để xóa người.
+Đôi khi mô hình hình ảnh bỏ qua chỉ dẫn không có người. Hãy tạo lại tài nguyên bối cảnh hoặc dùng công cụ chỉnh sửa vùng chọn (mask-edit) trên canvas để xóa các nhân vật không mong muốn.
 
-### ZaiDrama có hỗ trợ lồng tiếng không? {#voice-over-support}
+### Những tính năng âm thanh và lồng tiếng nào được hỗ trợ? {#voice-over-support}
 
-- **Lời thoại** được chính mô hình video nói trực tiếp.
-- **Tường thuật** được chọn cách truyền tải trong tham số tập thuộc "Cài đặt dự án": lồng tiếng hậu kỳ (mặc định, video cuối không bao gồm giọng tường thuật) hoặc lồng tiếng TTS (tường thuật do nền tảng tổng hợp). Mô hình lồng tiếng, giọng đọc và tốc độ cũng được điều chỉnh trong "Cài đặt dự án", mục "Lồng tiếng tường thuật".
-- Trình phát phân đoạn tường thuật có thể chuyển giữa "Video gốc" và "Lớp phủ TTS".
+- **Lời thoại**: Được tạo trực tiếp bởi các mô hình video hỗ trợ âm thanh.
+- **Lời dẫn**: Chọn lồng tiếng hậu kỳ hoặc giọng lồng tiếng TTS tích hợp (có tùy chỉnh giọng đọc và tốc độ) trong **Cài đặt dự án (Project Settings)**.
+- **BGM / SFX / Foley / Bài hát**: Tạo nhạc nền, hiệu ứng âm thanh, âm thanh động tác và bài hát có lời trực tiếp trong khung trò chuyện hoặc trên canvas, sau đó trộn âm với chế độ tự động giảm âm lượng nền (auto-ducking) trên dòng thời gian đa rãnh của `Cut`.
 
-### Tôi có thể chỉnh kiểu phụ đề không? {#subtitle-style}
+### Tôi có thể tùy chỉnh phụ đề và căn chỉnh thời gian không? {#subtitle-style}
 
-Có. Trong "Cài đặt dự án → Kiểu phụ đề", hãy điều chỉnh cỡ chữ, vị trí dọc, màu sắc và phông chữ. Bản xem trước hiển thị chính xác những gì sẽ được khắc vào video cuối, có hiệu lực từ lần tổng hợp tiếp theo trở đi.
+Có. Cấu hình phông chữ, kích thước, màu sắc và vị trí tại **Cài đặt dự án → Kiểu phụ đề (Project Settings → Subtitle Style)**, với tính năng căn chỉnh mốc thời gian phụ đề dựa trên ASR được áp dụng cho cả tệp xuất MP4 và gói Jianying.
 
-## Canvas sáng tạo {#creative-canvas}
+## Không gian sáng tạo {#creative-canvas}
 
-### Canvas sáng tạo là gì? Khác gì so với dự án? {#canvas-vs-project}
+### Không gian sáng tạo liên quan gì đến dự án? {#canvas-vs-project}
 
-Canvas sáng tạo là không gian canvas vô hạn dựa trên nút, nơi bạn đặt văn bản, hình ảnh, video và âm thanh rồi tạo trực tiếp trên các nút. Tính năng này hỗ trợ cả canvas độc lập lẫn canvas gắn với dự án (qua tab "Canvas" của bàn làm việc dự án), cùng cộng tác nhiều người thời gian thực và không gian nhóm. Dùng dự án để quay bộ phim nhiều tập hoàn chỉnh, và kết hợp với canvas để thử nghiệm hình ảnh, làm video ngắn độc lập hoặc cộng tác nhóm. Cả hai chia sẻ tài nguyên qua thư viện tài nguyên toàn cục. Xem [Không gian sáng tạo](./canvas.md).
+Không gian sáng tạo được tích hợp trực tiếp vào tab **Canvas** của mọi dự án, dùng chung tệp nguồn, tài nguyên và cuộc trò chuyện Zai thống nhất. Hãy dùng nó để thử nghiệm tự do hình ảnh/video/âm thanh, cộng tác nhóm hoặc xây dựng trực tiếp thành bản dựng hoàn chỉnh. Xem [Không gian sáng tạo](./canvas.md).
 
-### Zai có tiêu tiền trực tiếp trong canvas không? {#canvas-approval}
+### Zai trên canvas có tự động tiêu tiền không? {#canvas-approval}
 
-Không vượt quá Quyền thực thi của bạn: mỗi khi Zai thực hiện tác vụ tạo đa phương tiện có phí cần xác nhận, một thẻ xác nhận sẽ hiển thị chi phí ước tính (USD) và tham số. Nếu số dư thấp, thẻ cung cấp trực tiếp nút "Nạp tiền" và tự động làm mới số dư sau khi thanh toán. Bạn có thể chuyển chế độ tại "Cài đặt → Quyền thực thi":
+Zai luôn tuân thủ chế độ bạn chọn tại **Cài đặt → Quyền thực thi (Settings → Execution Permissions)**:
 
-- **Xem xét**: hỏi xác nhận trước mọi lần tạo có phí và thao tác nhạy cảm.
-- **Tự động** (mặc định): tự chạy các tác vụ ảnh/âm thanh nhỏ trong hạn mức luân phiên 24 giờ là $0,50 và video đơn trong mức $0,10, xác nhận gộp một lần cho mỗi lô.
-- **Turbo**: tự động chạy tạo ảnh, video và âm thanh trong hạn mức ngân sách luân phiên 24 giờ do bạn tùy chỉnh.
+- **Luôn hỏi (Always ask)**: Xác nhận trước mọi lượt tạo có tính phí hoặc thao tác nhạy cảm;
+- **Tự động (mặc định)**: Khi số dư đủ, tự động chạy các lượt tạo hình ảnh/âm thanh nhỏ tối đa $0.50 và video đơn tối đa $0.10 trong cửa sổ luân phiên 24 giờ, đồng thời hỏi lại với tác vụ lớn hơn hoặc chạy hàng loạt;
+- **Tốc độ tối đa (Full speed)**: Tự động chạy trong hạn mức ngân sách 24 giờ do bạn tùy chỉnh.
 
-Các hành động không thể hoàn tác như xóa nút hoặc dọn canvas luôn yêu cầu xác nhận (thao tác bấm tạo thủ công trực tiếp trên nút canvas không bị ràng buộc bởi các mức quyền của agent).
+Các hành động không thể hoàn tác (xóa nút, xóa toàn bộ canvas) luôn yêu cầu xác nhận; việc bạn tự nhấp nút tạo thủ công trên nút không bị giới hạn bởi các mức quyền của trợ lý.
 
 ### Tôi có thể chia sẻ hoặc sao lưu canvas không? {#canvas-share-export}
 
-- Hỗ trợ cộng tác nhiều người thời gian thực và không gian nhóm, bao gồm liên kết mời cộng tác theo vai trò, lời mời dùng một lần và bình luận theo khung hình.
-- "Chia sẻ" cũng tạo riêng một liên kết công khai chỉ đọc để người khác có thể xem mà không cần đăng nhập; bạn có thể thu hồi bất cứ lúc nào.
-- Canvas có thể xuất dưới dạng zip và nhập từ zip.
-- "Lịch sử phiên bản" cho phép bạn xem trước, đặt tên, khôi phục ảnh chụp nhanh hoặc lưu thành canvas mới.
+- Hỗ trợ cộng tác nhiều người trực tiếp, bình luận theo khung hình, Ví dùng chung của nhóm (Team Shared Wallets) và liên kết mời theo vai trò hoặc dùng một lần;
+- **Chia sẻ (Share)** tạo liên kết công khai chỉ đọc không cần đăng nhập và có thể thu hồi bất cứ lúc nào;
+- Xuất/nhập tệp ZIP canvas và khôi phục các bản chụp nhanh đã đặt tên qua **Lịch sử phiên bản (Version History)**.
 
-## Chi phí, Dữ liệu và Tải xuống {#cost-data-export}
+## Thanh toán, dữ liệu và xuất tệp {#cost-data-export}
 
-### Tôi có thể xem số dư và chi phí ở đâu? {#view-and-control-cost}
+### Tôi có thể kiểm tra số dư và chi tiêu ở đâu? {#view-and-control-cost}
 
-Mục "Thanh toán & Số dư" trong menu tài khoản ở góc dưới bên trái thanh bên luôn sẵn dùng trên mọi trang (kể cả trong không gian làm việc của dự án), hiển thị số dư USD và mở trang xem số dư khả dụng, số tiền tạm giữ, chi tiết sử dụng, lịch sử mua và nạp tiền. Huy hiệu số dư trên thanh trên cùng chỉ hiển thị ở Trang chủ và Thư viện tài nguyên, đồng thời thẻ xác nhận khi thiếu số dư cũng có nút "Nạp tiền" trực tiếp. Cả trò chuyện với Zai và tạo nội dung đa phương tiện đều dùng chung số dư này. Số dư hiển thị 2 chữ số thập phân (cắt cụt), còn từng khoản phí hiển thị 4 chữ số thập phân. Phần thưởng đăng nhập hằng ngày và phần thưởng giới thiệu nằm trong "Trung tâm phần thưởng" của menu tài khoản.
+Mở **Thanh toán & Số dư (Billing & Balance)** từ menu tài khoản ở góc dưới bên trái trên mọi trang để xem số dư khả dụng, khoản đang tạm giữ, chi tiết từng khoản phí và các tùy chọn nạp tiền. Phần thưởng điểm danh hằng ngày và giới thiệu nằm trong mục **Phần thưởng (Rewards)**.
 
-### Tôi có thể tải xuống những gì? {#project-zip-vs-full-backup}
+### Tôi có thể xuất những gì? {#project-zip-vs-full-backup}
 
-- **Gói dự án (ZIP)**: nhấp **"Xuất gói dự án"** trong "Cài đặt dự án" để tải xuống tệp lưu trữ ZIP chứa tài nguyên, canvas và tài liệu của dự án.
-- **Video cuối**: Trang Lô → chế độ xem "Xem lại" → "Video tập" → "Tải xuống" cho tập đó.
-- **Gói chỉnh sửa**: "Tải gói chỉnh sửa" trong trình phát phân đoạn video. Đó là tệp zip chứa video, âm thanh tường thuật, phụ đề (`.vtt` / `.srt`) và một tệp mô tả để chỉnh sửa tiếp trong phần mềm khác.
-- **Âm thanh tường thuật**: "Tải âm thanh" trong lịch sử phiên bản của phần tường thuật.
+- **Tệp MP4 hoàn chỉnh**: Xuất một tập phim hoặc toàn bộ video từ bất kỳ `Cut` nào (kèm âm thanh đa rãnh, chuyển cảnh và phụ đề);
+- **Gói dự án Jianying**: Gói có thể chỉnh sửa chứa các clip video, âm thanh đa rãnh và phụ đề đã căn chỉnh;
+- **Tệp lưu trữ dự án (ZIP)**: Xuất toàn bộ dự án (tài nguyên, canvas và tệp nguồn) từ **Cài đặt dự án (Project Settings)**;
+- **Tệp phương tiện riêng lẻ**: Tải trực tiếp các tệp ảnh, video và âm thanh gốc.
 
-### Tại sao gói chỉnh sửa thiếu phân đoạn? {#project-export-missing-clips}
+### Nếu có clip bị thiếu khi tôi xuất Cut thì sao? {#project-export-missing-clips}
 
-Gói chỉnh sửa chỉ bao gồm nội dung được tạo thành công. Với các phân đoạn bị thiếu, hãy kiểm tra lý do thất bại trên trang Lô, quay lại hoặc tạo lại, rồi tải xuống lần nữa.
+Tính năng xuất `Cut` không bao giờ âm thầm bỏ qua clip — hệ thống sẽ liệt kê rõ từng clip đang thiếu để bạn tạo bổ sung trước hoặc xác nhận rõ ràng việc chỉ xuất các clip đã hoàn thành.
 
-### Có ứng dụng di động không? {#mobile-app-support}
+### Có ứng dụng gốc cho máy tính và di động không? {#mobile-app-support}
 
-ZaiDrama có mặt trên web và dưới dạng ứng dụng gốc: **macOS (Universal DMG)** và **Windows (64-bit)** trên máy tính, cùng **iOS (App Store)** và **Android (APK)** trên thiết bị di động, có thể tải xuống từ trang chủ hoặc trên App Store. Bạn vẫn có thể truy cập từ trình duyệt di động, nhưng việc xem lại các lô và chỉnh sửa canvas lớn vẫn thuận tiện nhất trên máy tính để bàn.
+Có. Song song với bản Web, ZaiDrama cung cấp ứng dụng gốc cho **macOS (Universal DMG)**, **Windows (64-bit / Microsoft Store)**, **iOS (App Store)** và **Android (APK)**.
 
-### Tác phẩm xuất ra có thể dùng cho mục đích thương mại không? ZaiDrama có phải mã nguồn mở không? {#commercial-use}
+### Tôi có thể dùng tác phẩm xuất ra cho mục đích thương mại không? ZaiDrama có phải mã nguồn mở không? {#commercial-use}
 
-Quyền sử dụng tác phẩm bạn tạo và xuất hợp pháp trên ZaiDrama tuân theo Điều khoản Dịch vụ của nền tảng. Bản thân nền tảng ZaiDrama là phần mềm thương mại mã nguồn đóng. Để tích hợp, hãy dùng [MCP](./mcp.md) hoặc [API cho nhà phát triển](../api/quickstart.md).
+Quyền sử dụng đối với các tác phẩm bạn tạo và xuất hợp pháp trong ZaiDrama tuân theo Điều khoản Dịch vụ của nền tảng. Bản thân nền tảng ZaiDrama là phần mềm độc quyền mã nguồn đóng. Với nhu cầu doanh nghiệp, hãy liên hệ hỗ trợ qua **Trợ giúp & Phản hồi (Help & Feedback)**, hoặc tích hợp qua [MCP](./mcp.md) và [Developer API](../api/quickstart.md).
 
 ## Thực hành tốt nhất về chất lượng và chi phí {#quality-and-cost-best-practices}
 
-1. Quay thử vài phân đoạn trước để kiểm tra phong cách nghệ thuật, nhân vật và nhịp điệu trước khi mở rộng quy mô.
-2. Hoàn thiện bảng tham chiếu nhân vật và tạo hình trước khi tạo hàng loạt bảng phân cảnh và video.
-3. Giữ mô tả địa điểm, thời gian, trang phục và nhân vật nhất quán giữa các phân đoạn liền kề.
-4. Chỉ tham chiếu những tài nguyên mà phân đoạn hiện tại thực sự cần; quá nhiều ảnh tham chiếu sẽ làm loãng các ràng buộc.
-5. Nếu một phân đoạn có vấn đề, hãy chỉ quay lại phân đoạn đó; khóa kịp thời các phiên bản ưng ý.
-6. Lập kế hoạch phạm vi sản xuất dựa trên số dư và chi tiết trong "Thanh toán & Số dư".
+1. Kiểm chứng phong cách trên vài clip hoặc bảng tài nguyên trước khi sản xuất video hàng loạt.
+2. Đăng ký các biến thể trang phục nhân vật dưới cùng một `group` và tham chiếu qua `@[key]`.
+3. Chỉ truyền những tài nguyên thực sự cần thiết cho từng clip để tránh làm loãng các ràng buộc hình ảnh.
+4. Dùng quay lại cục bộ để chỉnh sửa từng clip thay vì chạy lại cả tập.
+5. Theo dõi **Thanh toán & Số dư (Billing & Balance)** và các báo giá trả trước để luôn kiểm soát tốt ngân sách.

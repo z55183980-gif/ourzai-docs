@@ -1,227 +1,218 @@
 ---
 id: workflows
-title: "Flujo de trabajo creativo"
-description: "Cómo ZaiDrama pasa de una petición al corte final: propuesta creativa y obra estructurada (biblia, esquema, segmentos y planos), comprobaciones y reparación automáticas, y puntos de confirmación."
+title: Flujo de trabajo creativo
+description: "Cómo pasa ZaiDrama de una solicitud al montaje final: propuesta creativa, recursos compartidos y ClipOrder unificados, ejecuciones de producción transaccionales, comprobaciones automáticas y puntos de confirmación."
 sidebar_position: 2
 update_docs: engine-b
 ---
 
 # Flujo de trabajo creativo {#workflows}
 
-Como director, describe el resultado que buscas. Zai te ayuda a preparar un plan de producción y después genera, comprueba y revisa los segmentos hasta entregar el vídeo final. Esta página explica el proceso, las decisiones que requieren tu aprobación y cómo mantener la coherencia de la obra.
+Describe el resultado que buscas como director. Zai te ayuda a convertirlo en una propuesta creativa, recursos compartidos y `ClipOrder`, y luego genera, comprueba y repite selectivamente los clips una vez que apruebas el presupuesto, entregando el vídeo terminado desde una lista de montaje `Cut`. Esta página explica el proceso, las decisiones que requieren tu aprobación y cómo mantener la coherencia del resultado.
 
-## 1. Visión general {#overview}
+## 1. Descripción general {#overview}
 
 ```mermaid
 flowchart TD
-    A["Idea / novela / guion / producto"] --> B["Propuesta creativa"]
-    B --> C["Biblia de obra (personajes, lugares, objetos, estilo)"]
-    C --> D["Esquema, segmentos y planos"]
-    D --> E["Confirmación de producción"]
-    E --> F["Producción automatizada: fichas de activos → fotogramas iniciales (si hacen falta) → vídeos de segmentos"]
-    F --> G["Comprobaciones automáticas"]
-    G -->|Con incidencias| H["Reparación local / nuevo rodaje"]
+    A["Idea / novela / guion / brief de producto"] --> B["Propuesta creativa (CreativeBrief)"]
+    B --> C["Recursos compartidos (personajes y aspectos, ubicaciones, atrezo, audio)"]
+    C --> D["ProductionNotes (formato largo según necesidad) y ClipOrder"]
+    D --> E["Presupuesto real en USD y confirmación de producción"]
+    E --> F["ClipRun transaccional: hojas de recursos → fotogramas inicial/final (si aplica) → vídeos de clips"]
+    F --> G["Comprobaciones automáticas y alertas de revisión"]
+    G -->|Requiere ajustes| H["Repeticiones dirigidas y cambio de versión"]
     H --> G
-    G --> I["Exportación final y entrega"]
+    G --> I["Exportación y entrega del montaje Cut"]
 ```
 
-- Un proyecto tiene una única conversación con Zai que va desde la discusión del plan hasta el corte final. No hay asistentes separados de «fase de creación» y «fase de producción».
-- La plataforma genera solo los pasos necesarios para alcanzar el objetivo; los elementos que ya se pueden usar no se generan de nuevo.
-- Todo el proceso es visible para ti: lo que hizo cada paso, cuánto costó y qué produjo queda registrado en la conversación y en el espacio de trabajo.
+- Un proyecto tiene una sola conversación con Zai desde la planificación hasta el montaje final. No existen asistentes separados para una «fase creativa» y una «fase de producción».
+- Los vídeos independientes, los vídeos del lienzo, los anuncios comerciales y los dramas cortos de varios episodios se ejecutan en el mismo flujo unificado de `ClipOrder`; los artefactos que ya son utilizables no vuelven a generarse.
+- Todo el proceso es visible para ti: qué hizo cada paso, cuánto costó y qué produjo queda registrado en la conversación y en el espacio de trabajo.
 
 ## 2. De la conversación al proyecto {#conversation-to-project}
 
-Cuando envías tu primer mensaje en la página de inicio (opcionalmente con imágenes y archivos de novela o guion), la plataforma crea el proyecto y abre la página del proyecto. Crear el proyecto no tiene cargo adicional; chatear con Zai para planificar y generar imágenes, vídeo y audio se descuentan del mismo saldo en USD según el uso real, mientras que analizar el texto original y discutir el plan se ejecutan directamente sin tarjetas de confirmación multimedia.
+Cuando envías tu primer mensaje en la página de inicio (opcionalmente con imágenes y archivos de novela o guion), la plataforma crea el proyecto y abre su página. Crear un proyecto no tiene un coste aparte; chatear con Zai para planificar y generar imágenes, vídeo y audio se descuentan del mismo saldo en USD según el uso real, mientras que analizar el texto fuente y debatir el plan se ejecutan directamente sin tarjetas de confirmación multimedia.
 
-Si aportas una novela o un guion, Zai comprueba primero los **problemas bloqueantes** que impedirían al espectador seguir lo ocurrido (huecos entre episodios, contradicciones, entradas sin presentar, transiciones de estado ausentes o acciones imposibles de filmar), con una propuesta de solución para que decidas si ajustar o rodar tal como está escrito; los retoques menores no bloquean el avance.
+Si proporcionas una novela o un guion, Zai extrae personajes, ubicaciones, atrezo y ritmo de episodios, y señala vacíos o contradicciones evidentes que confundirían al espectador para que decidas si ajustarlos o rodar tal cual está escrito; los retoques menores no bloquean el avance.
 
-Después de importar una novela o un guion, Zai también recomienda un estilo de proyecto basado en la historia: fotorrealista, drama 3D o drama 2D. El fotorrealista es el predeterminado; puedes cambiarlo en los ajustes del proyecto.
+Tras importar una novela o un guion, Zai también recomienda un estilo de proyecto acorde con la historia: fotorrealista, drama 3D o drama 2D. Fotorrealista es el predeterminado y puedes cambiarlo en los ajustes del proyecto.
 
 ## 3. Fuentes de contenido {#content-sources}
 
 ### 3.1 Novela {#source-novel}
 
-Adecuada para adaptaciones de novelas, vídeos de recapitulación de novelas web y proyectos que necesitan división de episodios asistida por IA. Zai identifica personajes y sus alias, escenas y objetos clave, fases de la historia y límites de episodio donde se puede dividir el texto.
+Ideal para adaptaciones de novelas, vídeos resumen de novelas web y proyectos que necesitan división de episodios asistida por IA. Los textos fuente largos generan primero `ProductionNotes` estructuradas —identificando personajes y alias, vestuarios, ubicaciones y atrezo clave, presagios y límites entre episodios— almacenadas en caché mediante el SHA-256 de la fuente con soporte para reanudación por bloques.
 
 Recomendaciones:
 
-- No subas una novela larga entera la primera vez; valida primero el estilo con un capítulo que forme un arco narrativo cerrado;
-- Amplía el alcance de producción solo después de confirmar las fichas de personaje.
+- No lances la producción de una novela larga entera a la primera; valida antes el estilo con un solo episodio o unos pocos clips;
+- Amplía el alcance de producción únicamente después de confirmar las hojas de recursos de los personajes.
 
 ### 3.2 Guion terminado {#source-screenplay}
 
-Adecuada para proyectos que ya tienen diálogos, narración y descripciones de escena y quieren conservar el manuscrito original lo más intacto posible. Los principios son:
+Ideal para proyectos que ya cuentan con diálogos, narración y descripciones de escenas y quieren mantener el manuscrito original lo más fiel posible. Los principios son:
 
-- Mantener los diálogos y la voz en off lo más cerca posible del texto literal;
+- Mantener diálogos y voz en off lo más literales posible (con verificación opcional de líneas `must_exact`);
 - Basar los personajes en el reparto y el guion del autor;
-- Los personajes secundarios y figurantes con frases (por ejemplo, «Invitado A»), así como personas sin nombre que aparecen repetidamente en varios segmentos, se registran como personajes; las multitudes que aparecen una sola vez sin frases se escriben solo en las descripciones de plano y no se inflan como recursos de personaje;
-- El objetivo es la normalización y la producción de planos, no la reescritura.
+- Los personajes secundarios y extras con diálogo (por ejemplo, «Invitado A»), así como las personas sin nombre que reaparecen en varios clips, se registran como recursos de personaje; las multitudes que solo aparecen una vez sin diálogo se escriben únicamente en el prompt visual y no se inflan como recursos de personaje;
+- El foco está en convertir el guion en `ClipOrder` ejecutables, no en reescribir la historia.
 
 ### 3.3 Material de producto {#source-product-material}
 
-Adecuada para piezas cortas de promoción de producto, demostraciones de producto y vídeos breves de marca. Prepara:
+Ideal para cortos promocionales, demostraciones de producto y vídeos cortos de marca. Prepara:
 
 - Imágenes frontales, laterales, de detalle y en uso del producto;
-- Puntos de venta principales, público objetivo y afirmaciones que no deben aparecer;
+- Puntos fuertes de venta, público objetivo y afirmaciones que no deben aparecer;
 - Requisitos visuales de marca, duración objetivo y plataforma de publicación.
 
-El producto se guarda como recurso de producto en el modelo de mundo, y aparece una página «Productos» en el proyecto. Establece primero imágenes de referencia estables del producto y después genera segmentos basados en escenarios.
+Las imágenes de referencia del producto se guardan como recursos compartidos de tipo `prop` en el proyecto. Establece primero imágenes de referencia estables del producto y genera después clips en distintos escenarios mediante `ClipOrder`.
 
-## 4. Propuesta creativa y obra estructurada {#creative-plan}
+## 4. Propuesta creativa y ClipOrder unificados {#creative-plan}
 
-Zai organiza tu petición en una propuesta creativa y una obra estructurada (biblia + historia), y puedes pedir cambios en cualquier momento:
+Zai organiza tu solicitud en una propuesta creativa, recursos compartidos, `ClipOrder` y listas de montaje `Cut`, y puedes pedir cambios en cualquier momento:
 
 | Capa | Contenido |
 | --- | --- |
-| Brief creativo | Intención, objetivos, audiencia, plataforma, duración, tono, material original, requisitos de marca, llamada a la acción y restricciones estrictas. Pueden coexistir varias intenciones, por ejemplo «contar una historia» y a la vez «mostrar un producto» |
-| Biblia de obra | Personajes y vestuarios, lugares y estados, objetos, productos, estilo visual y reglas globales de continuidad |
-| Esquema, segmentos y planos | Escaleta por episodio, duración, gramática y ruta de vídeo del segmento, y encuadre, cámara, posición, acción y referencias de diálogo plano a plano |
+| Propuesta creativa (`CreativeBrief`) | Intención, objetivos, público, plataforma, duración, tono, material fuente, requisitos de marca, llamada a la acción y restricciones estrictas. Pueden coexistir varias intenciones en lugar de modos excluyentes |
+| Recursos compartidos (`ClipAsset`) | Cuatro tipos fijos: `character`, `location`, `prop` (incluidos productos) y `audio`, acompañados de notas opcionales de estilo visual para todo el proyecto |
+| Órdenes de clip (`ClipOrder`) | La única fuente de verdad para la generación de vídeo: un `prompt` de línea de tiempo que referencia recursos compartidos con marcadores `@[key]`, una ruta de ejecución `route`, `lines` opcionales y `source_spans` |
+| Listas de montaje (`Cut`) | Orden de los clips, recortes y pistas de audio opcionales; las exportaciones de MP4, subtítulos y paquetes editables siempre apuntan a un `cut_id` |
 
-### 4.1 Personajes y apariencias {#characters-and-looks}
+### 4.1 Personajes y aspectos {#characters-and-looks}
 
-Un personaje es una identidad más una o varias **apariencias**: la cara y el cuerpo pertenecen a la identidad y los comparten todas las apariencias; la ropa, el peinado y los accesorios pertenecen a una apariencia.
+Un personaje puede tener uno o más **aspectos**. Los distintos vestuarios de un mismo personaje se registran como recursos `character` independientes vinculados por el mismo `group`:
 
-- La ficha de personaje de la apariencia principal es el ancla de identidad del personaje; cada apariencia variante recibe su propia ficha de personaje usándola como referencia.
-- La apariencia que se lleva en cada segmento la elige explícitamente el guion del segmento. Si un personaje tiene varias apariencias y un segmento no ha elegido una, ese segmento se detiene en el paso de guion en lugar de recurrir automáticamente a la apariencia principal.
-- Redibujar la ficha de personaje de la apariencia principal deja obsoletas las fichas de las apariencias variantes; primero se te muestra el alcance afectado.
+- La hoja del aspecto principal actúa como ancla de identidad del personaje; los aspectos alternativos comparten el mismo `group` para preservar la coherencia de rostro y complexión;
+- Cada `ClipOrder` hace referencia explícita al recurso de aspecto exacto mediante `@[key]` en su prompt para que el vestuario nunca derive;
+- Actualizar la hoja del aspecto principal marca como desactualizadas las hojas variantes dependientes y los clips que las referencian mediante hash de contenido, mostrando primero el alcance afectado.
 
-### 4.2 Tipos de segmento {#segment-grammar}
+### 4.2 De la fuente al prompt y redacción de formato largo {#segment-grammar}
 
-Cada segmento tiene un tipo, y un mismo proyecto puede combinar varios tipos:
+Los proyectos no tienen un «modo narración», «modo drama» o «modo anuncio» previo. Un mismo episodio o vídeo puede combinar libremente interpretación con diálogo, narración, presentación de producto y clips de montaje:
 
-| Tipo | Adecuado para |
-| --- | --- |
-| Interpretación | Los diálogos y acciones de los personajes impulsan la historia |
-| Voz en off | Una voz fuera de pantalla narra; las imágenes sirven a la narración y la atmósfera |
-| Escaparate | Destacar la apariencia de un producto u objeto |
-| Demostración | Mostrar cómo se usa algo o un proceso |
-| Entrevista | Una persona responde a preguntas |
-| Busto parlante | Una persona habla directamente a cámara |
-| Montaje | Muchos planos combinados rápidamente para transmitir un lapso de tiempo o una emoción |
-| Visual musical | Imágenes organizadas en torno al ritmo de la música |
+- **Un único `prompt` de línea de tiempo**: Cada `ClipOrder` contiene un único cuerpo de prompt. Cuando todos los recursos de referencia están listos, el compilador traduce de forma determinista los marcadores `@[key]` a la sintaxis nativa de ranuras del modelo destino, **sin reescritura automática con LLM** y **sin truncado silencioso** (los prompts demasiado largos fallan de antemano durante la compilación o el presupuesto). El prompt fijado en tu tarjeta de confirmación es exactamente el prompt que se envía al modelo de vídeo;
+- **`lines` y `source_spans`**: `lines` se usa estrictamente para la exportación de subtítulos, la estimación de duración del habla y la verificación de revisión, y nunca se concatena al prompt del modelo de vídeo. `source_spans` registra desplazamientos de caracteres en el texto fuente para que editar el guion actualice solo los clips afectados conservando los campos que hayas editado manualmente;
+- **Redacción por episodio**: Los guiones largos se redactan episodio a episodio directamente a partir del texto fuente completo de cada episodio, pasando por una validación determinista acotada y una única comprobación semántica independiente antes de guardarse.
 
-Los proyectos no tienen un «modo narración», «modo drama» o «modo anuncio» separado. Un mismo episodio puede contener segmentos de interpretación junto a segmentos de voz en off y de escaparate.
+## 5. Rutas de ejecución de clips {#video-production-routes}
 
-## 5. Dos métodos de generación de vídeo para segmentos {#video-production-routes}
+Cada `ClipOrder` deduce automáticamente su ruta `route` (`auto`) a partir de sus ranuras de entrada o fija una explícitamente. Nunca es un interruptor a nivel de proyecto, puede cambiarse en cualquier momento y se pueden mezclar rutas distintas dentro de un mismo episodio.
 
-Cada segmento elige exactamente un método de generación de vídeo. Zai lo decide por segmento en el plano de producción; no es un interruptor a nivel de proyecto y no existe la restricción de «no se puede cambiar después de crearlo».
+### 5.1 Guiado por fotogramas inicial/final (`frames`) {#storyboard-image-route}
 
-### 5.1 Guiado por guion gráfico {#storyboard-image-route}
+Genera o utiliza primero un fotograma inicial (y un fotograma final opcional) y guía después al modelo de vídeo a partir de esos fotogramas.
 
-Primero se genera un fotograma inicial de guion gráfico para el segmento y luego se genera el vídeo a partir de ese fotograma.
+- La composición y la continuidad del fotograma inicial son las más controlables, y revisar el fotograma inicial detecta problemas pronto;
+- Ideal para escenas de diálogo, encuadres principales de producto, control del fotograma inicial en planos largos y clips que requieren una puesta en escena precisa.
 
-- La composición es la más controlable y revisar el fotograma inicial detecta problemas pronto;
-- Adecuado para escenas de diálogo, encuadres precisos de producto, control inicial de planos secuencia y segmentos con bloqueo y composición exactos.
+### 5.2 Guiado por multirreferencia (`references`) {#reference-video-route}
 
-### 5.2 Guiado por referencia {#reference-video-route}
+Pasa las imágenes compartidas de `ClipAsset` (hojas de personaje, imágenes de ubicación, fotos de atrezo o producto) directamente a un modelo de vídeo multirreferencia sin necesitar un fotograma inicial de guion gráfico.
 
-No se genera fotograma inicial de guion gráfico; las imágenes de referencia de personajes, lugares, objetos o productos de la biblia se pasan directamente al modelo de vídeo.
+- Menos pasos y un anclaje más directo sobre la identidad del personaje o producto;
+- La composición es menos controlable que en la generación guiada por fotogramas;
+- Depende del soporte multirreferencia del modelo; la cantidad y los tipos de imágenes permitidos varían según el modelo.
 
-- Menos pasos y un anclaje más directo a la identidad del personaje o del producto;
-- La composición es menos controlable que con la generación guiada por guion gráfico;
-- Depende de la capacidad multirreferencia del modelo; el número y los tipos de imágenes de referencia varían según el modelo.
+Ideal para demostraciones de producto y clips donde la coherencia de identidad es prioritaria y las exigencias de composición son moderadas.
 
-Adecuado para escaparates de producto y segmentos donde la coherencia de identidad es lo primero y los requisitos de composición son modestos.
+### 5.3 Texto a vídeo (`t2v`) {#text-to-video-route}
 
-## 6. Audio {#voice-and-audio}
+Genera el vídeo directamente a partir del `prompt` del clip sin ranuras de imagen; ideal para planos generales atmosféricos, transiciones o escenas sin apariciones fijas de personajes o productos.
 
-- **Diálogo**: las voces las genera directamente el modelo de vídeo.
-- **Narración**: un proyecto tiene un único método de entrega de narración, que eliges en los Parámetros del episodio, bajo «Ajustes del proyecto»:
-  - **Doblar en posproducción** (predeterminado): el corte final no contiene voz de narración, y grabas tú mismo la voz en off después de exportar;
-  - **Voz TTS**: la plataforma sintetiza la voz en off para los segmentos de narración; puedes elegir el modelo de voz de narración, la voz y la velocidad en «Ajustes del proyecto».
-- El TTS se aplica solo a los segmentos con texto de narración; cuando un lote es todo diálogo, la opción TTS no aparece.
-- La plataforma no genera música de fondo.
+## 6. Audio y pulido de Cut {#voice-and-audio}
 
-## 7. Iniciar y ejecutar la producción {#production-stages}
+- **Diálogo**: Las voces las generan directamente los modelos de vídeo con capacidad de audio.
+- **Narración**: Elige doblaje de posproducción (predeterminado) o voz en off TTS integrada (con ajustes de modelo, voz y velocidad) en **Ajustes del proyecto**.
+- **BGM / SFX / Foley / Canciones**: Genera música de fondo, efectos ambientales, foley de acción y canciones con letra directamente en el chat o en el lienzo.
+- **Pulido de `Cut`**: Las listas de montaje `Cut` admiten recortes, transiciones, mezcla de audio multipista (con atenuación automática de voz) y alineación de subtítulos basada en ASR, conservando todo ello en las exportaciones a MP4 y en los paquetes de Jianying.
 
-### 7.1 Confirmación de producción {#production-start}
+## 7. Inicio y ejecución de la producción {#production-stages}
 
-Cuando el plan está listo, Zai entrega un presupuesto de producción: número de segmentos, segundos de vídeo, número de guiones gráficos, número de fichas de referencia, saldo actual y cualquier cosa no incluida. Después de que lo apruebes, el presupuesto se registra en la conversación del proyecto y los pasos dentro de ese presupuesto se ejecutan automáticamente.
+### 7.1 Presupuesto real en USD y confirmación de producción {#production-start}
 
-Puedes empezar solo con una parte del trabajo, por ejemplo «rueda primero el episodio 1» o «rueda solo los dos primeros segmentos»; el presupuesto cubre únicamente esos segmentos, y cada paso posterior se mantiene dentro de ese alcance. Cuando esa parte termine, pide a Zai que continúe con el resto.
+Cuando el plan y los `ClipOrder` están listos, Zai solicita precios en tiempo real y presenta un presupuesto real en USD que detalla el número de clips, la duración de vídeo, las hojas de recursos/fotogramas, el total exacto en USD y el saldo actual. Una vez que lo apruebas, una única transacción de base de datos registra tu autorización, crea un `ClipRun`, encola las tareas con dependencias DAG y reserva el gasto por tarea antes de que la producción avance automáticamente.
 
-### 7.2 Lotes y episodios {#batches-and-episodes}
+Puedes empezar solo con una parte del trabajo, por ejemplo «rueda primero el episodio 1», «rueda solo los dos primeros clips» o «genera primero solo las hojas de recursos». El presupuesto cubre únicamente ese alcance y, al terminar, puedes pedirle a Zai que continúe con el resto.
 
-- Un **lote** es la unidad de producción: la plataforma divide los segmentos en varios lotes y, una vez que el guion, los guiones gráficos y los vídeos de un lote están terminados, pasa al siguiente lote.
-- Un **segmento** es la unidad de producción más pequeña dentro de un lote.
-- Un **episodio** es la unidad de entrega: la plataforma corta cada episodio a partir de la secuencia de segmentos según la duración objetivo, aterrizando en un gancho de final de episodio cuando es posible; un episodio se monta solo cuando todos sus segmentos están listos, y los límites de episodio ya publicados se congelan.
+### 7.2 Ejecuciones de producción, clips y Cut {#batches-and-episodes}
 
-La pestaña «Resumen» del espacio de trabajo muestra el progreso en cinco estaciones —«Plan y guion / Fichas de referencia / Guiones gráficos / Vídeos / Corte final»— y las páginas de «Guiones gráficos» y lotes te permiten previsualizar, revisar y corregir lote a lote.
+- Una **ejecución de producción (`ClipRun`)** es la unidad de ejecución y control: cada inicio aprobado crea un `ClipRun` cuyas hojas y fotogramas previos se orquestan mediante una cola DAG. Puedes pausar, reanudar o cancelar en cualquier momento: reanudar continúa las tareas restantes sin cobrarlas dos veces y cancelar detiene únicamente las tareas no enviadas liberando sus reservas de gasto.
+- Una **orden de clip (`ClipOrder`)** es la unidad mínima de producción y repetición.
+- Un **montaje (`Cut`)** es la unidad de ensamblaje y entrega: los episodios o vídeos completos se ordenan en un `Cut`. La exportación de MP4, subtítulos y paquetes editables siempre apunta a un `cut_id`; si falta algún clip, la plataforma enumera explícitamente los clips ausentes y pide confirmación en lugar de omitir segmentos en silencio.
 
-## 8. Estado de los recursos {#artifact-currency}
+En el espacio de trabajo puedes seguir el progreso en el guion (incluida la comparación con el texto fuente), los recursos y la línea de tiempo de clips, cambiar versiones de toma y exportar los vídeos de cada episodio.
 
-La plataforma determina el estado de un recurso a partir de las entradas con las que se generó:
+## 8. Estado de los artefactos {#artifact-currency}
 
-- **actual**: coherente con el plan, el guion y las versiones seleccionadas actuales;
-- **obsoleto**: el recurso aún se puede previsualizar y exportar, pero las entradas relacionadas han cambiado desde que se generó;
-- **faltante**: todavía no hay un recurso utilizable y es necesario generarlo;
-- **bloqueado**: una referencia o registro tiene un problema que debe corregirse primero; la plataforma no lo tratará como faltante ni pagará automáticamente para regenerarlo.
+La plataforma determina la vigencia de los artefactos estrictamente a partir de los **hashes de requisitos (`spec_hash`)** y los **hashes de contenido de materiales (`materials`, incluidos los resúmenes SHA-256 de las imágenes de referencia y los fotogramas finales previos; nunca las fechas de modificación de archivos)**:
 
-La generación por lotes rellena solo los elementos faltantes por defecto; los recursos actuales y obsoletos se conservan. Después de que cambies las instrucciones, los personajes o el guion, la interfaz muestra cuántos recursos «son anteriores al contenido actual»; para actualizar un segmento concreto, pide a Zai que lo ruede de nuevo en la conversación. Un recurso que las comprobaciones automáticas consideren con un problema de nivel Bloqueante no se trata como resultado utilizable, aunque su estado sea actual u obsoleto.
+- **Listo (actual)**: Coherente con la especificación actual del clip, los materiales de referencia y la toma seleccionada;
+- **Desactualizado**: El artefacto aún se puede previsualizar y exportar, pero los prompts o recursos de referencia relacionados cambiaron desde que se generó;
+- **Faltante**: Todavía no existe ningún artefacto utilizable y hace falta generarlo;
+- **Bloqueado**: Fallaron las comprobaciones automáticas o un bloqueo sin resolver impide su uso; la plataforma no lo tratará como faltante ni pagará automáticamente para regenerarlo.
 
-## 9. Comprobaciones y reparación automáticas {#checks-and-repair}
+Iniciar la producción completa únicamente los elementos faltantes de forma predeterminada; los resultados actuales y desactualizados se conservan. Tras editar prompts, hojas de personaje o el guion, la interfaz marca los clips desactualizados afectados; para actualizar un clip, pídele a Zai en la conversación que lo repita: la plataforma nunca cobra repeticiones automáticamente. Ningún resultado con un fallo de comprobación de nivel `Blocker` se trata como utilizable.
 
-Después de generar cada recurso multimedia, la plataforma lo comprueba automáticamente. El veredicto es aprobado, suspendido u omitido (por ejemplo, cuando no hay nada con qué comparar); una omisión nunca se hace pasar por una aprobación.
+## 9. Comprobaciones automáticas y repeticiones dirigidas {#checks-and-repair}
+
+Cada vez que se guarda un artefacto multimedia, la plataforma ejecuta comprobaciones objetivas sin modelo. Cada veredicto es **superado**, **fallido** u **omitido** (por ejemplo, cuando no se declara una imagen de anclaje); un resultado omitido nunca se hace pasar por superado:
 
 | Comprobación | Nivel | Descripción |
 | --- | --- | --- |
-| Integridad del medio | Bloqueante | Las pistas o la duración del archivo no coinciden con la solicitud |
-| Fotogramas negros | Bloqueante | Los fotogramas totalmente negros ocupan una proporción demasiado grande |
-| Anclaje al guion gráfico | Bloqueante | El primer fotograma del vídeo no guarda relación esencial con la imagen del guion gráfico |
-| Silencio | Advertencia | La mayor parte del audio está en silencio |
-| Presencia de personaje | Advertencia | Un personaje que debería aparecer no está en el encuadre |
-| Maquetación de la ficha de personaje | Advertencia | La ficha de personaje no sigue la maquetación requerida |
-| Adaptación mecánica | Advertencia | La adaptación del guion copia el texto original de forma demasiado mecánica |
+| Integridad multimedia | Blocker | Las pistas del contenedor o la duración no coinciden con la solicitud |
+| Fotogramas negros | Blocker | Los fotogramas completamente negros representan una proporción demasiado alta |
+| Anclaje del fotograma inicial | Blocker | El primer fotograma del vídeo no guarda relación esencial con el fotograma inicial entregado al proveedor |
+| Silencio | Warning | La mayor parte del audio está en silencio |
 
-Solo un fallo definitivo de nivel Bloqueante hace que un recurso sea inutilizable. Los fallos de comprobación de vídeo y audio se reparan automáticamente: cada reparación cambia las entradas (por ejemplo, una nueva semilla aleatoria, referencias más firmes o una duración más corta) y, cuando el mismo problema alcanza el límite de reparaciones, la reparación se detiene y la decisión vuelve a ti. La maquetación de la ficha de personaje y la adaptación mecánica no se corrigen necesariamente cambiando la semilla, así que pasan directamente a ti para decidir si regenerar o revisar.
+Solo un fallo definitivo de nivel Blocker hace que un artefacto no sea utilizable. La revisión visual asíncrona se ejecuta por separado como alertas no intrusivas sin consumir ranuras de vídeo ni activar repeticiones de pago automáticas.
 
-También puedes volver a rodar un segmento de forma proactiva: di en la conversación qué segmento y cómo cambiarlo, y Zai muestra una comparación antes → después del cambio; tras tu confirmación, solo se rehace ese segmento. Los nuevos rodajes y las reparaciones usan un presupuesto de retrabajo separado del presupuesto de producción. La «Revisión de candidatos» lista las versiones candidatas del mismo segmento por puntuación, y puedes seleccionar y fijar una, devolverla o generar otra.
+Para ajustar cualquier clip que no te convenza, dile a Zai qué clip y qué cambiar, o lanza una repetición dirigida (**Rehacer**). Cada repetición muestra primero un presupuesto y un resumen explícitos y produce una nueva versión de toma que puedes comparar y alternar en la línea de tiempo de clips. Tu versión seleccionada está protegida por un contador de secuencia monótono para que las tareas antiguas aún en curso nunca sobrescriban tu elección.
 
 ## 10. Puntos de confirmación {#review-gates}
 
-Zai avanza automáticamente por defecto y se detiene a pedir tu confirmación solo en dos tipos de situaciones:
+Por defecto, Zai avanza de forma automática y se detiene para pedirte confirmación solo en dos tipos de situaciones:
 
 | Situación | Ejemplos |
 | --- | --- |
-| Gastar dinero o consumir recursos de forma irreversible | El presupuesto de producción, pasos que superan el presupuesto de producción, presupuesto de retrabajo insuficiente, cancelar o revertir la producción |
-| Sobrescribir trabajo que ya has hecho | Reescribir un guion que editaste a mano, sobrescribir un estilo visual o una definición de recurso existente, eliminar una apariencia que ya tiene ficha de personaje |
+| Gastar dinero o consumir recursos de forma irreversible | Presupuestos de producción, presupuestos de repeticiones dirigidas, pasos que superan una autorización aprobada, cancelar una producción |
+| Sobrescribir trabajo que ya has realizado | Sobrescribir un archivo fuente existente, reescribir una propuesta o un ClipOrder que editaste manualmente, reemplazar un estilo visual o una definición de recurso existente |
 
-Acciones como analizar el texto original, organizar recursos, planificar lotes, escribir el guion por primera vez y cambiar el título y la sinopsis se ejecutan directamente, y Zai te avisa cuando terminan. La confirmación aparece in situ, encima del campo de chat, y cualquier confirmación que gaste dinero muestra siempre el importe en USD; si envías un mensaje nuevo mientras se muestra una tarjeta de confirmación, la tarjeta se anula y Zai empieza de nuevo con la nueva petición.
+Acciones como analizar el texto fuente, organizar recursos compartidos, redactar los `ClipOrder` iniciales y actualizar el título y la sinopsis se ejecutan directamente, y Zai te avisa al terminar. La confirmación aparece en el mismo lugar, encima del cuadro de chat, y cualquier confirmación que implique un gasto muestra siempre el importe exacto en USD; si envías un mensaje nuevo mientras hay una tarjeta de confirmación visible, la tarjeta anterior queda anulada y Zai vuelve a empezar con la nueva solicitud.
 
 ## 11. Prácticas de coherencia {#consistency-practices}
 
 ### Personajes {#consistency-characters}
 
-- Mantén fijas la edad, el peinado, la complexión y las descripciones básicas de la ropa;
-- Da a los personajes principales rasgos claramente distinguibles entre sí;
-- Cuando la historia necesite un cambio de vestuario, añade una apariencia y elígela segmento a segmento en el guion, en lugar de describirla de forma improvisada en las instrucciones.
+- Mantén fijas las descripciones de edad, peinado, complexión y vestimenta principal;
+- Da rasgos claramente diferenciables a los distintos personajes principales;
+- Cuando la historia requiera un cambio de vestuario, registra un recurso de aspecto variante bajo el mismo `group` y haz referencia explícita a su `@[key]` en el prompt del `ClipOrder` en lugar de describir cambios de ropa improvisados.
 
 ### Escenas {#consistency-scenes}
 
-- Crea recursos de referencia para las escenas importantes, fijando la disposición espacial y el mobiliario principal;
-- Dentro del mismo tramo de historia, evita cambios de iluminación y de hora del día frecuentes e innecesarios.
+- Crea recursos `location` compartidos para las escenas importantes, fijando la distribución espacial y el mobiliario principal;
+- Dentro de un mismo tramo de la historia, evita cambios frecuentes e innecesarios de iluminación y momento del día.
 
-### Objetos y productos {#consistency-props}
+### Atrezo y productos {#consistency-props}
 
-- Crea recursos de objeto para los elementos clave de la historia;
-- Para productos, prefiere fotos reales desde varios ángulos;
+- Crea recursos `prop` compartidos para los objetos clave de la historia;
+- Para productos, prioriza fotos reales desde varios ángulos;
 - No dejes que el modelo rellene por su cuenta textos, logotipos o estructuras importantes;
-- Cuando notes que los detalles se desvían, vuelve a rodar el segmento correspondiente en lugar de taparlo con segmentos posteriores.
+- Cuando notes desviaciones en los detalles, lanza una repetición dirigida sobre el clip afectado en lugar de intentar disimularlo en clips posteriores.
 
 ## 12. Mantener el retrabajo bajo control {#cost-control-practices}
 
-- Rueda primero unos pocos segmentos para validar el estilo y después amplía el alcance;
-- Confirma las fichas de personaje y las apariencias antes de generar guiones gráficos y vídeos en bloque;
-- Si un único segmento tiene un problema, vuelve a rodar solo ese segmento en lugar de reiniciar todo el episodio;
-- Usa «Fijar versión actual» cuanto antes en las versiones que quieras conservar, para que no se sustituyan al regenerar.
+- Rueda primero unos pocos clips para validar el estilo y amplía después el alcance;
+- Genera primero las hojas de recursos (`images_only`) para confirmar el aspecto de personajes y ubicaciones antes de iniciar la producción masiva de vídeo;
+- Si un solo clip tiene un problema, repite únicamente ese clip en lugar de reiniciar todo el episodio;
+- Selecciona cuanto antes tu versión de toma preferida en la línea de tiempo para evitar ambigüedades al exportar.
 
 ## 13. Definición de terminado {#definition-of-done}
 
 Un episodio o vídeo corto se considera terminado solo cuando cumple al menos las siguientes condiciones:
 
-- El plan y el guion están confirmados;
-- Las fichas de personaje y las apariencias de los personajes principales están confirmadas;
-- Ningún segmento tiene un fallo de comprobación de nivel Bloqueante;
-- Los personajes y los productos no muestran una desviación de identidad evidente, y los segmentos fluyen con naturalidad entre sí;
+- La propuesta creativa, la comparación con la fuente y los `ClipOrder` están confirmados;
+- Las hojas de recursos y aspectos de los personajes principales están confirmados;
+- Ningún clip tiene un fallo de comprobación de nivel Blocker;
+- Los personajes y productos no muestran desviaciones evidentes de identidad y los clips enlazan entre sí con naturalidad;
 - La narración y los subtítulos se han revisado;
-- El vídeo final se reproduce y se descarga con normalidad.
+- El vídeo final exportado desde el `Cut` se reproduce y descarga con normalidad.

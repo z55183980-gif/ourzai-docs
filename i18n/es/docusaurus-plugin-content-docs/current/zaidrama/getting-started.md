@@ -1,212 +1,161 @@
 ---
 id: getting-started
-title: Tutorial de introducción a ZaiDrama
-description: El recorrido completo en ZaiDrama desde una sola frase, pasando por la finalización de un plan con Zai, la confirmación de la producción y la recepción del vídeo terminado.
+title: Primeros pasos con ZaiDrama
+description: "Pasa de un prompt o un guion a un vídeo exportado en ZaiDrama: propuesta creativa, recursos compartidos, ClipOrder, presupuestos previos, repeticiones dirigidas y exportación de Cut."
 sidebar_position: 1
 update_docs: engine-a
 ---
 
-# Tutorial de introducción a ZaiDrama {#getting-started}
+# Primeros pasos con ZaiDrama {#getting-started}
 
-Este tutorial te guía en la creación de tu primer drama corto en ZaiDrama (una aplicación de creación de dramas cortos con IA, <https://zaidrama.com>): partiendo de una sola frase o de un guion, refinando tus requisitos hasta convertirlos en un plan con Zai, confirmando el presupuesto de producción y recibiendo un vídeo terminado descargable. Solo tienes que abrir el sitio web e iniciar sesión; no es necesario instalar software ni configurar claves de API de terceros.
+Esta guía te acompaña en la creación de tu primer vídeo en ZaiDrama (<https://zaidrama.com>): partiendo de un prompt, imágenes de referencia o una novela/guion, dando forma al plan con Zai, aprobando un presupuesto real en USD y exportando un MP4 terminado o un paquete editable de proyecto de Jianying. Inicia sesión en la web o en las aplicaciones nativas: no necesitas claves de API de terceros.
 
-## Qué vas a conseguir {#what-you-will-build}
+## Qué vas a construir {#what-you-will-build}
 
-Al terminar este tutorial podrás:
+1. Inicia sesión con tu cuenta unificada de la plataforma;
+2. Empieza un proyecto a partir de un prompt, imágenes de referencia o un archivo de novela/guion;
+3. Organiza una propuesta creativa, recursos compartidos y `ClipOrder` con Zai, o crea directamente en el lienzo integrado del proyecto;
+4. Revisa un presupuesto en USD en tiempo real e inicia la producción;
+5. Sigue el progreso, compara versiones de tomas y lanza repeticiones dirigidas;
+6. Exporta archivos MP4, subtítulos o paquetes editables de Jianying desde una lista de montaje `Cut`.
 
-1. Registrarte e iniciar sesión en la cuenta unificada de la plataforma;
-2. Crear un proyecto en la página de inicio con una frase, un fragmento de novela o guion, o imágenes de referencia;
-3. Desarrollar una propuesta creativa, un modelo de mundo y un plan de producción con Zai en una sola conversación;
-4. Confirmar el presupuesto de producción y dejar que Zai avance por lotes en guiones gráficos, vídeos y el montaje final;
-5. Seguir el progreso en Resumen y en las páginas de guiones gráficos y lotes, y volver a rodar localmente cualquier segmento con el que no quedes satisfecho;
-6. Previsualizar y descargar el vídeo terminado y el paquete editable.
+## Tiempo y coste {#time-and-cost}
 
-## Tiempo y coste estimados {#time-and-cost}
-
-- Tanto chatear con Zai para planificar como generar imágenes, vídeo y audio se descuentan del mismo saldo en USD según el uso real (crear el proyecto en sí no tiene coste adicional). La planificación en el chat se ejecuta directamente sin tarjetas de confirmación, mientras que la generación multimedia muestra presupuestos previos según tus Permisos de ejecución.
-- El tiempo de generación del vídeo depende del número de segmentos, de la cola de la plataforma y de los modelos utilizados.
-- Tu saldo, los importes retenidos y los detalles de facturación están disponibles en "Facturación y saldo" dentro del menú de cuenta; la tarjeta de confirmación que aparece antes de la producción indica claramente cuánto costará este rodaje.
-- Para tu primer intento, te recomendamos usar solo una pequeña cantidad de contenido, o decirle a Zai que "rode primero los dos primeros segmentos" para validar el estilo y los resultados antes de ampliar el alcance.
+- Chatear con Zai y generar imágenes, vídeos y audio consumen del mismo saldo en USD de pago por uso (crear un proyecto es gratis). La planificación y el análisis de fuentes se ejecutan directamente; la generación multimedia de pago muestra un presupuesto previo antes de cobrar.
+- El tiempo de generación depende del número de clips, los modelos elegidos y la carga de la cola.
+- Consulta el saldo disponible, el gasto reservado y los cargos detallados en **Facturación y saldo** dentro del menú de cuenta.
+- En tu primera prueba, empieza en pequeño (por ejemplo, «rueda los dos primeros clips» o «genera primero las hojas de personaje») antes de escalar.
 
 ## 1. Regístrate e inicia sesión {#create-account}
 
-### 1.1 Regístrate o inicia sesión {#sign-in}
+### 1.1 Inicia sesión o crea una cuenta {#sign-in}
 
-En la página de inicio, haz clic en "Empezar a crear" o en "Iniciar sesión / Registrarse":
+Haz clic en **Empezar a crear** o en **Iniciar sesión / Registrarse** en la página principal:
 
-- **Iniciar sesión**: introduce tu correo electrónico o nombre de usuario y tu contraseña en el modal de inicio de sesión.
-- **Registrarse**: en la página "Crea tu cuenta ZAI", regístrate con un código de verificación enviado por correo; la contraseña debe tener al menos 6 caracteres e incluir letras y números.
-- **Olvidé mi contraseña**: haz clic en "¿Olvidaste tu contraseña?" dentro del modal de inicio de sesión para restablecerla con un código de verificación por correo.
-- **Entrar desde la plataforma ZAI**: en ourzai.com, haz clic en "Espacio de creación" para entrar; si ya tienes una sesión iniciada válida, no tendrás que volver a introducir la contraseña.
+- **Iniciar sesión**: Usa correo electrónico/nombre de usuario y contraseña, o OAuth de terceros.
+- **Registrarse**: Verifica tu correo en la página de creación de cuenta (la contraseña debe tener al menos 6 caracteres con letras y números).
+- **Contraseña olvidada**: Restablécela con un código de verificación por correo desde el cuadro de inicio de sesión.
+- **Desde ourzai.com**: Haz clic en **Creative Studio** para entrar directamente si ya tienes la sesión iniciada.
 
-ZaiDrama y la plataforma ZAI comparten la misma cuenta, de modo que una cuenta registrada en el sitio web oficial o en la consola para desarrolladores puede iniciar sesión directamente. Si tu sesión caduca o se requiere una verificación de seguridad, sigue las indicaciones de la página para volver a iniciar sesión. Para una guía completa sobre cuentas y saldos, consulta [Cuenta, saldo y soporte](../platform/account.md).
+ZaiDrama comparte una única cuenta con la plataforma ZAI. Consulta [Cuenta, saldo y soporte](../platform/account.md).
 
 ### 1.2 Menú de cuenta {#account-services}
 
-El menú de cuenta situado en la esquina inferior izquierda de la barra lateral ofrece lo siguiente:
+El menú de cuenta en la esquina inferior izquierda de la barra lateral te ofrece:
 
-| Entrada | Función |
+| Entrada | Propósito |
 | --- | --- |
-| Facturación y saldo | Muestra tu saldo actual en USD en línea; haz clic para ver el saldo disponible, los detalles de facturación, el historial de compras y recargar |
-| Centro de recompensas | Recompensas por inicio de sesión diario y recompensas por referidos |
-| Tema claro / oscuro | Alternar entre apariencia clara y oscura |
-| Idioma | Cambiar el idioma de la interfaz |
-| Ajustes | Perfil, gestión de almacenamiento, preferencias generales y actualizaciones de escritorio, permisos de ejecución, Tokens de acceso (para que herramientas externas y clientes MCP accedan a ZaiDrama; distintos de las claves de API de la consola para desarrolladores) y guía inicial |
+| Facturación y saldo | Consulta el saldo disponible en USD, el gasto reservado, el historial de transacciones y recarga |
+| Recompensas | Recompensas por inicio de sesión diario y referidos |
+| Tema claro / oscuro | Cambia la apariencia |
+| Idioma | Cambia el idioma de la interfaz (8 idiomas integrados) |
+| Ajustes | Perfil, gestión de almacenamiento, preferencias generales y actualizaciones de escritorio, permisos de ejecución, tokens de acceso personal (para MCP) y guía de inicio |
 
-El menú de cuenta en la esquina inferior izquierda de la barra lateral ofrece «Facturación y saldo» y recarga en todas las páginas (incluido el espacio de trabajo del proyecto); la insignia de saldo de la barra superior solo aparece en Inicio y Activos globales. Si aparece una tarjeta de confirmación con saldo insuficiente, también puedes hacer clic directamente en su botón «Recargar» y continuar tras el pago. Para asistencia humana, contacta con el soporte en línea desde «Ayuda y comentarios» en el menú de cuenta.
+Puedes recargar desde el menú de cuenta en cualquier página, o directamente desde una tarjeta de confirmación con saldo bajo. Si necesitas ayuda, utiliza **Ayuda y comentarios** para contactar con soporte.
 
-## 2. Crea un proyecto desde la página de inicio {#start-conversation}
+## 2. Empieza desde la página de inicio {#start-conversation}
 
-### 2.1 Di lo que quieres crear {#creative-intent}
+### 2.1 Describe lo que quieres {#creative-intent}
 
-La página de inicio muestra un saludo según la hora del día encima del cuadro de entrada, con tres cápsulas de intención debajo —**"Drama corto", "Comercio electrónico" e "Imagen y vídeo"**— junto con el cajón de lienzo libre. Elige una cápsula de intención para empezar desde un punto de partida habitual o escribe cualquier propuesta directamente en el cuadro de entrada:
+Escribe tu objetivo directamente en el cuadro de entrada de la página de inicio o elige un inicio rápido:
 
-- Una idea para una historia o un único objetivo creativo;
-- Un fragmento de novela, un guion, un esquema o la presentación de un producto;
-- Tus requisitos de estilo artístico, duración, relación de aspecto o público objetivo.
+- Una idea para una historia o un brief comercial;
+- Un fragmento de novela, un guion, un esquema o detalles de un producto;
+- Preferencias de estilo, duración, relación de aspecto, público o audio.
 
-Si quieres generar imágenes o vídeos independientes con total libertad en un grafo de nodos, abre el cajón de lienzo libre desde la página de inicio para entrar en [Lienzo creativo](./canvas.md).
+### 2.2 Adjunta material fuente {#source-intake}
 
-### 2.2 Adjunta materiales {#source-intake}
+Adjunta archivos mediante el botón de adjuntar, arrastrando y soltando o pegando:
 
-Añade archivos adjuntos con el botón del clip en el cuadro de entrada, arrastrando y soltando, o pegando:
+- **Imágenes**: PNG, JPG, WebP (hasta 5 MB cada una, máximo 5 por mensaje) para referencias de personajes, ubicaciones o productos.
+- **Archivos de novela / guion**: `.txt`, `.md`, `.docx`, `.epub`, `.pdf` (hasta 50 MB cada uno, máximo 5 por mensaje), que se guardan como archivos fuente del proyecto.
+- **Textos largos pegados**: Pegar texto largo (~800+ caracteres o 16+ líneas) lo contrae en una tarjeta de texto fuente; haz clic en **Editar en línea** si prefieres editarlo como mensaje normal.
 
-- **Imágenes**: PNG, JPG, WebP, hasta 5 MB por imagen y hasta 5 imágenes a la vez. Las imágenes se muestran a Zai y sirven como referencias de personajes, escenas o productos.
-- **Archivos de novela / guion**: `.txt`, `.md`, `.docx`, `.epub`, `.pdf`, hasta 50 MB por archivo y hasta 5 archivos a la vez. Tras enviarlos, se guardan como texto fuente del proyecto.
-- **Texto largo pegado**: al pegar un bloque largo de texto (unos 800 caracteres, 16 líneas o más), este se pliega automáticamente en una tarjeta de "Texto pegado", que también se guarda como texto fuente y cuenta como un hueco de archivo; si no quieres que ocurra, haz clic en "Volver a editar el cuerpo del texto".
+Un solo mensaje admite hasta 20 000 caracteres; adjunta los manuscritos más largos como archivos. Los PDF escaneados requieren OCR primero y los archivos `.doc` heredados deben convertirse a `.docx`.
 
-Un único mensaje del cuadro de entrada tiene un límite de 20 000 caracteres; adjunta como archivo los contenidos más largos. Los PDF escaneados no tienen texto extraíble y deben pasarse primero por OCR; convierte los archivos `.doc` heredados a `.docx` antes de subirlos.
+### 2.3 El primer mensaje crea el proyecto {#create-project}
 
-### 2.3 Al enviar se crea el proyecto {#create-project}
+Al enviar tu primer mensaje se crea el proyecto inmediatamente y se abre el espacio de trabajo del proyecto. Una única conversación continua con Zai acompaña al proyecto desde la planificación hasta la exportación, y Zai le pone nombre automáticamente en cuanto lee tus materiales.
 
-Cuando envías tu primer mensaje, ZaiDrama crea un proyecto y te lleva a la página del proyecto, donde tu mensaje y los archivos adjuntos continúan en la conversación con Zai dentro del proyecto. La página de inicio no guarda el historial de chat por separado; cada proyecto tiene exactamente una conversación con Zai que abarca desde las discusiones de planificación hasta el vídeo terminado. El proyecto se inicia como "Proyecto sin título" y Zai lo renombra después de leer el texto fuente.
+## 3. Dentro del espacio de trabajo del proyecto {#project-workspace}
 
-## 3. Conoce la página del proyecto {#project-workspace}
+La página del proyecto tiene dos paneles coordinados:
 
-La página del proyecto se divide en tres áreas:
+- **Izquierda: conversación con Zai** — da indicaciones, responde tarjetas de pregunta, aprueba presupuestos y solicita repeticiones. Cada acción y recibo queda registrado en este hilo.
+- **Derecha: banco de trabajo** — redimensionable y plegable, con acceso directo al lienzo integrado del proyecto, archivos fuente, recursos compartidos, línea de tiempo de clips, ajustes del proyecto, además de documentos y diseños interactivos creados por Zai.
 
-- **Área principal: conversación con Zai**. Aquí haces peticiones, respondes preguntas y confirmas presupuestos; Zai informa aquí de lo que ha hecho en cada paso.
-- **Lado derecho: banco de trabajo**. Redimensionable arrastrando y plegable. Permite cambiar entre pestañas como **"Recursos", "Resumen", "Configuración", "Guiones gráficos", "Documentos", "Productos", "Lienzo" y "Ajustes del proyecto"** (la anterior "Información del proyecto" y los "Ajustes del proyecto" ahora están unificados en "Ajustes del proyecto"; "Productos" aparece cuando el proyecto incluye activos de producto). Cada página se abre como una pestaña del banco de trabajo.
-- **Lado izquierdo: esquema del progreso de producción**. Muestra la etapa actual entre "Preproducción / Guion / Preparación de recursos / Producción episodio a episodio / Entrega final".
+## 4. Da forma al plan con Zai {#confirm-project}
 
-Al entrar por primera vez en un proyecto, el banco de trabajo abre automáticamente la página correspondiente a la etapa actual de Zai; después, tú decides entre qué páginas alternar. La etiqueta de estado del centro de la barra superior (por ejemplo, "Produciendo · Guiones gráficos 8/11" o "Necesita tu decisión") te devuelve a Resumen con un solo clic.
+### 4.1 Revisión de fuentes y tarjetas de pregunta {#script-review}
 
-## 4. Finaliza el plan con Zai {#confirm-project}
+Cuando adjuntas una novela o un guion, Zai identifica personajes, vestuarios, ubicaciones, atrezo y ritmo de episodios, y señala vacíos de continuidad o contradicciones evidentes. Siempre que una decisión creativa necesite tu criterio, aparece una tarjeta de pregunta encima del cuadro de chat: haz clic en una opción, pulsa una tecla numérica o escribe tu propia respuesta.
 
-### 4.1 Revisión del guion y preguntas {#script-review}
+### 4.2 Propuesta creativa, recursos compartidos y ClipOrder {#choose-content-mode}
 
-Si has proporcionado una novela o un guion, Zai lo lee primero y realiza una revisión del guion: identifica episodios que faltan, agujeros lógicos, personajes sin función y giros sin motivación (hasta 5 elementos, cada uno con el texto original y una corrección sugerida) y después pregunta si quieres hacer cambios.
+Zai estructura tu proyecto en cuatro capas editables:
 
-Cuando Zai necesita que tomes una decisión, muestra una tarjeta de pregunta que se sitúa encima del cuadro de entrada: las opciones pueden estar marcadas como "Recomendada" y puedes seleccionarlas con las teclas numéricas o pulsar Esc para omitirla. Si ninguna de las opciones encaja, escribe tu respuesta en el cuadro de entrada; sigue contando como respuesta. Cuando se hacen varias preguntas a la vez, la tarjeta incluye una opción "Otro…" para responder a una pregunta concreta de forma individual. Seleccionar una opción como "Tengo un guion / novela" te lleva al cuadro de entrada, donde puedes pegar el texto o hacer clic en + para subir un archivo.
+- **Propuesta creativa (`CreativeBrief`)**: Intención, público, plataforma, duración, tono y restricciones;
+- **Recursos compartidos (`ClipAsset`)**: Personajes (con varios vestuarios vinculados mediante `group`), ubicaciones, atrezo y audio de referencia;
+- **Órdenes de clip (`ClipOrder`)**: Un prompt de línea de tiempo por clip que hace referencia a los recursos mediante `@[key]`, una ruta de ejecución (`frames`, `references` o `t2v`), líneas opcionales de diálogo/narración y rangos del texto fuente;
+- **Listas de montaje (`Cut`)**: Orden de los clips, recortes, pistas de audio y destinos de exportación.
 
-### 4.2 El plan de tres capas {#choose-content-mode}
+Elige el estilo visual (por ejemplo, fotorrealista, drama 3D o drama 2D) y la relación de aspecto en **Ajustes del proyecto**. Analizar el texto fuente, organizar recursos y redactar los `ClipOrder` iniciales se ejecutan directamente; la generación de pago o sobrescribir trabajo editado manualmente siempre pide confirmación. Consulta [Flujo de trabajo creativo](./workflows.md).
 
-Zai organiza tus requisitos en un plan editable de tres capas:
+### 4.3 Presupuesto en tiempo real y confirmación de producción {#proposal-gate}
 
-- **Propuesta creativa**: qué crear, para quién, dónde se publicará, qué duración debe tener y qué tono usar;
-- **Modelo de mundo**: personajes (identidad y apariencia), escenas, atrezo, productos, estilo visual y reglas de continuidad;
-- **Plan de producción**: división de la obra en segmentos, cada uno con tipo, duración, personajes implicados y dirección visual y de audio.
+Cuando los `ClipOrder` están listos, una tarjeta de confirmación muestra el presupuesto en USD en tiempo real: cantidad de clips, segundos de vídeo, hojas de recursos/fotogramas, total exacto y saldo restante. Al aprobarla, se inicia un `ClipRun` transaccional en la cola de dependencias.
 
-Los proyectos no requieren elegir por adelantado un modo como "drama corto / narración / anuncio", ni tampoco seleccionar de antemano una vía de "guion gráfico / imagen de referencia": cada segmento decide su propia ruta de producción, y una misma obra puede combinar enfoques. Después de que importes una novela o un guion, Zai también recomienda un estilo de proyecto (realista, drama cómico 3D o drama cómico 2D), con el realista como opción predeterminada.
+Puedes acotar cualquier ejecución de forma selectiva («genera solo las hojas de personaje», «rueda primero el episodio 1» o «solo los dos primeros clips»). Enviar un nuevo mensaje mientras hay una tarjeta de confirmación abierta anula la tarjeta anterior y vuelve a calcular el presupuesto.
 
-En las acciones de planificación y chat, como organizar el plan, analizar el texto fuente o escribir el primer borrador del guion, Zai las completa directamente sin mostrar tarjetas de confirmación multimedia (se descuentan del saldo según el uso del chat). Solo muestra una tarjeta de confirmación cuando necesita sobrescribir contenido que hayas editado manualmente o al iniciar generaciones multimedia de pago según tus permisos. Consulta [Flujos de trabajo creativos](./workflows.md) para más detalles.
+## 5. Revisa fuentes, recursos y ClipOrder {#review-script-assets}
 
-### 4.3 Adopción del plan y confirmación de producción {#proposal-gate}
+### 5.1 Comparación con la fuente {#script-documents}
 
-Cuando el plan toma forma, aparece un banner de confirmación encima de la conversación:
+Inspecciona los manuscritos subidos junto a los `ClipOrder` redactados (mostrando la cobertura de la fuente y las líneas sin adaptar), sube archivos fuente adicionales o edita directamente las especificaciones de cada clip. Tus campos editados manualmente están protegidos frente a sobrescrituras silenciosas.
 
-- **Adoptar plan de producción**: cuando el guion o las imágenes de recursos aún no están listos, adopta primero el plan; este paso no genera coste.
-- **Confirmación de producción**: el título de la tarjeta indica "La producción costará $N" (USD). Haz clic en "Ver detalles" para consultar el número de segmentos, los segundos de vídeo, el número de guiones gráficos, el número de imágenes de escenario, así como el cambio en el saldo y los elementos no incluidos (como los rehacer). Después de hacer clic en "Aprobar y comenzar la producción", este presupuesto se asigna al proyecto actual y los pasos incluidos en ese presupuesto avanzan automáticamente sin interrumpirte uno a uno.
+### 5.2 Recursos compartidos y aspectos {#asset-review}
 
-Puedes rodar solo una parte del proyecto: dile a Zai "roda primero el episodio uno" o "roda solo los dos primeros segmentos", y el presupuesto cubrirá únicamente esos segmentos; todos los guiones gráficos y vídeos posteriores se mantendrán dentro de ese alcance.
+Los recursos se organizan en personajes, ubicaciones, atrezo y audio, y pueden reutilizarse entre proyectos mediante la biblioteca de recursos global:
 
-Si hay una tarjeta de confirmación pendiente y escribes un mensaje nuevo en el cuadro de entrada, la tarjeta queda anulada y Zai vuelve a empezar basándose en tus nuevos requisitos.
+- **Personajes y aspectos**: La hoja del aspecto principal fija la identidad, mientras que los vestuarios alternativos comparten el mismo `group` para mantener la coherencia facial;
+- **Desactualización por hash de contenido**: Actualizar una hoja o un prompt marca como desactualizados solo los clips afectados, sin sobrescribirlos en silencio ni cobrar repeticiones automáticamente.
 
-## 5. Revisa documentos y recursos {#review-script-assets}
+## 6. Sigue la producción y lanza repeticiones dirigidas {#run-production}
 
-### 5.1 Documentos {#script-documents}
+### 6.1 Progreso en la línea de tiempo {#production-gates}
 
-La página "Documentos" del banco de trabajo muestra "Documentos originales" y guiones agrupados por "Lote N"; cada lote contiene la "Fuente del lote" y el "Guion oficial". Haz clic en "Subir archivo fuente" para añadir más materiales.
+La línea de tiempo de clips y los recibos del chat muestran en tiempo real los estados en cola, en ejecución, listo y fallido de cada clip.
 
-Abre el guion oficial para ver el contenido de cada segmento. Cuando un personaje tiene varios vestuarios, cada segmento debe tener uno seleccionado en el desplegable "Vestuario"; los segmentos sin selección muestran "No seleccionado" y deben corregirse antes de generar los guiones gráficos.
+### 6.2 Pausar, reanudar y cancelar {#task-status}
 
-Los guiones los escribe directamente Zai, y puedes revisarlos y modificarlos en cualquier momento; si más adelante Zai necesita sobrescribir contenido que has editado, te pedirá tu consentimiento primero.
+Indícale a Zai en el chat que pause, reanude o cancele un `ClipRun` activo. Reanudar continúa las tareas inacabadas sin cobrarlas dos veces; cancelar detiene solo las tareas aún no enviadas y libera sus reservas. Los trabajos de vídeo enviados se recuperan automáticamente entre actualizaciones de la plataforma.
 
-### 5.2 Personajes, escenas y atrezo {#asset-review}
+### 6.3 Repeticiones dirigidas y versiones de toma {#rerun-and-versions}
 
-La página "Biblioteca de recursos" agrupa los elementos por personajes, escenas y atrezo, y permite filtrar, añadir elementos nuevos o reutilizar recursos de otros proyectos mediante "Seleccionar de la biblioteca de recursos":
+Pídele a Zai que ajuste cualquier clip o haz clic en **Rehacer**. Tras confirmar el presupuesto, solo ese clip se regenera como una nueva versión de toma, y puedes comparar o cambiar entre versiones en cualquier momento en la línea de tiempo.
 
-- **Imágenes de referencia de personajes**: una por personaje, que incluye un primer plano de cabeza y hombros más planos de cuerpo entero de frente, perfil y espalda; sirven como ancla de identidad para todas las generaciones posteriores.
-- **Vestuarios**: un personaje puede tener varios vestuarios (pelo, parte de arriba, parte de abajo, zapatos, accesorios). Las variantes distintas del vestuario principal usan la imagen de referencia del vestuario principal como ancla de identidad, por lo que la imagen de referencia del vestuario principal debe generarse primero.
-- **Voz**: puedes definir un audio de referencia para un personaje o generar un clip mediante conversión de texto a voz.
-- **Historial de versiones**: las imágenes de recursos, los guiones gráficos y los vídeos admiten "Cambiar a esta versión"; después de "Bloquear versión actual", los resultados regenerados solo pasan a los candidatos históricos y no sustituyen a la versión actual.
+Cada artefacto multimedia generado pasa comprobaciones objetivas automáticas (integridad del contenedor, fotogramas negros, silencio, anclaje del fotograma inicial); los defectos bloqueantes se marcan con claridad en lugar de tratarse como resultados utilizables.
 
-Las entradas que añadas en la biblioteca de recursos se comunican automáticamente a Zai. Cuando cambian las definiciones de los recursos, los guiones gráficos y vídeos ya generados no se sobrescriben silenciosamente; en su lugar, se marcan como "anteriores al contenido actual", y tú decides si rehacerlos o no.
+## 7. Pulido y exportación {#preview-and-export}
 
-## 6. Sigue la producción {#run-production}
+En la vista `Cut`, puedes:
 
-### 6.1 Resumen y estado {#production-gates}
+- Previsualizar el episodio o vídeo completo con audio multipista (diálogo, narración, BGM, SFX/foley), transiciones y subtítulos;
+- Ajustar recortes, transiciones, mezcla de audio (con atenuación automática) y estilo/alineación de subtítulos;
+- **Exportar MP4**: Renderiza el `Cut` a MP4; si faltan clips, se enumeran explícitamente para tu confirmación en lugar de omitirse en silencio;
+- **Exportar paquete de Jianying**: Descarga un paquete editable de proyecto con vídeo, audio multipista y subtítulos;
+- **Exportar archivo del proyecto**: Descarga un ZIP completo del proyecto (recursos, lienzo y archivos fuente) desde **Ajustes del proyecto** como copia de seguridad.
 
-Una vez iniciada la producción, la pestaña "Resumen" muestra el progreso en tiempo real:
+## 8. Modelos y ajustes {#provider-boundary}
 
-- **Progreso por estación**: las cinco estaciones: Plan y guion, Imágenes de escenario, Guiones gráficos, Vídeos y Montaje final;
-- **Necesita tu decisión**: por ejemplo, un paso ha superado su presupuesto y espera confirmación, o una estación tiene varios elementos fallidos;
-- **Últimos resultados**: el contenido recién generado lleva un marcador "Nuevo".
+Selecciona entre los modelos de imagen, vídeo y audio disponibles en la plataforma desde **Ajustes del proyecto** y el panel de generación del lienzo, junto con la resolución, relación de aspecto, voz de narración y estilo de subtítulos. El modelo de chat de Zai lo gestiona la plataforma. Consulta [Modelos y capacidades](./models.md).
 
-Cada paso de la conversación informa de los resultados mediante una tarjeta de entrega, como "Generar vídeo · Completado", "Usando presupuesto de producción", "Tiempo transcurrido …"; los fallos parciales indican "M de N fallaron, el resto completado".
-
-### 6.2 Página de lote {#task-status}
-
-La producción avanza por lotes: cuando todos los guiones gráficos y vídeos de un lote están listos, se pasa al siguiente lote. La barra de título de la página "Lotes" permite alternar entre el lote anterior y el siguiente, y ofrece dos vistas:
-
-- **Previsualización** (predeterminada): reproduce este lote de forma continua, con el guion de rodaje desplazándose línea a línea de forma sincronizada; cada segmento permite inspeccionar la instrucción enviada al modelo de vídeo, con pistas de vídeo y audio separadas debajo. Los segmentos fallidos indican el motivo y ofrecen "Reintentar".
-- **Revisar y editar**: el vídeo compilado de este lote, el estado de producción, los personajes del lote, las imágenes de los guiones gráficos, la revisión de candidatos y los clips de vídeo.
-
-Para pausar, reanudar o cancelar la producción, solo tienes que decírselo a Zai en la conversación. Los estados de las tareas incluyen En cola, En curso, Completada, Fallida, Cancelada e Interrumpida. Cuando la plataforma se reinicia, los vídeos ya enviados a los servicios de modelos siguen esperando resultados; un pequeño número de tareas de imagen en curso puede marcarse como interrumpido y debe regenerarse individualmente.
-
-### 6.3 Rodajes locales {#rerun-and-versions}
-
-Si no quedas satisfecho con un segmento, di claramente en la conversación qué segmento quieres cambiar y cómo (por ejemplo, "haz que parezca más fría en el segmento 3"). Zai ofrece una comparación de antes y después; una vez que confirmes, solo se rehace el vídeo de ese segmento.
-
-- Los rodajes repetidos y las revisiones automáticas se descuentan de un presupuesto de rehacer independiente y no consumen el presupuesto de producción; si el presupuesto de rehacer es insuficiente, aparece otra tarjeta de confirmación.
-- El resultado que no supera la validación automática se revisa automáticamente; si el mismo problema alcanza el límite de revisiones, se te devuelve para que decidas.
-- La "Revisión de candidatos" enumera las versiones candidatas por puntuación, con opciones para "Seleccionar y bloquear", "Rechazar", "Generar otra" o "Revisar según sugerencia".
-
-Los cambios que hagas directamente en el banco de trabajo (como cambiar de versión o volver a compilar) dejan un registro en la conversación, de modo que Zai los conoce antes de hablar la próxima vez.
-
-## 7. Previsualiza y descarga {#preview-and-export}
-
-La sección "Vídeo compilado de este lote", en la parte superior de la vista "Revisar y editar" de la página del lote, ofrece:
-
-- Previsualización del vídeo compilado con un conmutador para activar o desactivar los "Subtítulos del montaje final";
-- "Descargar" para el vídeo terminado;
-- "Historial de versiones" para ver montajes compilados anteriores, con "Actual" marcando la versión en uso;
-- "Volver a compilar".
-
-El reproductor del segmento de vídeo ofrece:
-
-- Para los segmentos con narración, alternar entre "Corte de audio original" y "Superposición de texto a voz";
-- "Descargar paquete editable": un zip con el vídeo, el audio de narración, los subtítulos (`.vtt` / `.srt`) y un archivo de descripción, para editarlos después en otro software de vídeo.
-
-El tamaño, la posición, el color y la fuente de los subtítulos se ajustan en "Ajustes del proyecto → Estilo de subtítulos" y se aplican a partir de la siguiente compilación.
-
-Para hacer una copia de seguridad de un proyecto completo, usa **"Exportar paquete del proyecto"** en "Ajustes del proyecto" para descargar un archivo ZIP con los recursos, lienzos y documentos del proyecto. Te recomendamos descargar los vídeos terminados y los materiales que necesites conservar a largo plazo.
-
-## 8. Modelos y parámetros {#provider-boundary}
-
-La pestaña "Ajustes del proyecto" unifica la información del proyecto y los parámetros del episodio, y ofrece dos modos:
-
-- **Modo automático**: elige solo la "Calidad de vídeo" (Rápida / Estándar / Alta calidad) y la relación de aspecto (Vertical 9:16 / Horizontal 16:9); la plataforma decide el modelo.
-- **Modo Pro**: elige el modelo y la resolución según el caso de uso (imagen a vídeo, referencia a vídeo, texto a imagen, imagen a imagen), con la opción predeterminada "Seguir enrutamiento global"; también puedes establecer si se genera audio y el estilo del proyecto.
-
-En ambos modos puedes configurar directamente en "Ajustes del proyecto" el método de entrega de la narración (voz en off de posproducción o voz en off TTS), el modelo, la voz y la velocidad de la narración, así como el estilo de subtítulos. El modelo conversacional que usa Zai lo configura la plataforma y no puede ser seleccionado por los usuarios.
-
-Los modelos seleccionables provienen únicamente de los candidatos actualmente abiertos en la plataforma. Cuando una capacidad no está disponible, una tarea falla o la facturación parece incorrecta, comprueba primero el motivo del fallo en la conversación; si no se resuelve, contacta con atención al cliente en línea mediante "Ayuda y comentarios". Nunca pegues ninguna clave de API ni contraseña en la conversación.
+Si falla un trabajo o tienes una duda de facturación, revisa el recibo de fallo en el chat o contacta con soporte desde **Ayuda y comentarios**.
 
 ## 9. Próximos pasos {#next-steps}
 
-- Lee [Flujos de trabajo creativos](./workflows.md) para aprender sobre segmentos, lotes, validación automática y puntos de confirmación;
-- Lee [Lienzo creativo](./canvas.md) para conocer los lienzos independientes y de proyecto, además de la colaboración en tiempo real;
-- Lee [Modelos y capacidades](./models.md) para entender los límites de cada caso de uso y las políticas de modelos;
-- Lee [MCP para Claude Code y Codex](./mcp.md) para conectar agentes de programación con IA a ZaiDrama mediante tokens de acceso;
-- Consulta las [Preguntas frecuentes](./faq.md) si encuentras problemas con la cuenta, la producción o las descargas.
+- Lee [Flujo de trabajo creativo](./workflows.md) para conocer las rutas de `ClipOrder`, las comprobaciones y los puntos de confirmación;
+- Lee [Lienzo creativo](./canvas.md) para la creación multimodal basada en nodos y la colaboración en tiempo real;
+- Lee [Modelos y capacidades](./models.md) para conocer los casos de uso y las políticas de modelos sin restricciones;
+- Lee [MCP para Claude Code y Codex](./mcp.md) para controlar ZaiDrama desde agentes de programación con IA;
+- Consulta las [Preguntas frecuentes](./faq.md) para resolver problemas y obtener respuestas rápidas.

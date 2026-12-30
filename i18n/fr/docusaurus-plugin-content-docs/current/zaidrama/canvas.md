@@ -1,105 +1,91 @@
 ---
 id: canvas
-title: "Canevas créatif"
-description: "Le canevas créatif ZaiDrama : canevas autonomes et de projet, génération sur les nœuds, Zai sur la toile, collaboration multijoueur en temps réel, espaces d’équipe et partage."
+title: Canevas créatif
+description: "Le Canevas créatif intégré aux projets ZaiDrama : génération nodale d'images, de vidéos, d'audio et de texte, Zai unifié du projet, historique des versions, collaboration en temps réel et partage en lecture seule."
 sidebar_position: 3
 update_docs: engine-b
 ---
 
 # Canevas créatif {#canvas}
 
-La Canevas créatif est une toile infinie où vous pouvez librement organiser des idées, des références et des résultats générés. Vous pouvez générer des images, des vidéos, du texte et de la parole directement sur des nœuds, transmettre une image au nœud suivant pour poursuivre le travail, ou demander à Zai sur la toile de modifier des images et de créer des vidéos pour vous. Elle est particulièrement adaptée pour tester des styles, créer des concept arts, peaufiner un plan unique ou réaliser une courte vidéo ne nécessitant pas de script complet.
+Le Canevas créatif est un espace nodal infini intégré à chaque projet ZaiDrama. Organisez vos références, générez des images, des vidéos, de l'audio et du texte directement sur des nœuds, chaînez les sorties vers des nœuds en aval ou collaborez avec Zai directement sur le canevas — que vous exploriez des styles visuels, travailliez des plans autonomes ou prépariez des ressources pour une production complète.
 
-## 1. Relation entre les toiles et les projets {#canvas-and-projects}
+## 1. Canevas et projets {#canvas-and-projects}
 
-- **Canevas autonomes et liés aux projets** : vous pouvez créer des canevas autonomes indépendants de tout projet pour explorer des styles ou produire des vidéos courtes isolées, ou ouvrir un canevas lié au projet dans l’onglet « Canevas » de l’établi afin de collaborer avec les ressources et documents du projet.
-- Un canevas ne remplace pas le pipeline de production par script et par lots : il repose sur l’orchestration libre par nœuds pour l’idéation, la validation de concepts, le peaufinage d’un plan ou la réalisation de courtes vidéos autonomes.
-- Les deux se connectent via la **bibliothèque de ressources globale** : les images d’une toile peuvent être envoyées avec « Enregistrer dans la bibliothèque de ressources », et un projet les réutilise avec « Depuis la bibliothèque » sur sa page Configuration / Bibliothèque de ressources ; l’onglet « Ressources » dans la barre latérale de la toile peut également placer du contenu de la bibliothèque de ressources sur la toile.
+- **Intégré à chaque projet** : chaque projet s'ouvre avec un onglet **Canevas** dans l'établi, partageant les mêmes fichiers sources, ressources et contexte de projet — aucun espace isolé séparé à gérer.
+- **Fil Zai unifié** : le panneau Zai du canevas partage la même conversation et le même environnement d'exécution que le Zai du projet, conservant tout le contexte lorsque vous passez du chat au canevas et à la timeline.
+- **Pipeline vidéo et ressources unifié** : les nœuds vidéo du canevas utilisent le même pipeline de production `ClipOrder` que les clips de série, et tout visuel ou audio du canevas peut être enregistré dans la bibliothèque de ressources globale pour être réutilisé d'un projet à l'autre.
 
-Utilisez un projet lorsque vous devez tourner une histoire complète sous forme de mini-série en plusieurs épisodes ; utilisez une toile lorsque vous souhaitez d’abord expérimenter librement avec des visuels, ou simplement créer quelques vidéos autonomes.
+## 2. Gérer, importer et exporter {#manage-canvases}
 
-## 2. Création et gestion des toiles {#manage-canvases}
+Recherchez, changez et organisez tous vos canevas depuis la liste des projets. Depuis la barre supérieure du canevas, vous pouvez :
 
-Cliquez sur « Canevas créatif » dans la barre latérale pour ouvrir la liste des toiles. La première fois que vous arrivez sans aucune toile, une toile vierge s’ouvre directement.
-
-La liste est regroupée en « Aujourd’hui / 7 derniers jours / Plus tôt », et chaque carte montre ce qui se trouve sur la toile. Dans la liste, vous pouvez :
-
-- Rechercher des noms de toiles ou du contenu depuis la barre supérieure ;
-- Créer une « Nouvelle toile », ou « Dupliquer » une toile existante ;
-- « Importer » une toile au format zip, ou « Exporter » une toile au format zip (lorsqu’un paquet importé n’est pas reconnu, seuls ses médias sont importés) ;
-- « Sélectionner » plusieurs toiles pour les exporter ou les supprimer en masse ;
-- Renommer et supprimer des toiles.
-
-Les toiles sont nommées automatiquement à partir de leur contenu : la première fois que du texte est placé sur une toile, elle est nommée d’après le premier nœud, et après que Zai a créé quelque chose sur la toile, elle est nommée d’après la demande de ce tour. Un nom que vous avez modifié vous-même n’est jamais écrasé. Une toile vierge que vous fermez sans rien faire est automatiquement supprimée et ne reste pas dans la liste.
-
-Chaque toile s’ouvre dans un nouvel onglet du navigateur. Les toiles sont enregistrées automatiquement, et la barre supérieure affiche « Enregistré / Enregistrement… / Non enregistré » ; si la même toile est modifiée dans deux fenêtres en même temps et que les modifications entrent en conflit, vous êtes averti par « Conflits avec les modifications dans une autre fenêtre ».
+- importer ou exporter des packages ZIP de canevas (les archives ZIP non reconnues importent tout de même leurs fichiers médias) ;
+- suivre l'état de la sauvegarde automatique (« Enregistré / Enregistrement… / Non enregistré ») avec détection de conflits entre fenêtres simultanées ;
+- ouvrir **Historique des versions** pour prévisualiser, nommer, restaurer ou dupliquer des instantanés.
 
 ## 3. Nœuds et connexions {#nodes}
 
-La barre d’outils fournit :
+La barre d'outils comprend :
 
-- **Sélectionner / Main** : sélectionner des nœuds ou faire défiler la toile ;
-- **Ajouter des nœuds** : Texte, Image, Vidéo, Audio ; plusieurs nœuds peuvent être placés dans un groupe ;
-- **Téléverser des fichiers** : PNG, JPG, WEBP, MP4, WEBM, MP3, WAV ; images jusqu’à 20 Mo, vidéos jusqu’à 200 Mo, audio jusqu’à 30 Mo ;
-- **Utiliser des ressources existantes** : choisir parmi les contenus que vous avez téléversés ou générés précédemment ;
-- **Préréglages** : par exemple « Assistant scénario » et « Rotation de personnage », qui disposent en une seule fois un ensemble de nœuds couramment utilisés ;
-- **Paramètres de la toile** : rapport hauteur/largeur par défaut, résolution d’image par défaut, style d’arrière-plan et « Effacer la toile ».
+- **Sélectionner / Main** : sélectionner des nœuds ou déplacer le canevas ;
+- **Ajouter des nœuds** : nœuds texte, image, vidéo et audio, avec prise en charge du regroupement ;
+- **Téléverser des fichiers** : PNG, JPG, WEBP, MP4, WEBM, MP3, WAV (images ≤ 20 Mo, vidéos ≤ 200 Mo, audio ≤ 30 Mo) ;
+- **Utiliser un média existant** : choisir depuis les médias du projet ou la bibliothèque de ressources globale ;
+- **Préréglages** : configurations de nœuds en un clic, comme un générateur de script ou des planches de rotation de personnage ;
+- **Paramètres du canevas** : format d'image par défaut, résolution, style d'arrière-plan et **Effacer le canevas**.
 
-Une connexion entre nœuds représente une relation d’entrée : reliez un nœud image à un nœud vidéo, et il devient la première image ou la référence de la vidéo.
+Les liens définissent les entrées de l'amont vers l'aval : relier un nœud image à un nœud vidéo le transmet comme image de début ou ressource de référence. La barre latérale gauche propose les onglets **Canevas**, **Bibliothèque de ressources** et **Prompts**.
 
-La barre latérale comporte trois onglets : « Toile », « Ressources » et « Invites ». « Invites » contient les collections publiques et votre propre bibliothèque d’invites « Mes invites ».
-
-## 4. Génération sur les nœuds {#generate}
+## 4. Générer sur les nœuds {#generate}
 
 Sélectionnez un nœud pour ouvrir son panneau de génération :
 
-| Générer | Paramètres |
+| Type | Contrôles et capacités |
 | --- | --- |
-| Générer une image | Modèle, résolution, nombre d’images, rapport hauteur/largeur, style ; lorsque le rapport hauteur/largeur est défini sur « Auto », le rapport le plus proche de la première image de référence est utilisé |
-| Générer une vidéo | Prend en charge texte vers vidéo, première image, première et dernière image et mode référence (plusieurs images de référence, plus vidéo et audio de référence sur les modèles compatibles) ; une seule image peut servir de première image ou d’élément de référence, désigné par `@` ; le cadrage de la première image dépend du modèle (suit l’image ou recadre au rapport choisi) ; résolution, durée et option audio selon le modèle |
-| Écrire du texte | Quoi écrire |
-| Parole | Voix, vitesse |
+| Image | Modèle, résolution, quantité, format d'image (« Auto » s'aligne sur la première image de référence) et style |
+| Vidéo | Texte vers vidéo, image de début, images de début/fin et multi-références (plusieurs images de référence, ainsi que vidéo/audio de référence sur les modèles compatibles) ; utilisez `@` pour attribuer les rôles des ressources ; ajustez la résolution, la durée et l'activation audio selon les capacités du modèle |
+| Audio | Génération unifiée pour la voix off (TTS), la musique de fond (BGM), les effets sonores (SFX), les bruitages (foley) et les chansons avec paroles — avec lecture intégrée et affichage plein écran des paroles dans l'Audio Lightbox |
+| Texte | Instructions de rédaction faisant référence aux nœuds texte ou image connectés |
 
-Une fois la génération terminée, les actions rapides sur le nœud vous permettent de continuer avec « Créer une vidéo », « Créer une image », « Voix off (Voiceover) » ou « Plan suivant ».
+Une fois la génération terminée, les actions flottantes du nœud vous permettent de poursuivre avec **Générer une vidéo**, **Générer une image**, **Voix off** ou **Continuer au plan suivant**.
 
-Les nœuds image fournissent également des outils tels que décrire comme invite, recadrer, diviser, agrandir, restaurer, nouvel angle, saisir la première image / l’image actuelle / la dernière image d’une vidéo, et enregistrer dans la bibliothèque de ressources. Parmi ceux-ci, le recadrage, la division et l’agrandissement s’exécutent dans le navigateur et sont gratuits.
+Les nœuds image et vidéo incluent également la rétro-ingénierie de prompt, le recadrage, le découpage, l'agrandissement (upscale), l'inpainting (retouche par masque), la génération multi-angles, la capture d'image vidéo (première / actuelle / dernière image) et l'enregistrement dans la bibliothèque. Le recadrage, le découpage et l'agrandissement s'exécutent localement sans frais.
 
-Les modèles de génération sélectionnables proviennent des candidats que la plateforme a ouverts pour chaque usage ; voir [Modèles et capacités](./models.md).
+Les modèles disponibles dépendent du catalogue actif de la plateforme — voir [Modèles et capacités](./models.md).
 
-## 5. Zai sur la toile {#canvas-zai}
+## 5. Zai sur le canevas {#canvas-zai}
 
-La fenêtre Zai dans le coin inférieur droit de la toile peut être déplacée et redimensionnée ; double-cliquez dessus pour la ramener dans le coin inférieur droit. Elle peut voir cette toile et peut également la modifier pour vous :
+Le panneau flottant Zai sur le canevas reste synchronisé avec le fil de votre projet :
 
-- **Portée** : lorsque des nœuds sont sélectionnés, elle travaille uniquement sur les « N sélectionnés » ; sinon, elle travaille sur la « Toile entière » ;
-- **Consulter le contenu** : elle peut consulter les images, vidéos et fichiers audio des nœuds ;
-- **Recherche web** : elle effectue des recherches sur le web lorsque nécessaire, et ce qu’elle récupère n’est utilisé que comme matériel de référence ;
-- **Mémo** : Zai lit le mémo en haut du panneau à chaque tour, et vous comme Zai pouvez le modifier ; les paramètres par défaut de la toile tels que le rapport hauteur/largeur, le style et la résolution sont automatiquement reportés sur les nouvelles toiles, il n’est donc pas nécessaire de les écrire dans le mémo ;
-- **Annuler ce tour** : annulez en un clic toutes les modifications apportées par Zai à la toile lors de ce tour.
+- **Portée** : agit sur les nœuds sélectionnés lorsqu'une sélection est active, ou sur l'ensemble du canevas sinon ;
+- **Compréhension multimodale** : inspecte les nœuds image, vidéo et audio ainsi que les documents du projet ;
+- **Recherche web** : recherche des informations en direct si nécessaire et cite ses références ;
+- **Mémo** : mémo persistant en haut du panneau, lu à chaque tour et modifiable aussi bien par vous que par Zai ;
+- **Annuler ce tour** : annule en un clic toutes les modifications structurelles apportées au canevas par Zai lors d'un tour.
 
-La toile Zai ne présuppose pas que vous réalisez une mini-série ; écrire des histoires, créer des affiches et créer des images de produit fonctionnent également. Le modèle de discussion qu’elle utilise est configuré par la plateforme.
+### 5.1 Confirmation de génération {#approval}
 
-### 5.1 Confirmer avant de générer {#approval}
+Chaque fois que Zai déclenche une génération facturable nécessitant une approbation, une carte de confirmation affiche le coût estimé en USD et les paramètres avant tout débit (avec un bouton direct **Recharger** si le solde est insuffisant). Gérez les seuils dans **Paramètres → Autorisations d'exécution** :
 
-Lorsque Zai déclenche une génération payante nécessitant une confirmation, il épingle une carte de confirmation en bas indiquant le coût estimé (en USD) et les paramètres ; rien n’est soumis ni facturé avant votre clic sur Confirmer. En cas de solde insuffisant, la carte propose un bouton direct « Recharger » et actualise votre solde automatiquement après le paiement. Cliquez sur « Voir sur la toile » pour prévisualiser les nœuds concernés. Les règles de confirmation sont gérées dans « Paramètres → Autorisations » :
+- **Toujours demander** : exige une confirmation avant chaque action facturable ou sensible.
+- **Auto (par défaut)** : lorsque le solde est suffisant, les petits appels image/audio jusqu'à 0,50 $ et les vidéos uniques jusqu'à 0,10 $ sur une fenêtre glissante de 24 heures s'exécutent automatiquement ; les tâches plus importantes, les lots, les relances, les remplacements de modèle verrouillé et les modèles sans restriction non approuvés demandent toujours confirmation.
+- **Pleine vitesse** : exécute automatiquement la génération d'images, de vidéos et d'audio dans la limite de votre plafond budgétaire glissant sur 24 heures ; les actions dépassant ce plafond ou les actions sensibles demandent toujours confirmation.
+- Les actions irréversibles (suppression de nœuds, effacement du canevas) demandent toujours confirmation. Les clics manuels sur les boutons de génération des nœuds ne sont pas régis par les niveaux d'autorisation de l'agent.
 
-- **Vérification** : demande une confirmation avant chaque génération payante et action sensible.
-- **Auto (par défaut)** : lorsque le solde est suffisant, les petites générations d’image/audio jusqu’à 0,50 $ et les vidéos uniques jusqu’à 0,10 $ sur une fenêtre glissante de 24 heures s’exécutent automatiquement ; les dépassements, lots, relances dans le même tour, remplacements d’un modèle verrouillé et modèles sans restriction non autorisés demandent toujours une confirmation.
-- **Turbo** : exécute automatiquement images, vidéos et audio dans un plafond glissant personnalisé sur 24 heures ; les dépassements et actions sensibles restent soumis à confirmation.
-- Les actions irréversibles telles que la suppression de nœuds ou l’effacement de la toile nécessitent toujours une confirmation (les clics manuels sur les nœuds de la toile ne dépendent pas des niveaux de l’agent).
+## 6. Historique des versions {#history}
 
-## 6. Historique {#history}
+Ouvrez **Historique des versions** dans la barre supérieure pour prévisualiser, nommer ou restaurer des instantanés :
 
-« Historique » dans la barre supérieure vous permet de prévisualiser, nommer ou restaurer des instantanés de la toile :
+- des instantanés sont enregistrés automatiquement pendant l'édition ainsi qu'avant les suppressions, restaurations ou modifications de Zai ;
+- les instantanés nommés sont conservés de manière permanente ;
+- restaurez sur place ou enregistrez comme nouvelle copie du canevas.
 
-- La plateforme conserve automatiquement des versions périodiquement pendant que vous modifiez ; elle en conserve également une avant la suppression de contenu, avant la restauration d’une version et avant que Zai ne modifie la toile ;
-- Les versions que vous créez avec « Enregistrer la version » et que vous nommez ne sont pas nettoyées automatiquement ;
-- Vous pouvez « Restaurer cette version » ou « Enregistrer comme nouvelle toile ».
-
-## 7. Collaboration, espaces d’équipe et partage {#share}
+## 7. Collaboration, espaces d'équipe et partage {#share}
 
 Le Canevas créatif prend en charge à la fois la **collaboration multijoueur en temps réel** et le **partage public en lecture seule**, avec des autorisations distinctes :
 
-- **Collaboration en temps réel et commentaires par image** : plusieurs collaborateurs peuvent modifier simultanément les nœuds et les connexions en temps réel et laisser des commentaires de révision sur des images ou des nœuds.
-- **Espaces d’équipe et portefeuilles partagés** : organisez vos canevas partagés dans un espace d’équipe avec des **portefeuilles partagés d’équipe** optionnels et des **plafonds de dépenses** par membre (ou en utilisant le portefeuille personnel de chaque membre). Les conversations personnelles avec Zai restent privées.
-- **Liens de collaboration par rôle et invitations à usage unique** : invitez des collaborateurs via des liens basés sur les rôles (éditeur ou lecteur) ou des invitations à usage unique pour un contrôle d’accès plus fin.
-- **Liens publics en lecture seule** : générez un **lien en lecture seule** distinct depuis « Partager » dans la barre supérieure afin que toute personne disposant du lien puisse consulter la toile sans se connecter ni pouvoir la modifier. Vous pouvez « Révoquer le lien » à tout moment, avec effet immédiat.
+- **Collaboration en direct et commentaires par image** : plusieurs collaborateurs modifient ensemble les nœuds et les liens en temps réel et laissent des commentaires épinglés ou calés à l'image près ; chaque collaborateur conserve un contexte de conversation Zai personnel isolé.
+- **Espaces d'équipe et portefeuilles partagés** : organisez les canevas d'équipe dans un espace d'équipe avec un **Portefeuille partagé d'équipe** optionnel et des plafonds de dépenses par membre (ou payez depuis les portefeuilles individuels).
+- **Invitations par rôle et à usage unique** : générez des liens d'invitation éditeur/lecteur ou des liens à usage unique.
+- **Liens publics en lecture seule** : créez sous **Partager** un lien de consultation ne nécessitant aucune connexion, révocable à tout moment.
