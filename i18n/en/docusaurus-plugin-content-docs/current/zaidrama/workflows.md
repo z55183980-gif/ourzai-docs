@@ -1,39 +1,39 @@
 ---
 id: workflows
 title: Creative Workflow
-description: "How ZaiDrama goes from a request to a final cut: creative brief and structured work (bible, outline, segments & shots), automatic checks and repair, and confirmation points."
+description: "How ZaiDrama goes from a request to a final cut: creative brief, shared assets and unified ClipOrders, transactional production runs, automatic checks, and confirmation points."
 sidebar_position: 2
 update_docs: engine-b
 ---
 
 # Creative Workflow {#workflows}
 
-Describe the result you want as the director. Zai helps turn it into a production plan, then generates, checks, and revises the segments to deliver the finished video. This page explains the process, the decisions that need your approval, and ways to keep the result consistent.
+Describe the result you want as the director. Zai helps turn it into a creative brief, shared assets, and `ClipOrder`s, then generates, checks, and selectively retakes clips after you approve the quote, delivering the finished video from a `Cut` assembly playlist. This page explains the process, the decisions that need your approval, and ways to keep the result consistent.
 
 ## 1. Overview {#overview}
 
 ```mermaid
 flowchart TD
-    A["Idea / novel / screenplay / product"] --> B["Creative brief"]
-    B --> C["Work bible (characters, locations, props, style)"]
-    C --> D["Outline, segments & shots"]
-    D --> E["Production confirmation"]
-    E --> F["Automated production: asset sheets → storyboard frames (as needed) → segment videos"]
-    F --> G["Automatic checks"]
-    G -->|Issues found| H["Local repair / reshoot"]
+    A["Idea / novel / screenplay / product brief"] --> B["Creative brief (CreativeBrief)"]
+    B --> C["Shared assets (characters & looks, locations, props, audio)"]
+    C --> D["ProductionNotes (long-form as needed) & ClipOrders"]
+    D --> E["Real USD quote & production confirmation"]
+    E --> F["Transactional ClipRun: asset sheets → start/end frames (as needed) → clip videos"]
+    F --> G["Automatic checks & review alerts"]
+    G -->|Adjustments needed| H["Targeted retakes & version switching"]
     H --> G
-    G --> I["Final export and delivery"]
+    G --> I["Cut assembly export & delivery"]
 ```
 
 - A project has a single Zai conversation that runs from discussing the plan all the way to the final cut. There are no separate "creation stage" and "production stage" assistants.
-- The platform generates only the steps needed to reach the goal; artifacts that are already usable are not generated again.
+- Standalone videos, canvas videos, commercial spots, and multi-episode short dramas all run on the same unified `ClipOrder` pipeline; artifacts that are already usable are not generated again.
 - The whole process is visible to you: what each step did, what it cost, and what it produced are all recorded in the conversation and the workspace.
 
 ## 2. From conversation to project {#conversation-to-project}
 
 When you send your first message on the home page (optionally with images and novel / screenplay files), the platform creates the project and opens the project page. Creating a project has no separate fee; chatting with Zai to plan and generating images, video, and audio all draw from the same USD balance based on actual usage, while analyzing source text and discussing plans run directly without media confirmation cards.
 
-If you provide a novel or screenplay, Zai first checks for **blocking issues**: problems that would prevent viewers from following what happened (missing episode gaps, contradictions, unintroduced character or prop entrances, missing transitions between state changes, or unfilmable actions), each with a proposed fix so you can decide whether to adjust or film as written; minor polish does not block progress.
+If you provide a novel or screenplay, Zai extracts characters, locations, props, and episode pacing, and flags obvious gaps or contradictions that would confuse viewers so you can decide whether to adjust or film as written; minor polish does not block progress.
 
 After a novel or screenplay is imported, Zai also recommends a project style based on the story — Photorealistic, 3D drama, or 2D drama. Photorealistic is the default; you can change it in project settings.
 
@@ -41,21 +41,21 @@ After a novel or screenplay is imported, Zai also recommends a project style bas
 
 ### 3.1 Novel {#source-novel}
 
-Suited to novel adaptations, web-novel recap videos, and projects that need AI-assisted episode splitting. Zai identifies characters and their aliases, key scenes and props, story phases, and episode boundaries where the text can be split.
+Suited to novel adaptations, web-novel recap videos, and projects that need AI-assisted episode splitting. Long source texts first produce structured `ProductionNotes` — identifying characters and aliases, wardrobe looks, key locations and props, foreshadowing, and episode boundaries — cached by source SHA-256 with chunked resume support.
 
 Recommendations:
 
-- Do not upload an entire long novel the first time; validate the style with a chapter that forms a closed story arc first;
-- Expand the production scope only after the character sheets are confirmed.
+- Do not launch production on an entire long novel the first time; validate the style with a single episode or a few clips first;
+- Expand the production scope only after the character asset sheets are confirmed.
 
 ### 3.2 Finished screenplay {#source-screenplay}
 
 Suited to projects that already have dialogue, narration, and scene descriptions and want to keep the original manuscript as intact as possible. The principles are:
 
-- Keep dialogue and voiceover as close to verbatim as possible;
+- Keep dialogue and voiceover as close to verbatim as possible (with optional `must_exact` line verification);
 - Base the characters on the author's cast list and screenplay;
-- Supporting characters and extras with lines (for example "Guest A"), as well as unnamed people who appear repeatedly across segments, are registered as characters; crowds that appear only once without lines are written only into the shot descriptions and are not inflated into character assets;
-- The focus is normalization and shot production, not rewriting.
+- Supporting characters and extras with lines (for example "Guest A"), as well as unnamed people who appear repeatedly across clips, are registered as character assets; crowds that appear only once without lines are written only into the visual prompt and are not inflated into character assets;
+- The focus is turning the script into executable `ClipOrder`s, not rewriting the story.
 
 ### 3.3 Product material {#source-product-material}
 
@@ -65,117 +65,108 @@ Suited to product-promotion shorts, product demos, and short brand videos. Prepa
 - Core selling points, target audience, and claims that must not appear;
 - Brand visual requirements, target duration, and publishing platform.
 
-The product is saved as a product asset in the world model, and a "Products" page appears in the project. Establish stable product reference images first, then generate scenario-based segments.
+Product reference images are saved as shared `prop` assets in the project. Establish stable product reference images first, then generate scenario-based clips through `ClipOrder`s.
 
-## 4. Creative brief and structured work {#creative-plan}
+## 4. Creative brief and unified ClipOrders {#creative-plan}
 
-Zai organizes your request into a creative brief and a structured film work (bible + story layers), and you can ask for changes at any time:
+Zai organizes your request into a creative brief, shared assets, `ClipOrder`s, and `Cut` playlists, and you can ask for changes at any time:
 
 | Layer | Contents |
 | --- | --- |
-| Creative brief | Intent, goals, audience, platform, duration, tone, source material, brand requirements, call to action, and hard constraints. Multiple intents can coexist, for example "tell a story" while also "showcasing a product" |
-| Work bible | Characters and wardrobe looks, locations and states, props, products, visual style, and global continuity rules |
-| Outline, segments & shots | Episode beat outlines, segment duration, segment grammar, video route, and per-shot framing, camera motion, blocking, action, and dialogue line references |
+| Creative brief (`CreativeBrief`) | Intent, goals, audience, platform, duration, tone, source material, brand requirements, call to action, and hard constraints. Multiple intents can coexist rather than being mutually exclusive modes |
+| Shared assets (`ClipAsset`) | Four fixed types: `character`, `location`, `prop` (including products), and `audio`, paired with optional project-wide visual style notes |
+| Clip orders (`ClipOrder`) | The single source of truth for video generation: one timeline `prompt` referencing shared assets via `@[key]` placeholders, an execution `route`, optional `lines`, and `source_spans` |
+| Assembly playlists (`Cut`) | Clip ordering, trims, and optional audio tracks; MP4, subtitle, and editable bundle exports always target a `cut_id` |
 
 ### 4.1 Characters and looks {#characters-and-looks}
 
-A character is one identity plus one or more **looks**: face and body belong to the identity and are shared by all looks; clothing, hairstyle, and accessories belong to a look.
+A character can have one or more **looks**. Multiple outfits for the same character are registered as separate `character` assets linked by the same `group`:
 
-- The character sheet of the primary look is the character's identity anchor; each variant look gets its own character sheet using it as the reference.
-- Which look is worn in each segment is chosen explicitly by the script segment. If a character has multiple looks and a segment has not chosen one, that segment stops at the script step instead of automatically falling back to the primary look.
-- Redrawing the primary look's character sheet makes the variant character sheets stale; the affected scope is listed for you first.
+- The primary look's asset sheet serves as the character's identity anchor; variant looks share the same `group` to preserve face and build consistency;
+- Each `ClipOrder` explicitly references the exact look asset via `@[key]` in its prompt so wardrobe never drifts;
+- Updating the primary look's asset sheet marks dependent variant sheets and referencing clips stale by content hash, and shows the affected scope first.
 
-### 4.2 Segment types {#segment-grammar}
+### 4.2 Source-to-prompt and long-form drafting {#segment-grammar}
 
-Each segment has a type, and a single project can combine several types:
+Projects have no up-front "storytelling mode", "drama mode", or "ad mode". A single episode or video can freely combine dialogue performance, narration, product showcase, and montage clips:
 
-| Type | Suited to |
-| --- | --- |
-| Performance | Characters' dialogue and actions drive the story |
-| Voiceover | An off-screen voice narrates; the visuals serve the narrative and atmosphere |
-| Showcase | Highlighting the appearance of a product or object |
-| Demo | Showing how something is used or a process |
-| Interview | A person answers questions |
-| Talking head | A person speaks directly to the camera |
-| Montage | Many shots combined quickly to convey a span of time or an emotion |
-| Music visual | Visuals organized around the rhythm of music |
+- **Single timeline `prompt`**: Each `ClipOrder` holds one prompt body. Once all reference assets are ready, the compiler deterministically maps `@[key]` placeholders into the target model's native slot syntax — with **no default LLM rewrite** and **no silent truncation** (oversized prompts fail upfront during compilation/quoting). The prompt frozen on your confirmation card is the exact prompt sent to the video model;
+- **`lines` and `source_spans`**: `lines` are used strictly for subtitle export, speech-duration estimation, and review verification — never concatenated into the video model prompt. `source_spans` record source-text character offsets so script edits only update affected clips while preserving your manually edited fields;
+- **Per-episode drafting**: Long-form scripts are drafted episode by episode directly from the full episode source text, passing through bounded deterministic validation and a single independent semantic check before saving.
 
-Projects have no separate "storytelling mode", "drama mode", or "ad mode". A single episode can contain performance segments alongside voiceover and showcase segments.
+## 5. Clip execution routes {#video-production-routes}
 
-## 5. Two video generation methods for segments {#video-production-routes}
+Each `ClipOrder` derives its execution `route` automatically (`auto`) from its input slots or sets one explicitly. It is never a project-level switch, can be changed at any time, and different routes can be mixed within the same episode.
 
-Each segment chooses exactly one video generation method. Zai decides it per segment in the blueprint; it is not a project-level switch, and there is no "cannot be changed after creation" restriction.
+### 5.1 Start/end frame-guided (`frames`) {#storyboard-image-route}
 
-### 5.1 Storyboard-guided {#storyboard-image-route}
+Generates or uses an opening frame (and optional closing frame) first, then guides the video model from those frames.
 
-An opening storyboard frame is generated for the segment first, and the video is then generated using that frame as the first frame.
+- Composition and opening-frame continuity are the most controllable, and reviewing the start frame surfaces issues early;
+- Suited to dialogue scenes, hero product framing, opening-frame control for long takes, and clips needing precise blocking.
 
-- Composition is the most controllable, and reviewing the storyboard frame surfaces problems early;
-- Suited to dialogue scenes, hero product framing, opening-frame control for long takes, and segments that need precise blocking and composition.
+### 5.2 Multi-reference guided (`references`) {#reference-video-route}
 
-### 5.2 Reference-guided {#reference-video-route}
+Passes shared `ClipAsset` images (character sheets, location images, prop or product photos) directly to a multi-reference video model without requiring a storyboard start frame.
 
-No opening storyboard frame is generated; the reference images of characters, locations, props, or products from the work bible are passed directly to the video model.
+- Fewer steps and a more direct anchor on character or product identity;
+- Composition is less controllable than frame-guided generation;
+- Relies on the model's multi-reference support; the allowed image count and types vary by model.
 
-- Fewer steps, and a more direct anchor on character or product identity;
-- Composition is less controllable than with storyboard-guided generation;
-- It relies on the model's multi-reference capability; the number and types of reference images vary by model.
+Suited to product showcases and clips where identity consistency comes first and composition requirements are modest.
 
-Suited to product showcases and segments where identity consistency comes first and composition requirements are modest.
+### 5.3 Text-to-video (`t2v`) {#text-to-video-route}
 
-## 6. Audio {#voice-and-audio}
+Generates video directly from the clip's `prompt` without image slots — suited to atmospheric establishing shots, transitions, or scenes without fixed character/product appearances.
 
-- **Dialogue**: voices are generated directly by the video model.
-- **Narration**: a project has one unified narration delivery method, which you choose in the Episode Parameters under "Project settings":
-  - **Dub in post** (default): the final cut contains no narration voice, and you record the voiceover yourself after exporting;
-  - **TTS voice**: the platform synthesizes voiceover for narration segments; you can choose the narration voice model, voice, and speed in "Project settings".
-- TTS applies only to segments with narration text; when a batch is all dialogue, the TTS option does not appear.
-- The platform does not generate background music.
+## 6. Audio and Cut polish {#voice-and-audio}
+
+- **Dialogue**: Voices are generated directly by audio-capable video models.
+- **Narration**: Choose post-production dubbing (default) or built-in TTS voiceover (with model, voice, and speed settings) in **Project Settings**.
+- **BGM / SFX / Foley / Songs**: Generate background music, ambient SFX, action foley, and songs with lyrics directly in chat or on the canvas.
+- **Cut polish**: `Cut` playlists support trims, transitions, multi-track audio mixing (with voice auto-ducking), and ASR-based subtitle alignment, carried through to both MP4 and Jianying bundle exports.
 
 ## 7. Starting and running production {#production-stages}
 
-### 7.1 Production confirmation {#production-start}
+### 7.1 Real USD quote and production confirmation {#production-start}
 
-Once the plan is ready, Zai gives a production quote: number of segments, seconds of video, number of storyboards, number of reference sheets, current balance, and anything not included. After you approve it, the budget is recorded on the project conversation, and steps within that budget run automatically.
+Once the plan and `ClipOrder`s are ready, Zai requests live pricing and presents a real USD quote covering the clip count, video duration, asset sheets/frames, exact USD total, and current balance. After you approve it, a single database transaction records your grant, creates a `ClipRun`, enqueues tasks with DAG dependencies, and reserves per-task spend before production proceeds automatically.
 
-You can start with only part of the work, for example "shoot episode 1 first" or "only shoot the first two segments"; the quote covers only those segments, and every subsequent step stays within that scope. When that part is done, tell Zai to continue with the rest.
+You can start with only part of the work — for example "shoot episode 1 first", "only shoot the first two clips", or "generate asset sheets only first". The quote covers only that scope, and once it finishes you can ask Zai to continue with the rest.
 
-### 7.2 Batches and episodes {#batches-and-episodes}
+### 7.2 Production runs, clips, and Cuts {#batches-and-episodes}
 
-- A **batch** is the unit of production: the platform divides the segments into several batches, and once a batch's script, storyboards, and videos are all done, it moves on to the next batch.
-- A **segment** is the smallest production unit within a batch.
-- An **episode** is the unit of delivery: the platform cuts each episode from the segment sequence according to the target duration, landing on an end-of-episode hook where possible; an episode is assembled only once all of its segments are ready, and episode boundaries that have been released are frozen.
+- A **production run (`ClipRun`)** is the unit of execution and control: each approved start creates a `ClipRun` whose prerequisite sheets and frames are orchestrated by a queue DAG. You can pause, resume, or cancel at any time — resuming continues remaining tasks without double-charging, and cancelling stops only unsubmitted tasks while releasing their spend reservations.
+- A **clip order (`ClipOrder`)** is the smallest unit of production and retakes.
+- A **Cut (`Cut`)** is the unit of assembly and delivery: episodes or complete videos are ordered in a `Cut`. Exporting MP4s, subtitles, and editable bundles always targets a `cut_id`; if any clip is missing, the platform lists the missing clips explicitly and asks for confirmation instead of silently dropping segments.
 
-The workspace's "Overview" tab shows progress across five stations — "Plan and script / Reference sheets / Storyboards / Videos / Final cut" — and the "Storyboards" / batches pages let you preview, review, and revise batch by batch.
+In the workspace, you can track progress across the script (including source-text comparison), assets, and clip timeline, switch take versions, and export episode videos.
 
 ## 8. Artifact status {#artifact-currency}
 
-The platform determines an artifact's status from the inputs it was generated with:
+The platform determines artifact freshness strictly from **requirement hashes (`spec_hash`)** and **material content hashes (`materials`, including SHA-256 digests of reference images and upstream tail frames — never file modification times)**:
 
-- **current**: consistent with the current plan, script, and selected versions;
-- **stale**: the artifact can still be previewed and exported, but related inputs have changed since it was generated;
-- **missing**: there is no usable artifact yet, and it needs to be generated;
-- **blocked**: a reference or record has a problem that must be fixed first; the platform will not treat it as missing and automatically pay to regenerate it.
+- **Ready (current)**: consistent with the current clip spec, reference materials, and selected take;
+- **Stale**: the artifact can still be previewed and exported, but related prompts or reference assets have changed since it was generated;
+- **Missing**: there is no usable artifact yet and it needs to be generated;
+- **Blocked**: automatic checks failed or an unresolved blocker prevents use; the platform will not treat it as missing and automatically pay to regenerate it.
 
-Batch generation fills in only missing items by default; current and stale artifacts are both kept. After you change prompts, characters, or the script, the interface shows how many artifacts "are older than the current content"; to refresh a particular segment, ask Zai to reshoot it in the conversation. An artifact that automatic checks judge to have a Blocker issue is not treated as a usable result, even if its status is current or stale.
+Starting production fills in only missing items by default; current and stale outputs are kept. After you edit prompts, character sheets, or the script, the interface flags affected stale clips; to refresh a clip, ask Zai to retake it in the conversation — the platform never auto-charges for retakes. Any output with a `Blocker` check failure is never treated as usable.
 
-## 9. Automatic checks and repair {#checks-and-repair}
+## 9. Automatic checks and targeted retakes {#checks-and-repair}
 
-After each media artifact is generated, the platform checks it automatically. The verdict is passed, failed, or skipped (for example, when there is nothing to compare against); a skip is never passed off as a pass.
+Whenever a media artifact is written, the platform runs zero-model objective checks. Each verdict is **passed**, **failed**, or **skipped** (for example, when no anchor image is declared); a skip is never passed off as a pass:
 
 | Check | Level | Description |
 | --- | --- | --- |
-| Media integrity | Blocker | The file's tracks or duration do not match the request |
+| Media integrity | Blocker | The container tracks or duration do not match the request |
 | Black frames | Blocker | Fully black frames make up too large a share |
-| Storyboard anchor | Blocker | The video's first frame is essentially unrelated to the storyboard image |
+| Opening-frame anchor | Blocker | The video's first frame is essentially unrelated to the opening frame handed to the provider |
 | Silence | Warning | Most of the audio is silent |
-| Character presence | Warning | A character who should appear is not in the frame |
-| Character sheet layout | Warning | The character sheet does not follow the required layout |
-| Mechanical adaptation | Warning | The script adaptation copies the source text too mechanically |
 
-Only a definite failure at the Blocker level makes an artifact unusable. Failed video and audio checks are repaired automatically: each repair changes the inputs (for example, a new random seed, stronger references, or a shorter duration), and once the same issue reaches the repair limit, repair stops and the decision is handed back to you. Character sheet layout and mechanical adaptation are not necessarily fixed by changing the seed, so they go straight to you to decide whether to regenerate or revise.
+Only a definite failure at the Blocker level makes an artifact unusable. Asynchronous visual review runs separately as non-intrusive alerts without consuming video slots or triggering automatic paid retakes.
 
-You can also proactively reshoot a segment: say in the conversation which segment and how to change it, and Zai shows an old → new comparison of the change; after you confirm, only that segment is redone. Reshoots and repairs use a rework budget separate from the production budget. "Candidate review" lists the candidate versions of the same segment by score, and you can select and pin one, send it back, or generate another.
+To adjust any clip you are not happy with, tell Zai which clip and what to change, or trigger a targeted retake ("Retake"). Every retake shows an explicit quote and summary first and produces a new take version you can compare and switch between on the clip timeline. Your selected version is protected by a monotonic sequence counter so in-flight older tasks never overwrite your choice.
 
 ## 10. Confirmation points {#review-gates}
 
@@ -183,10 +174,10 @@ Zai moves forward automatically by default and stops to ask for your confirmatio
 
 | Situation | Examples |
 | --- | --- |
-| Spending money or irreversibly consuming resources | The production quote, steps beyond the production budget, insufficient rework budget, cancelling or rolling back production |
-| Overwriting work you have already done | Rewriting a script you edited by hand, overwriting an existing visual style or asset definition, deleting a look that already has a character sheet |
+| Spending money or irreversibly consuming resources | Production quotes, targeted retake quotes, steps exceeding an approved grant, cancelling production |
+| Overwriting work you have already done | Overwriting an existing source file, rewriting a brief or ClipOrder you edited by hand, replacing an existing visual style or asset definition |
 
-Actions such as analyzing source text, organizing assets, planning batches, writing the script for the first time, and changing the title and synopsis run directly, and Zai tells you when they are done. Confirmation happens in place above the chat input, and any confirmation that spends money always shows the amount in USD; if you send a new message while a confirmation card is showing, the card is voided and Zai starts over with the new request.
+Actions such as analyzing source text, organizing shared assets, drafting initial ClipOrders, and updating the title and synopsis run directly, and Zai tells you when they are done. Confirmation happens in place above the chat input, and any confirmation that spends money always shows the exact USD amount; if you send a new message while a confirmation card is showing, the old card is voided and Zai starts over with the new request.
 
 ## 11. Consistency practices {#consistency-practices}
 
@@ -194,34 +185,34 @@ Actions such as analyzing source text, organizing assets, planning batches, writ
 
 - Keep age, hairstyle, build, and core clothing descriptions fixed;
 - Give different main characters clearly distinguishable features;
-- When the story needs a costume change, add a look and choose it segment by segment in the script, rather than describing it ad hoc in prompts.
+- When the story needs a costume change, register a variant look asset under the same `group` and reference its `@[key]` explicitly in the `ClipOrder` prompt rather than describing ad-hoc wardrobe changes.
 
 ### Scenes {#consistency-scenes}
 
-- Create reference assets for important scenes, fixing the spatial layout and main furnishings;
+- Create shared `location` assets for important scenes, fixing the spatial layout and main furnishings;
 - Within the same stretch of story, avoid frequent, unnecessary changes of lighting and time of day.
 
 ### Props and products {#consistency-props}
 
-- Create prop assets for items that are key to the story;
+- Create shared `prop` assets for items that are key to the story;
 - For products, prefer real photos from multiple angles;
 - Do not let the model fill in important text, logos, or structure on its own;
-- When you notice details drifting, reshoot the corresponding segment instead of covering it up with later segments.
+- When you notice details drifting, run a targeted retake on the affected clip instead of trying to cover it up in later clips.
 
 ## 12. Keeping rework under control {#cost-control-practices}
 
-- Shoot a few segments first to validate the style, then expand the scope;
-- Confirm character sheets and looks before generating storyboards and videos in bulk;
-- If a single segment has a problem, reshoot only that segment instead of restarting the whole episode;
-- Use "Pin current version" promptly on versions you want to keep, so they are not replaced by regeneration.
+- Shoot a few clips first to validate the style, then expand the scope;
+- Generate asset sheets first (`images_only`) to confirm character and location looks before launching bulk video production;
+- If a single clip has a problem, retake only that clip instead of restarting the whole episode;
+- Select your preferred take version promptly on the timeline so there is no ambiguity when exporting.
 
 ## 13. Definition of done {#definition-of-done}
 
 An episode or short video counts as done only when it meets at least the following conditions:
 
-- The plan and script are confirmed;
-- The main characters' character sheets and looks are confirmed;
-- No segment has a check failure at the Blocker level;
-- Characters and products show no obvious identity drift, and segments flow naturally into one another;
+- The creative brief, source comparison, and `ClipOrder`s are confirmed;
+- The main characters' asset sheets and looks are confirmed;
+- No clip has a check failure at the Blocker level;
+- Characters and products show no obvious identity drift, and clips flow naturally into one another;
 - Narration and subtitles have been proofread;
-- The final video plays and downloads normally.
+- The final video exported from the `Cut` plays and downloads normally.

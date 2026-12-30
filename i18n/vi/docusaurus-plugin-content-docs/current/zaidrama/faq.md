@@ -220,9 +220,9 @@ Gói chỉnh sửa chỉ bao gồm nội dung được tạo thành công. Với
 
 ZaiDrama có mặt trên web và dưới dạng ứng dụng gốc: **macOS (Universal DMG)** và **Windows (64-bit)** trên máy tính, cùng **iOS (App Store)** và **Android (APK)** trên thiết bị di động, có thể tải xuống từ trang chủ hoặc trên App Store. Bạn vẫn có thể truy cập từ trình duyệt di động, nhưng việc xem lại các lô và chỉnh sửa canvas lớn vẫn thuận tiện nhất trên máy tính để bàn.
 
-### Tôi có thể dùng cho mục đích thương mại hoặc xây dựng thêm trên đó không? {#commercial-use}
+### Tác phẩm xuất ra có thể dùng cho mục đích thương mại không? ZaiDrama có phải mã nguồn mở không? {#commercial-use}
 
-Mã nguồn của ZaiDrama được phát hành theo giấy phép AGPL-3.0. Xem kho mã nguồn trên [GitHub](https://github.com/z55183980-gif/zaidrama).
+Quyền sử dụng tác phẩm bạn tạo và xuất hợp pháp trên ZaiDrama tuân theo Điều khoản Dịch vụ của nền tảng. Bản thân nền tảng ZaiDrama là phần mềm thương mại mã nguồn đóng. Để tích hợp, hãy dùng [MCP](./mcp.md) hoặc [API cho nhà phát triển](../api/quickstart.md).
 
 ## Thực hành tốt nhất về chất lượng và chi phí {#quality-and-cost-best-practices}
 

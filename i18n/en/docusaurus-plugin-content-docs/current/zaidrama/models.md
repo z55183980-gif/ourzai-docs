@@ -1,88 +1,83 @@
 ---
 id: models
-title: ZaiDrama Models and Capabilities
-description: How the ZaiDrama creative app selects models by purpose for each generation, and how to choose models, adjust parameters, and resolve generation issues.
+title: Models and Capabilities in ZaiDrama
+description: "How ZaiDrama routes models by usage across image, video, audio, and text, plus capability boundaries, optional uncensored models, and troubleshooting."
 sidebar_position: 4
 update_docs: engine-b
 ---
 
-# ZaiDrama Models and Capabilities {#providers}
+# Models and Capabilities in ZaiDrama {#providers}
 
-This page explains how to choose models, understand their capabilities, and resolve generation issues in ZaiDrama. To call platform models directly from your own application, see [API Quick Start](../api/quickstart.md).
+This page explains how ZaiDrama selects models by usage, how capability boundaries work, and how to handle generation issues. To call platform models directly from your own code, see the [API Quickstart](../api/quickstart.md).
 
-You don't need third-party API keys to create in ZaiDrama. ZaiDrama selects models **by purpose** for every call, and where a model selector is available, you can choose from the models the platform offers.
+You do not need third-party API keys to create in ZaiDrama. The platform routes every call by **usage** and lets you choose from active candidates in project settings and the canvas generation panel.
 
-## 1. Selecting Models by Purpose {#model-usages}
+## 1. Model usages {#model-usages}
 
-ZaiDrama uses different models for different tasks:
+Every model call belongs to a defined usage:
 
-| Category | Purpose | What it does |
+| Category | Usage | Typical tasks |
 | --- | --- | --- |
-| Text | Simple tasks | Source text summaries, style image analysis, consistency checks |
-| Text | Complex tasks | Scripts, batch planning, canvas writing |
-| Text | Canvas assistant | Zai acting on your behalf in the creative canvas |
-| Text | Canvas visual and audio understanding | Canvas Zai viewing images, videos, and audio in nodes |
-| Text | Web retrieval | Canvas Zai querying the web when it needs real-time information |
-| Image | Text-to-image | Character images, scene images, storyboard images, and other text-only image generation |
-| Image | Image-to-image | Image generation with reference images and image editing |
-| Video | Image-to-video | Videos driven by storyboard first frames and grid layouts |
-| Video | Reference-to-video | Generating videos directly from character, scene, prop, or product reference images |
-| Audio | Narration | Narration voiceovers and character voice previews |
+| Text | Simple / Complex (`text.simple` / `text.complex`) | Source analysis, production notes, per-episode drafting, canvas writing |
+| Text | Project & Canvas Assistant (`text.project_agent`) | Unified Zai conversation and tool orchestration across project and canvas |
+| Text | Multimodal Inspection & Review (`text.canvas_view` / `text.vision_review`) | Inspecting image, video, and audio nodes or reviewing outputs |
+| Text | Web & Image Search (`text.web_search` / `text.image_search`) | Gathering live reference material |
+| Image | Text-to-Image (`image.t2i`) | Character sheets, locations, props, start frames from text |
+| Image | Image-to-Image (`image.i2i`) | Reference-guided generation, outfit variants, multi-angle, inpainting |
+| Video | Frame-Guided Video (`video.i2v`) | Video driven by a start frame (or start/end frames) |
+| Video | Multi-Reference Video (`video.r2v`) | Video driven by character, location, and prop/product references |
+| Audio | Narration (`audio.narration`) | TTS voiceover synthesis and character voice samples |
+| Audio | Music / SFX / Foley (`audio.bgm` / `audio.sfx` / `audio.foley`) | Background music, songs with lyrics, ambient SFX, and action foley |
 
-When you use the default selection, the platform chooses the currently available model for the corresponding purpose.
+With defaults enabled, the platform automatically chooses an available model that satisfies the request's constraints.
 
-## 2. Where You Can Choose Models {#user-model-selection}
+## 2. Where you can choose models {#user-model-selection}
 
-| Location | What you can choose |
+| Location | Configurable options |
 | --- | --- |
-| Project settings → Episode Parameters → Auto Mode | No model selection; choose only "Video Quality" (Fast / Standard / High Quality) and aspect ratio. The platform picks models by quality tier |
-| Project settings → Episode Parameters → Pro Mode | Choose models and resolutions separately for image-to-video, reference-to-video, text-to-image, and image-to-image; defaults to "Follow global route" |
-| Project settings → Narration Voiceover | Default narration model, narration voice, and speech rate |
-| Creative Canvas → Node generation panel | The model used for this generation |
+| Project Settings → Models & Parameters | Default image, video, and narration models, resolution, aspect ratio, voice, and speed |
+| Creative Canvas → Node Generation Panel | Specific model and parameters for the current image, video, or audio generation |
+| Account Generation Preferences | Default media models and execution permissions for new projects and canvases |
 
-- Dropdown menus show the models currently available for that purpose.
-- When a model specified in the project is temporarily unavailable, the interface shows "The model specified in the project is currently unavailable." You can switch back to "Follow global route."
-- Zai's conversation model and other text purposes are configured by the platform; users cannot choose them.
-- The personal "Settings" page has no model options.
+- Dropdowns show only models currently available for that usage.
+- If a chosen model is temporarily unavailable, the UI notifies you clearly so you can switch back to the default route or pick another candidate.
+- Zai's chat and internal analysis models are managed by the platform.
 
-For your first production, it's advisable to validate style and results with a small number of clips before expanding the scope.
+## 3. Capability boundaries {#capability-boundaries}
 
-## 3. Capability Boundaries {#capability-boundaries}
+Capabilities are declared per model rather than guessed by provider. Controls shown in the generation panel reflect each model's exact capabilities:
 
-The platform declares capabilities per specific model, rather than inferring them from the vendor as a whole. The following are capability categories; which ones a given model supports depends on the options actually available in the generation panel and dropdowns:
+- **Image**: Text-to-image, image-to-image (references & inpainting), supported resolutions, aspect ratios, and transparent backgrounds;
+- **Video**: Text-to-video, start frame, end frame, multi-reference images (limits vary by model), reference video/audio, supported durations, resolutions, and aspect ratios;
+- **Video audio track**: Some models toggle audio on/off, some always generate audio, and some are silent;
+- **Audio**: TTS narration (voice and speed), BGM, SFX, foley, and songs with lyrics.
 
-- **Text**: structured output, image understanding (image input);
-- **Image**: text-to-image, image-to-image (generation and editing with reference images), supported resolutions and aspect ratios;
-- **Video**: image-to-video (first-frame driven, with some models supporting end frames), reference-to-video (multiple reference images, with count and type varying by model), reference audio, supported duration, resolutions, and aspect ratios;
-- **Video audio track**: some models let you choose whether to generate an audio track, some always produce sound, and some are always silent;
-- **Voice**: TTS and selectable voices; speech rate is adjusted in project settings or canvas voice nodes.
+Requests that exceed a model's declared capabilities (such as passing an end frame to a model without end-frame support, or exceeding prompt limits) fail upfront before billing — never silently downgrading or truncating.
 
-Requests that exceed a model's declared capabilities (for example, passing an end frame to a model that doesn't support end frames) are explicitly rejected before submission, and are never silently swapped for a model you didn't choose.
+## 4. Optional uncensored models and content policy {#uncensored-models}
 
-## 4. Uncensored Models and Content Policies {#uncensored-models}
+Standard models are used by default. Eligible verified 18+ adult accounts can contact online support to activate **Uncensored image and video models**, then pick a per-project or per-canvas policy:
 
-Standard models are used by default. Eligible adult (18+) accounts can contact online support to activate **uncensored image and video models**, and once enabled, set a per-project or per-canvas uncensored policy:
-
-| Policy | UI label | Behavior |
+| Policy | UI Label | Behavior |
 | --- | --- | --- |
-| `off` | Standard | Use standard models only (default) |
-| `on_demand` | On demand | Prefer standard models; switch to an uncensored model only when a request falls outside standard model boundaries |
-| `prefer_uncensored` | Always | Prefer uncensored image and video models for generation |
+| `off` | Standard | Standard models only (default) |
+| `on_demand` | On demand | Standard models first; switches to uncensored models only when needed |
+| `prefer_uncensored` | Always | Prefers uncensored image and video models |
 
-Regardless of policy, billable generations always show explicit cost quotes and confirmation prompts before running.
+Billable generations under any policy still display an upfront quote and confirmation prompt before executing.
 
-## 5. Fees and Credits {#credits-and-usage}
+## 5. Credits and billing {#credits-and-usage}
 
-Users should refer to the available balance and balance details in "Billing & Balance" under the account menu. The platform records the purpose, model, status, and cost (in USD) of each generation; each generation is charged as "rate × usage," precise to $0.0001 with a minimum of $0.0001. Charging results are reflected in the balance details.
+Your available balance and itemized ledger live under **Billing & Balance** in the account menu. Every generation is billed in USD at `rate × usage` down to $0.0001 (minimum $0.0001).
 
-If you encounter insufficient balance or abnormal charges, note the project name and time the issue occurred, then contact online support via "Help & Feedback." Do not repeatedly click generate or attempt to bypass credit checks.
+For low-balance or billing questions, note the project name and timestamp and contact support via **Help & Feedback** rather than retrying repeatedly.
 
 ## 6. Troubleshooting {#troubleshooting}
 
-### User Side {#user-troubleshooting}
+### User side {#user-troubleshooting}
 
-- **A model is missing from the dropdown**: the model is not offered for this purpose, or it is temporarily unavailable;
-- **The model specified in the project is unavailable**: switch back to "Follow global route" or choose another candidate;
-- **Generation failed**: first read the failure reason stated on the conversation or batch page, and only retry the affected clips;
-- **Queued for too long**: tasks are scheduled uniformly by the platform; do not resubmit;
-- **Insufficient balance**: check your balance and details in "Billing & Balance."
+- **Model missing from dropdown**: Not offered for that usage or temporarily unavailable;
+- **Selected model unavailable**: Switch back to the platform default route or select another available model;
+- **Generation failed**: Inspect the failure reason in the chat receipt or clip timeline and retake only the affected clip;
+- **Long queue wait**: Jobs are scheduled asynchronously — avoid duplicate submissions;
+- **Insufficient balance**: Top up under **Billing & Balance** or directly from the confirmation card.

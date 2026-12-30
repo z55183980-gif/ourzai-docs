@@ -220,9 +220,9 @@ Le package modifiable ne comprend que le contenu généré avec succès. Pour le
 
 ZaiDrama est disponible sur le web et en applications natives : **macOS (Universal DMG)** et **Windows (64 bits)** sur ordinateur, ainsi qu'**iOS (App Store)** et **Android (APK)** sur mobile, téléchargeables depuis la page d'accueil ou sur l'App Store. Vous pouvez également y accéder depuis un navigateur mobile, même si l'examen des lots et l'édition de grands canevas restent plus confortables sur ordinateur.
 
-### Puis-je l'utiliser à des fins commerciales ou construire dessus ? {#commercial-use}
+### Puis-je utiliser les œuvres à des fins commerciales ? ZaiDrama est-il open source ? {#commercial-use}
 
-Le code source de ZaiDrama est publié sous licence AGPL-3.0. Voir le dépôt source sur [GitHub](https://github.com/z55183980-gif/zaidrama).
+Les droits d'utilisation des œuvres que vous créez et exportez légalement dans ZaiDrama sont régis par les Conditions d'utilisation de la plateforme. La plateforme ZaiDrama est un logiciel commercial propriétaire à code fermé. Pour l'intégration, utilisez [MCP](./mcp.md) ou l'[API développeur](../api/quickstart.md).
 
 ## Bonnes pratiques de qualité et de coût {#quality-and-cost-best-practices}
 

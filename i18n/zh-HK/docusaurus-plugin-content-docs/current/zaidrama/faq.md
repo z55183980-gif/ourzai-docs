@@ -220,9 +220,9 @@ update_docs: engine-b
 
 ZaiDrama 同時提供網頁版與原生應用程式：桌面端支援 **macOS（Universal DMG）** 與 **Windows（64 位元）**，流動端支援 **iOS（App Store）** 與 **Android（APK）**，可透過官網首頁下載或前往 App Store 安裝。手機也可以直接透過瀏覽器存取，但複雜批次審閱與大型畫布編排仍建議在桌面端進行。
 
-### 可以商用或二次開發嗎？ {#commercial-use}
+### 生成的作品可以商用嗎？ZaiDrama 是否開源？ {#commercial-use}
 
-ZaiDrama 的原始碼按 AGPL-3.0 發佈，原始碼存放庫請參閱 [GitHub](https://github.com/z55183980-gif/zaidrama)。
+你透過 ZaiDrama 合法創作並匯出的作品使用權以平台服務條款為準；ZaiDrama 平台本身為閉源商業產品。如需企業合作或整合接入，請透過「幫助與反饋」聯絡客服，或使用 [MCP](./mcp.md) 與 [開發者 API](../api/quickstart.md)。
 
 ## 效果與成本最佳實踐 {#quality-and-cost-best-practices}
 

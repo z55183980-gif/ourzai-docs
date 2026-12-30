@@ -220,9 +220,9 @@ Web サイトは自動的に更新されます。ユーザーが更新パッケ�
 
 ZaiDrama は Web 版に加えてネイティブアプリを提供しています。デスクトップ向けに **macOS（Universal DMG）**・**Windows（64 ビット）**、モバイル向けに **iOS（App Store）**・**Android（APK）** をホームページまたは App Store から入手できます。スマートフォンのブラウザからもアクセスできますが、バッチのレビューや大規模なキャンバスの編集はデスクトップでの利用をおすすめします。
 
-### 商用利用やその上での開発はできますか？ {#commercial-use}
+### 作成した作品は商用利用できますか？ZaiDrama はオープンソースですか？ {#commercial-use}
 
-ZaiDrama のソースコードは AGPL-3.0 で公開されています。[GitHub](https://github.com/z55183980-gif/zaidrama) のソースリポジトリをご参照ください。
+ZaiDrama で適法に作成・書き出した作品の利用権はプラットフォームの利用規約に従います。ZaiDrama プラットフォーム自体はプロプライエタリなクローズドソース製品です。連携には [MCP](./mcp.md) や [開発者 API](../api/quickstart.md) をご利用ください。
 
 ## 品質とコストのベストプラクティス {#quality-and-cost-best-practices}
 
