@@ -21,7 +21,7 @@ This article covers the most common account, production, and download questions 
 
 ### How do regular users get started? {#how-to-install}
 
-On the landing page, click "Start Creating", register or log in with a ZAI account, then enter the home page. Type what video you want to make in the input box, or attach a novel, script, and reference images. Sending the first message creates a project and takes you to the project page. This step does not incur any charges.
+On the landing page, click "Start Creating", register or log in with a ZAI account, then enter the home page. Type what video you want to make in the input box, or attach a novel, script, and reference images. Sending the first message creates a project and takes you to the project page. Creating a project has no separate fee; chatting with Zai and generating images, video, and audio all draw from the same USD balance based on actual usage.
 
 In addition to the web app, ZaiDrama offers native apps for **macOS (Universal DMG)**, **Windows (64-bit)**, **iOS (App Store)**, and **Android (APK)**, available from the homepage or the App Store.
 
@@ -40,7 +40,7 @@ In "Profile" under "Login Devices", you can see all logged-in devices and click 
 
 ### What should I do if platform pages won't open or requests fail? {#page-request-failure}
 
-First check your network connection and login status, then refresh the page and retry. If only a single project or generation fails, check the failure reason stated in the conversation or batch page. For persistent failures, contact online support via "Help & Feedback" in the account menu, noting the time and page where it occurred. If needed, download diagnostic logs from "Settings → Diagnostic Logs" and send them to support. Do not upload environment files or paste credentials into chat.
+First check your network connection and login status, then refresh the page and retry. If only a single project or generation fails, check the failure reason stated in the conversation or batch page. For persistent failures, contact online support via "Help & Feedback" in the account menu, noting the time and page where it occurred (you can attach screenshots). Do not upload environment files or paste credentials into chat.
 
 ### How does the platform update? Will I lose projects? {#platform-updates}
 
@@ -70,7 +70,7 @@ It will not exceed the scope you approve:
 
 - Before shooting starts, Zai gives you a quote. After you click "Approve & Start", steps within that budget run automatically without further interruptions.
 - When the shooting budget is exceeded or the rework budget is insufficient, a confirmation card appears again.
-- Actions that incur no cost, such as analyzing source text, organizing the plan, or writing the first draft of a script, are completed directly and reported to you afterward.
+- Planning and conversation steps such as analyzing source text, organizing the plan, or writing the first draft of a script do not show media confirmation cards and are completed directly (metered from your USD balance by chat usage).
 - When Zai wants to overwrite content you have manually edited, it will also ask for your consent first.
 
 ### Can I shoot only part of it first? {#partial-production}
@@ -184,7 +184,13 @@ The Creative Canvas is an infinite node-based canvas where you place text, image
 
 ### Will Zai spend money directly in the canvas? {#canvas-approval}
 
-Not by default: when Zai is about to spend money on generation, an approval bar appears showing the estimated cost in USD and your balance for you to confirm. You can change the approval mode to "Generate Directly", or check "Auto-confirm rest of this turn" on the approval bar to skip per-image confirmation for the remainder of that turn up to a cumulative limit of $0.20. Irreversible actions like deleting nodes or clearing the canvas always require confirmation.
+Not beyond your Execution Permissions: whenever Zai triggers a billed media generation that requires confirmation, a confirmation card appears showing the estimated cost in USD and parameters. If your balance is low, the card shows a direct "Top up" button and refreshes your balance automatically after payment. You can switch modes under "Settings → Permissions":
+
+- **Review**: ask before every billed generation and sensitive action.
+- **Auto** (default): auto-runs small image/audio jobs within a rolling 24-hour cap of $0.50 and single videos within $0.10, with one confirmation per batch.
+- **Turbo**: auto-runs image, video, and audio generation within your custom rolling 24-hour budget cap.
+
+Irreversible actions like deleting nodes or clearing the canvas always require confirmation (manual generation clicks on canvas nodes bypass agent permission tiers).
 
 ### Can I share or back up the canvas? {#canvas-share-export}
 
@@ -197,7 +203,7 @@ Not by default: when Zai is about to spend money on generation, an approval bar 
 
 ### Where can I check my balance and expenses? {#view-and-control-cost}
 
-The balance badge in the top bar shows your current USD balance; click it to view usage details. The account menu's "Billing & Balance" shows available balance, reserved funds, balance details, and purchase history; you can also top up there. Balance displays 2 decimal places (truncated), while each charge and other details show 4 decimal places. Daily login rewards and referral rewards are in the "Rewards Center".
+"Billing & balance" in the bottom-left sidebar account menu is available on every page (including inside project workspaces), displaying your inline USD balance and opening your available balance, holds, usage details, purchase history, and top-up packs. The top-bar balance badge appears only on Home and Global Assets, and low-balance confirmation cards also offer a direct "Top up" button. Both chatting with Zai and media generation draw from this same balance. Balance figures show 2 decimal places (truncated), while individual charges show 4 decimal places. Daily login rewards and referral rewards are in "Rewards Center" in the account menu.
 
 ### What can I download? {#project-zip-vs-full-backup}
 

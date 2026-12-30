@@ -23,7 +23,7 @@ Sau khi hoàn thành hướng dẫn này, bạn sẽ có thể:
 
 ## Thời gian và chi phí ước tính {#time-and-cost}
 
-- Việc gửi tin nhắn đầu tiên, tạo dự án và thảo luận kế hoạch không phát sinh phí; chỉ việc tạo hình ảnh, video và âm thanh mới trừ vào số dư của bạn (tính bằng USD).
+- Cả việc trò chuyện cùng Zai để lên kế hoạch lẫn việc tạo hình ảnh, video và âm thanh đều trừ từ cùng một số dư USD theo mức sử dụng thực tế (tạo dự án không mất phí riêng). Các bước trao đổi kế hoạch chạy trực tiếp không hiện thẻ xác nhận, còn tạo nội dung đa phương tiện sẽ hiển thị báo giá trước theo Quyền thực thi của bạn.
 - Thời gian tạo video phụ thuộc vào số lượng phân đoạn, hàng đợi nền tảng và các mô hình được sử dụng.
 - Số dư, số tiền bị đóng băng và chi tiết thanh toán có sẵn trong mục "Billing & Balance" ở menu tài khoản; thẻ xác nhận trước khi sản xuất nêu rõ lần quay này sẽ tốn bao nhiêu.
 - Đối với lần thử đầu tiên, chúng tôi khuyên bạn chỉ nên dùng một lượng nội dung nhỏ, hoặc bảo Zai "quay hai phân đoạn đầu trước" để xác nhận phong cách và kết quả trước khi mở rộng phạm vi.
@@ -51,9 +51,9 @@ Menu tài khoản ở góc dưới bên trái của thanh bên cung cấp:
 | Trung tâm phần thưởng | Phần thưởng đăng nhập hằng ngày và phần thưởng giới thiệu |
 | Giao diện Sáng / Tối | Chuyển đổi giữa giao diện sáng và tối |
 | Ngôn ngữ | Thay đổi ngôn ngữ hiển thị của giao diện |
-| Cài đặt | Hồ sơ, quản lý bộ nhớ, Mã truy cập (Access tokens — dành cho công cụ bên ngoài và máy khách MCP truy cập ZaiDrama; khác với khóa API của bảng điều khiển nhà phát triển), tải ứng dụng gốc, giới thiệu và nhật ký chẩn đoán |
+| Cài đặt | Hồ sơ, quản lý bộ nhớ, tùy chọn chung và cập nhật ứng dụng máy tính, quyền thực thi, Mã truy cập (Access tokens — dành cho công cụ bên ngoài và máy khách MCP truy cập ZaiDrama; khác với khóa API của bảng điều khiển nhà phát triển) và hướng dẫn bắt đầu |
 
-Số dư USD hiện tại được hiển thị trực tiếp trên thanh trên cùng và trong menu tài khoản; nhấp vào để xem chi tiết sử dụng. Khi cần hỗ trợ trực tiếp, hãy liên hệ bộ phận hỗ trợ trực tuyến qua "Trợ giúp & Phản hồi".
+Menu tài khoản ở góc dưới bên trái thanh bên cung cấp lối vào "Thanh toán & Số dư" và nạp tiền trên mọi trang (kể cả bên trong không gian làm việc của dự án); huy hiệu số dư ở thanh trên cùng chỉ hiển thị ở Trang chủ và Thư viện tài nguyên. Khi thẻ xác nhận hiện ra do số dư không đủ, bạn cũng có thể bấm trực tiếp nút "Nạp tiền" trên thẻ rồi tiếp tục ngay sau khi thanh toán. Khi cần hỗ trợ trực tiếp, hãy liên hệ bộ phận hỗ trợ qua "Trợ giúp & Phản hồi" trong menu tài khoản.
 
 ## 2. Bắt đầu dự án từ trang chủ {#start-conversation}
 
@@ -109,7 +109,7 @@ Zai sắp xếp các yêu cầu của bạn thành một kế hoạch ba tầng 
 
 Các dự án không yêu cầu chọn trước chế độ như "phim ngắn / kể chuyện / quảng cáo", cũng không yêu cầu chọn trước lộ trình "storyboard / reference image": mỗi phân đoạn tự quyết định lộ trình sản xuất của riêng mình, và một tác phẩm có thể kết hợp nhiều cách tiếp cận. Sau khi bạn nhập tiểu thuyết hoặc kịch bản, Zai cũng đề xuất một phong cách dự án (realistic, 3D comic drama hoặc 2D comic drama), mặc định là realistic.
 
-Đối với các hành động không tính phí như sắp xếp kế hoạch, phân tích văn bản nguồn và viết bản nháp kịch bản đầu tiên, Zai chỉ cần hoàn thành rồi thông báo cho bạn. Nó chỉ bật lên thẻ xác nhận khi cần ghi đè nội dung mà chính bạn đã chỉnh sửa. Xem [Luồng sáng tạo](./workflows.md) để biết chi tiết.
+Đối với các bước lập kế hoạch và trao đổi như sắp xếp kế hoạch, phân tích văn bản nguồn và viết bản nháp kịch bản đầu tiên, Zai thực hiện trực tiếp mà không hiện thẻ xác nhận đa phương tiện (tính phí vào số dư USD theo mức sử dụng trò chuyện). Zai sẽ hiện thẻ xác nhận khi cần ghi đè nội dung bạn đã tự chỉnh sửa hoặc khi kích hoạt tạo nội dung đa phương tiện có tính phí theo quyền thực thi. Xem [Luồng sáng tạo](./workflows.md) để biết chi tiết.
 
 ### 4.3 Áp dụng kế hoạch và xác nhận sản xuất {#proposal-gate}
 

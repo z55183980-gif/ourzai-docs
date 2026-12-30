@@ -23,7 +23,7 @@ After completing this tutorial, you will be able to:
 
 ## Estimated Time and Cost {#time-and-cost}
 
-- Sending your first message, creating a project, and discussing the plan incurs no charges; only image, video, and audio generation deducts from your balance (in USD).
+- Both chatting with Zai to plan and generating images, videos, and audio draw from the same USD balance based on actual usage (creating a project itself has no extra fee). Planning conversations run directly without confirmation cards, while paid media generation shows upfront quotes according to your Execution Permissions.
 - Video generation time depends on the number of segments, platform queue, and the models used.
 - Your balance, reserved funds, and billing details are available under "Billing & Balance" in the account menu; the confirmation card before production clearly states how much this shoot will cost.
 - For your first attempt, we recommend using only a small amount of content, or telling Zai to "shoot the first two segments first" to validate the style and results before expanding the scope.
@@ -51,9 +51,9 @@ The account menu in the lower-left corner of the sidebar provides:
 | Rewards Center | Daily login rewards and referral rewards |
 | Light / Dark theme | Switch between light and dark appearance |
 | Language | Switch the interface display language |
-| Settings | Profile, storage management, Access tokens (for external tools and MCP clients to access ZaiDrama; distinct from developer console API keys), native app downloads, about, and diagnostic logs |
+| Settings | Profile, storage management, general preferences and desktop updates, execution permissions, Access tokens (for external tools and MCP clients to access ZaiDrama; distinct from developer console API keys), and onboarding guide |
 
-Your current USD balance is shown inline in the top bar and account menu; click it to view usage details. For human assistance, contact online support via "Help & Feedback."
+The bottom-left sidebar account menu provides the "Billing & balance" and top-up entry on every page (including inside project workspaces); the top-bar balance badge appears only on Home and Global Assets. When a confirmation card appears with insufficient balance, you can also click its "Top up" button directly and continue right after payment. For human assistance, contact online support via "Help & Feedback" in the account menu.
 
 ## 2. Start a Project from the Home Page {#start-conversation}
 
@@ -109,7 +109,7 @@ Zai organizes your requirements into a three-layer, editable plan:
 
 Projects don't require choosing a mode like "short drama / storytelling / ad" upfront, nor do they require selecting a "storyboard / reference image" route in advance: each segment decides its own production path, and a single work can mix approaches. After you import a novel or script, Zai also recommends a project style (realistic, 3D comic drama, or 2D comic drama), defaulting to realistic.
 
-For non-charged actions like organizing the plan, analyzing source text, and writing the first script draft, Zai simply completes them and then tells you. It only pops up a card for confirmation when it needs to overwrite content you've personally edited. See [Creative Workflows](./workflows.md) for details.
+For planning and conversation steps like organizing the plan, analyzing source text, and writing the first script draft, Zai completes them directly without popping up a media confirmation card (metered from your USD balance by chat usage). It pops up a confirmation card when overwriting content you've personally edited or triggering billed media generation per your permissions. See [Creative Workflows](./workflows.md) for details.
 
 ### 4.3 Adopting the Plan and Production Confirmation {#proposal-gate}
 

@@ -31,7 +31,7 @@ flowchart TD
 
 ## 2. De la conversation au projet {#conversation-to-project}
 
-Lorsque vous envoyez votre premier message sur la page d'accueil (éventuellement avec des images et des fichiers de roman ou de scénario), la plateforme crée le projet et ouvre la page du projet. La création du projet, l'analyse du texte source et la discussion du plan sont gratuites.
+Lorsque vous envoyez votre premier message sur la page d'accueil (éventuellement avec des images et des fichiers de roman ou de scénario), la plateforme crée le projet et ouvre la page du projet. La création du projet n'entraîne pas de frais distincts ; discuter avec Zai pour planifier et générer des images, des vidéos et de l'audio sont déduits du même solde en USD selon l'utilisation réelle, tandis que l'analyse du texte source et la discussion du plan s'exécutent directement sans carte de confirmation multimédia.
 
 Si vous fournissez un roman ou un scénario, Zai vérifie d'abord les **problèmes bloquants** qui empêcheraient les spectateurs de suivre l'histoire (épisodes manquants, contradictions, entrées non introduites, transitions d'état manquantes ou actions non filmables), avec une proposition de correction pour décider d'ajuster ou de filmer tel quel ; les retouches mineures ne bloquent pas la suite.
 

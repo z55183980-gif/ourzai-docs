@@ -21,7 +21,7 @@ Este artículo cubre las preguntas más comunes sobre cuentas, producción y des
 
 ### ¿Cómo empiezan los usuarios normales? {#how-to-install}
 
-En la página de inicio, haz clic en «Comenzar a crear», regístrate o inicia sesión con una cuenta unificada de la plataforma y entra en la página principal. Escribe en el cuadro de entrada qué vídeo quieres hacer o adjunta una novela, un guion e imágenes de referencia. Al enviar el primer mensaje se crea un proyecto y accedes a su página. Este paso no genera ningún cargo.
+En la página de inicio, haz clic en «Comenzar a crear», regístrate o inicia sesión con una cuenta unificada de la plataforma y entra en la página principal. Escribe en el cuadro de entrada qué vídeo quieres hacer o adjunta una novela, un guion e imágenes de referencia. Al enviar el primer mensaje se crea un proyecto y accedes a su página. Crear el proyecto no tiene cargo adicional; chatear con Zai y generar imágenes, vídeo y audio se descuentan del mismo saldo en USD según el uso real.
 
 Además de la aplicación web, ZaiDrama ofrece aplicaciones nativas para **macOS (Universal DMG)**, **Windows (64 bits)**, **iOS (App Store)** y **Android (APK)**, disponibles desde la página de inicio o en el App Store.
 
@@ -40,7 +40,7 @@ En «Centro personal», dentro de «Dispositivos con sesión», puedes ver todos
 
 ### ¿Qué hago si las páginas de la plataforma no abren o las solicitudes fallan? {#page-request-failure}
 
-Primero comprueba tu conexión de red y tu estado de sesión; luego actualiza la página y vuelve a intentarlo. Si solo falla un proyecto o una generación concretos, revisa el motivo del fallo indicado en la conversación o en la página de lotes. Si los fallos persisten, contacta con el soporte en línea a través de «Ayuda y comentarios» en el menú de la cuenta, indicando la hora y la página donde se produjo. Si es necesario, descarga los registros de diagnóstico desde «Ajustes → Registros de diagnóstico» y envíalos al soporte. No subas archivos de entorno ni pegues credenciales en el chat.
+Primero comprueba tu conexión de red y tu estado de sesión; luego actualiza la página y vuelve a intentarlo. Si solo falla un proyecto o una generación concretos, revisa el motivo del fallo indicado en la conversación o en la página de lotes. Si los fallos persisten, contacta con el soporte en línea a través de «Ayuda y comentarios» en el menú de la cuenta, indicando la hora y la página donde se produjo (puedes adjuntar capturas de pantalla). No subas archivos de entorno ni pegues credenciales en el chat.
 
 ### ¿Cómo se actualiza la plataforma? ¿Perderé mis proyectos? {#platform-updates}
 
@@ -70,7 +70,7 @@ No superará el alcance que apruebes:
 
 - Antes de empezar el rodaje, Zai te da un presupuesto. Después de hacer clic en «Aprobar y comenzar», los pasos dentro de ese presupuesto se ejecutan automáticamente sin más interrupciones.
 - Cuando se supere el presupuesto de rodaje o el presupuesto de retrabajo sea insuficiente, aparecerá de nuevo una tarjeta de confirmación.
-- Las acciones que no generan coste, como analizar el texto fuente, organizar el plan o redactar el primer borrador del guion, se completan directamente y se te informa después.
+- Los pasos de planificación y conversación, como analizar el texto fuente, organizar el plan o redactar el primer borrador del guion, no muestran tarjetas de confirmación multimedia y se completan directamente (se descuentan del saldo según el uso del chat).
 - Cuando Zai quiera sobrescribir contenido que hayas editado manualmente, también te pedirá consentimiento primero.
 
 ### ¿Puedo rodar solo una parte primero? {#partial-production}
@@ -184,7 +184,13 @@ El Lienzo creativo es un lienzo infinito basado en nodos donde colocas texto, im
 
 ### ¿Gastará Zai dinero directamente en el lienzo? {#canvas-approval}
 
-No por defecto: cuando Zai está a punto de gastar dinero en una generación, aparece una barra de aprobación que muestra el coste estimado en USD y tu saldo para que confirmes. Puedes cambiar el modo de aprobación a «Generar directamente» o marcar «Confirmar automáticamente el resto de este turno» en la barra de aprobación para omitir la confirmación por imagen durante el resto de ese turno hasta un límite acumulado de 0,20 $. Las acciones irreversibles, como eliminar nodos o vaciar el lienzo, siempre requieren confirmación.
+No fuera de tus Permisos de ejecución: siempre que Zai vaya a iniciar una generación multimedia de pago que requiera confirmación, aparece una tarjeta de confirmación con el coste estimado en USD y los parámetros. Si tu saldo es insuficiente, la tarjeta muestra un botón directo «Recargar» y actualiza el saldo automáticamente tras el pago. Puedes cambiar el modo en «Ajustes → Permisos»:
+
+- **Revisar**: solicita confirmación antes de cada generación de pago o acción sensible.
+- **Automático** (predeterminado): ejecuta automáticamente trabajos pequeños de imagen/audio hasta 0,50 $ y vídeos individuales hasta 0,10 $ en una ventana móvil de 24 horas, con una sola confirmación por lote.
+- **Turbo**: ejecuta automáticamente la generación de imagen, vídeo y audio dentro de tu límite móvil personalizado de 24 horas.
+
+Las acciones irreversibles, como eliminar nodos o vaciar el lienzo, siempre requieren confirmación (los clics manuales de generación en nodos del lienzo no están sujetos a estos niveles del agente).
 
 ### ¿Puedo compartir o hacer una copia de seguridad del lienzo? {#canvas-share-export}
 
@@ -197,7 +203,7 @@ No por defecto: cuando Zai está a punto de gastar dinero en una generación, ap
 
 ### ¿Dónde puedo consultar mi saldo y mis gastos? {#view-and-control-cost}
 
-La insignia de saldo en la barra superior muestra tu saldo actual en USD; haz clic en ella para ver los detalles de uso. En el menú de la cuenta, «Facturación y saldo» muestra el saldo disponible, el importe retenido, los detalles del saldo y el historial de compras; también puedes recargar allí. El saldo muestra 2 decimales (truncado), mientras que cada cargo y otros detalles muestran 4 decimales. Las recompensas diarias por inicio de sesión y las recompensas por referidos están en el «Centro de recompensas».
+«Facturación y saldo» en el menú de cuenta de la esquina inferior izquierda de la barra lateral está disponible en todas las páginas (incluido el espacio de trabajo del proyecto): muestra tu saldo en USD y abre el saldo disponible, el importe retenido, los detalles de uso, el historial de compras y la recarga. La insignia de saldo de la barra superior solo aparece en Inicio y Activos globales, y las tarjetas de confirmación con saldo insuficiente también ofrecen un botón directo «Recargar». Tanto chatear con Zai como generar contenido multimedia se descuentan de este mismo saldo. El saldo muestra 2 decimales (truncado), mientras que cada cargo muestra 4 decimales. Las recompensas diarias y por referidos están en «Centro de recompensas» del menú de cuenta.
 
 ### ¿Qué puedo descargar? {#project-zip-vs-full-backup}
 

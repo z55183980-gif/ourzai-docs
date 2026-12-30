@@ -52,7 +52,7 @@ Không bao giờ chia sẻ mật khẩu, mã xác minh hoặc API key của bạ
 
 ## Credit {#credits}
 
-- **Một số dư duy nhất**: Credit được tính bằng đô la Mỹ. Số dư ở góc trên bên phải của Developer Console và số dư trong ZaiDrama thuộc cùng một tài khoản. Việc tạo hình ảnh, video và giọng nói trong ZaiDrama cũng như các lệnh gọi API đến model đều bị trừ từ số dư này; trò chuyện với trợ lý trên trang web chính thức không tiêu tốn credit nền tảng.
+- **Một số dư duy nhất**: Credit được tính bằng đô la Mỹ. Số dư ở góc trên bên phải của Developer Console và số dư trong ZaiDrama thuộc cùng một tài khoản. Trò chuyện với Zai và tạo hình ảnh, video, âm thanh trong ZaiDrama cũng như các lệnh gọi API đến model đều bị trừ từ số dư này; trò chuyện với trợ lý trên trang web chính thức không tiêu tốn credit nền tảng.
 - **Nạp credit**: Mua gói nạp trên trang "Top up" trong Developer Console hoặc trang "Billing & Balance" trong ZaiDrama. Mỗi gói nạp ghi rõ số tiền được cộng (bằng USD, bao gồm cả phần thưởng nếu có); gói có giá bằng CNY được thanh toán bằng CNY, nhưng số tiền cộng vào vẫn là số dư USD. Thanh toán do Stripe xử lý, hỗ trợ thẻ ngân hàng, Alipay và WeChat Pay. Nền tảng không lưu thông tin thẻ; credit từ Alipay và WeChat Pay có thể đến hơi chậm, nhưng sẽ được cộng tự động khi thanh toán được xác nhận.
 - **Không hết hạn**: Credit nạp vào không bao giờ hết hạn.
 - **Đơn giá**: Giá USD cho từng model (trên mỗi triệu token hoặc mỗi đơn vị tính phí) được liệt kê trong mục "Pricing" của Console. Mỗi lần tạo trong ZaiDrama được tính theo "giá × mức sử dụng", chính xác đến $0.0001, tối thiểu $0.0001; thẻ xác nhận và thanh phê duyệt hiển thị báo giá trước khi bạn bắt đầu.

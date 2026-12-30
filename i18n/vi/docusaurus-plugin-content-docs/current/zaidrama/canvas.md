@@ -80,11 +80,12 @@ Zai trên khung không mặc định rằng bạn đang làm phim ngắn; viết
 
 ### 5.1 Xác nhận trước khi tạo {#approval}
 
-Khi một lượt tạo sẽ tốn phí, theo mặc định Zai ghim một thẻ chờ xác nhận ở phía dưới nêu chi phí ước tính (USD) và tham số; không có tác vụ nào chạy hay trừ phí cho tới khi bạn bấm Xác nhận; nhấp "Xem trên khung" để xem trước các nút sẽ thay đổi.
+Khi Zai thực hiện lượt tạo có phí cần xác nhận, nó ghim một thẻ chờ xác nhận ở phía dưới nêu chi phí ước tính (USD) và tham số; không có tác vụ nào chạy hay trừ phí cho tới khi bạn bấm Xác nhận. Khi số dư thấp, thẻ cung cấp trực tiếp nút "Nạp tiền" và tự động làm mới số dư sau khi thanh toán. Nhấp "Xem trên khung" để xem trước các nút sẽ thay đổi. Quy tắc phê duyệt được cấu hình trong "Cài đặt → Quyền thực thi":
 
-- **Chế độ tự động (mặc định)**: khi số dư tài khoản đủ, các lượt tạo ảnh và âm thanh nhỏ trong hạn mức tích lũy $0,50 mỗi lượt sẽ tự động chạy; video, tác vụ lớn hơn, tạo lại trong cùng lượt, ghi đè mô hình người dùng đã khóa và mô hình không giới hạn chưa được cấp phép vẫn cần bấm thẻ xác nhận ở dưới.
-- **Xác nhận từng lượt / hạn mức tùy chỉnh**: trong cài đặt xác nhận của bảng Zai, bạn có thể chuyển sang "Xác nhận từng tác vụ" hoặc đặt hạn mức tự duyệt mỗi lượt (tác vụ vượt hạn mức, tạo lại trong cùng lượt, ghi đè mô hình khóa và mô hình không giới hạn chưa cấp phép vẫn cần xác nhận).
-- Các hành động không thể hoàn tác như xóa nút hoặc xóa khung luôn yêu cầu xác nhận.
+- **Xem xét**: yêu cầu xác nhận trước mỗi lần tạo có phí và thao tác nhạy cảm.
+- **Tự động (mặc định)**: khi số dư đủ, các tác vụ ảnh/âm thanh nhỏ đến $0,50 và video đơn đến $0,10 trong cửa sổ luân phiên 24 giờ sẽ tự động chạy; các tác vụ vượt hạn mức, chạy theo lô, tạo lại trong cùng lượt, ghi đè mô hình người dùng đã khóa và mô hình không giới hạn chưa được cấp phép vẫn cần bấm thẻ xác nhận.
+- **Turbo**: tự động tạo ảnh, video và âm thanh trong hạn mức ngân sách luân phiên 24 giờ tùy chỉnh; các tác vụ vượt hạn mức hoặc nhạy cảm vẫn cần xác nhận.
+- Các hành động không thể hoàn tác như xóa nút hoặc xóa khung luôn yêu cầu xác nhận (thao tác bấm tạo thủ công trực tiếp trên nút khung không bị ràng buộc bởi mức quyền của agent).
 
 ## 6. Lịch sử {#history}
 

@@ -21,7 +21,7 @@ Cet article couvre les questions les plus courantes concernant les comptes, la p
 
 ### Comment les utilisateurs classiques commencent-ils ? {#how-to-install}
 
-Sur la page d'accueil, cliquez sur « Commencer à créer », inscrivez-vous ou connectez-vous avec un compte de plateforme unifié, puis accédez à la page d'accueil. Saisissez dans le champ de saisie la vidéo que vous souhaitez réaliser, ou joignez un roman, un script et des images de référence. L'envoi du premier message crée un projet et vous amène à la page du projet. Cette étape n'engendre aucun frais.
+Sur la page d'accueil, cliquez sur « Commencer à créer », inscrivez-vous ou connectez-vous avec un compte de plateforme unifié, puis accédez à la page d'accueil. Saisissez dans le champ de saisie la vidéo que vous souhaitez réaliser, ou joignez un roman, un script et des images de référence. L'envoi du premier message crée un projet et vous amène à la page du projet. La création du projet n'entraîne pas de frais distincts ; discuter avec Zai et générer des images, des vidéos et de l'audio sont déduits du même solde en USD selon l'utilisation réelle.
 
 En plus de l'application web, ZaiDrama propose des applications natives pour **macOS (Universal DMG)**, **Windows (64 bits)**, **iOS (App Store)** et **Android (APK)**, disponibles depuis la page d'accueil ou sur l'App Store.
 
@@ -40,7 +40,7 @@ Dans « Espace personnel », sous « Appareils connectés », vous pouvez voir t
 
 ### Que faire si les pages de la plateforme ne s'ouvrent pas ou si les requêtes échouent ? {#page-request-failure}
 
-Vérifiez d'abord votre connexion réseau et votre état de connexion, puis actualisez la page et réessayez. Si un seul projet ou une seule génération échoue, vérifiez la raison de l'échec indiquée dans la conversation ou sur la page des lots. En cas d'échecs persistants, contactez l'assistance en ligne via « Aide et commentaires » dans le menu du compte, en indiquant l'heure et la page où le problème est survenu. Si nécessaire, téléchargez les journaux de diagnostic depuis « Paramètres → Journaux de diagnostic » et envoyez-les à l'assistance. Ne téléversez pas de fichiers d'environnement et ne collez pas d'identifiants dans le chat.
+Vérifiez d'abord votre connexion réseau et votre état de connexion, puis actualisez la page et réessayez. Si un seul projet ou une seule génération échoue, vérifiez la raison de l'échec indiquée dans la conversation ou sur la page des lots. En cas d'échecs persistants, contactez l'assistance en ligne via « Aide et commentaires » dans le menu du compte, en indiquant l'heure et la page où le problème est survenu (vous pouvez joindre des captures d'écran). Ne téléversez pas de fichiers d'environnement et ne collez pas d'identifiants dans le chat.
 
 ### Comment la plateforme se met-elle à jour ? Vais-je perdre mes projets ? {#platform-updates}
 
@@ -70,7 +70,7 @@ Il ne dépassera pas le périmètre que vous approuvez :
 
 - Avant le début du tournage, Zai vous donne un devis. Après avoir cliqué sur « Approuver et démarrer », les étapes comprises dans ce budget s'exécutent automatiquement sans autre interruption.
 - Lorsque le budget de tournage est dépassé ou que le budget de reprise est insuffisant, une carte de confirmation apparaît à nouveau.
-- Les actions sans coût, comme l'analyse du texte source, l'organisation du plan ou la rédaction de la première version du script, sont effectuées directement et vous sont signalées ensuite.
+- Les étapes de planification et de discussion, comme l'analyse du texte source, l'organisation du plan ou la rédaction de la première version du script, n'affichent pas de carte de confirmation multimédia et sont effectuées directement (facturées sur votre solde selon l'utilisation du chat).
 - Lorsque Zai souhaite écraser un contenu que vous avez modifié manuellement, il vous demande également votre consentement au préalable.
 
 ### Puis-je ne tourner qu'une partie d'abord ? {#partial-production}
@@ -184,7 +184,13 @@ Le Canevas créatif est une toile infinie basée sur des nœuds où vous placez 
 
 ### Zai dépensera-t-il directement de l'argent dans le canevas ? {#canvas-approval}
 
-Pas par défaut : lorsque Zai s'apprête à dépenser de l'argent pour une génération, une barre d'approbation apparaît, indiquant le coût estimé en USD et votre solde, pour que vous confirmiez. Vous pouvez changer le mode d'approbation en « Générer directement », ou cocher « Confirmer automatiquement le reste de ce tour » sur la barre d'approbation pour ignorer la confirmation image par image pour le reste de ce tour, jusqu'à une limite cumulée de 0,20 $. Les actions irréversibles comme la suppression de nœuds ou l'effacement du canevas nécessitent toujours une confirmation.
+Pas au-delà de vos Autorisations d'exécution : chaque fois que Zai déclenche une génération multimédia payante nécessitant une confirmation, une carte apparaît avec le coût estimé en USD et les paramètres. Si votre solde est insuffisant, la carte propose un bouton direct « Recharger » et actualise votre solde automatiquement après le paiement. Vous pouvez changer de mode dans « Paramètres → Autorisations » :
+
+- **Vérification** : demande une confirmation avant chaque génération payante et action sensible.
+- **Auto** (par défaut) : exécute automatiquement les petites générations d'images/audio jusqu'à 0,50 $ et les vidéos uniques jusqu'à 0,10 $ sur une fenêtre glissante de 24 heures, avec une seule confirmation par lot.
+- **Turbo** : exécute automatiquement la génération d'images, de vidéos et d'audio dans la limite de votre plafond glissant personnalisé sur 24 heures.
+
+Les actions irréversibles comme la suppression de nœuds ou l'effacement du canevas nécessitent toujours une confirmation (les clics manuels de génération sur les nœuds du canevas ne dépendent pas des niveaux de l'agent).
 
 ### Puis-je partager ou sauvegarder le canevas ? {#canvas-share-export}
 
@@ -197,7 +203,7 @@ Pas par défaut : lorsque Zai s'apprête à dépenser de l'argent pour une gén�
 
 ### Où puis-je vérifier mon solde et mes dépenses ? {#view-and-control-cost}
 
-Le badge de solde dans la barre supérieure indique votre solde actuel en USD ; cliquez dessus pour voir le détail de l'utilisation. Le menu du compte « Facturation et solde » indique le solde disponible, le montant gelé, le détail du solde et l'historique des achats ; vous pouvez également y recharger votre compte. Le solde s'affiche avec 2 décimales (tronqué), tandis que chaque frais et les autres détails affichent 4 décimales. Les récompenses de connexion quotidienne et les récompenses de parrainage se trouvent dans le « Centre de récompenses ».
+« Facturation et solde » dans le menu du compte en bas à gauche de la barre latérale est accessible sur toutes les pages (y compris dans l'espace de travail d'un projet) : il affiche votre solde en USD et ouvre le solde disponible, les montants gelés, le détail d'utilisation, l'historique des achats et la recharge. Le badge de solde de la barre supérieure n'apparaît que sur l'Accueil et la Bibliothèque d'actifs, et les cartes de confirmation avec solde insuffisant proposent aussi un bouton direct « Recharger ». Discuter avec Zai et générer des médias puisent dans ce même solde. Le solde s'affiche avec 2 décimales (tronqué), tandis que chaque frais affiche 4 décimales. Les récompenses quotidiennes et de parrainage se trouvent dans « Centre de récompenses » du menu du compte.
 
 ### Que puis-je télécharger ? {#project-zip-vs-full-backup}
 

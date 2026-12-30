@@ -23,7 +23,7 @@ Ce tutoriel vous guide dans la création de votre premier court drama dans ZaiDr
 
 ## Temps et coût estimés {#time-and-cost}
 
-- L'envoi de votre premier message, la création du projet et la discussion du plan n'entraînent aucun frais ; seule la génération d'images, de vidéos et d'audio est déduite de votre solde (en USD).
+- Discuter avec Zai pour planifier ainsi que générer des images, des vidéos et de l'audio consomment tous le même solde en USD selon l'utilisation réelle (la création du projet elle-même n'entraîne aucun frais supplémentaire). La planification dans la conversation s'exécute directement sans carte de confirmation, tandis que la génération multimédia affiche un devis selon vos Autorisations d'exécution.
 - Le temps de génération vidéo dépend du nombre de segments, de la file d'attente de la plateforme et des modèles utilisés.
 - Votre solde, les montants gelés et les détails de facturation sont disponibles sous « Facturation et solde » dans le menu du compte ; la carte de confirmation avant production indique clairement le coût de ce tournage.
 - Pour votre premier essai, nous vous recommandons d'utiliser une petite quantité de contenu, ou de demander à Zai de « tourner d'abord les deux premiers segments » pour valider le style et les résultats avant d'élargir la portée.
@@ -51,9 +51,9 @@ Le menu du compte dans le coin inférieur gauche de la barre latérale donne acc
 | Centre de récompenses | Récompenses de connexion quotidienne et récompenses de parrainage |
 | Thème clair / sombre | Basculer entre l'apparence claire et sombre |
 | Langue | Changer la langue d'affichage de l'interface |
-| Paramètres | Profil, gestion du stockage, Jetons d'accès (pour que les outils externes et clients MCP accèdent à ZaiDrama ; distincts des clés API de la console développeur), téléchargements d'applications natives, à propos et journaux de diagnostic |
+| Paramètres | Profil, gestion du stockage, préférences générales et mises à jour de l'application bureau, autorisations d'exécution, Jetons d'accès (pour que les outils externes et clients MCP accèdent à ZaiDrama ; distincts des clés API de la console développeur) et guide de démarrage |
 
-Votre solde actuel en USD s'affiche en ligne dans la barre supérieure et le menu du compte ; cliquez dessus pour consulter les détails d'utilisation. Pour obtenir une assistance humaine, contactez le support en ligne via « Aide et commentaires ».
+Le menu du compte en bas à gauche de la barre latérale donne accès à « Facturation et solde » et à la recharge depuis toutes les pages (y compris dans l'espace de travail d'un projet) ; le badge de solde de la barre supérieure n'apparaît que sur l'Accueil et la Bibliothèque d'actifs. Lorsqu'une carte de confirmation s'affiche avec un solde insuffisant, vous pouvez aussi cliquer directement sur son bouton « Recharger » et continuer après le paiement. Pour une assistance humaine, contactez le support en ligne via « Aide et commentaires » dans le menu du compte.
 
 ## 2. Démarrer un projet depuis la page d'accueil {#start-conversation}
 
@@ -109,7 +109,7 @@ Zai organise vos exigences en un plan modifiable à trois niveaux :
 
 Les projets ne nécessitent pas de choisir dès le départ un mode comme « court drama / narration / publicité », ni de sélectionner à l'avance une voie « storyboard / image de référence » : chaque segment décide de son propre parcours de production, et une même œuvre peut mélanger les approches. Après l'import d'un roman ou d'un script, Zai recommande également un style de projet (réaliste, drama BD 3D ou drama BD 2D), avec le réaliste par défaut.
 
-Pour les actions non facturées comme l'organisation du plan, l'analyse du texte source et la rédaction de la première version du script, Zai les effectue simplement puis vous en informe. Il n'affiche une carte de confirmation que lorsqu'il doit écraser un contenu que vous avez personnellement modifié. Voir [Flux de travail créatifs](./workflows.md) pour plus de détails.
+Pour les étapes de planification et de discussion comme l'organisation du plan, l'analyse du texte source et la rédaction de la première version du script, Zai les effectue directement sans carte de confirmation multimédia (facturé sur votre solde selon l'utilisation du chat). Il affiche une carte de confirmation lorsqu'il doit écraser un contenu que vous avez modifié ou lancer une génération multimédia payante selon vos autorisations. Voir [Flux de travail créatifs](./workflows.md) pour plus de détails.
 
 ### 4.3 Adoption du plan et confirmation de production {#proposal-gate}
 

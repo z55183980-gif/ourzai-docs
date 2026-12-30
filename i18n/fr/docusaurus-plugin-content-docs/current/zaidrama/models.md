@@ -61,7 +61,7 @@ Les requêtes qui dépassent les capacités déclarées d'un modèle (par exempl
 
 ## 4. Modèles sans restriction et politiques de contenu {#uncensored-models}
 
-Les modèles standards sont utilisés par défaut. Les comptes adultes vérifiés (18+) peuvent activer volontairement les **modèles d'image et de vidéo sans restriction (Uncensored)** dans les paramètres du compte, puis définir une politique par projet ou par canevas :
+Les modèles standards sont utilisés par défaut. Les comptes adultes éligibles (18+) peuvent contacter l'assistance en ligne pour activer les **modèles d'image et de vidéo sans restriction (Uncensored)**, puis définir une politique par projet ou par canevas :
 
 | Politique | Libellé dans l'interface | Comportement |
 | --- | --- | --- |

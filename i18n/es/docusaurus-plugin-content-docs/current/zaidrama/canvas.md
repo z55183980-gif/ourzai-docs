@@ -80,11 +80,12 @@ Zai en el lienzo no asume que estás haciendo un corto dramático; escribir hist
 
 ### 5.1 Confirmar antes de generar {#approval}
 
-Cuando una generación va a costar dinero, por defecto Zai fija abajo una tarjeta de confirmación pendiente con el coste estimado (en USD) y los parámetros; nada se envía ni se cobra hasta que pulses Confirmar; haz clic en «Ver en el lienzo» para previsualizar qué nodos cambiarán.
+Cuando Zai va a iniciar una generación de pago que requiere confirmación, fija abajo una tarjeta de confirmación pendiente con el coste estimado (en USD) y los parámetros; nada se envía ni se cobra hasta que pulses Confirmar. Si el saldo es insuficiente, la tarjeta ofrece un botón directo «Recargar» y actualiza el saldo automáticamente tras el pago. Haz clic en «Ver en el lienzo» para previsualizar qué nodos cambiarán. Las reglas de confirmación se configuran en «Ajustes → Permisos»:
 
-- **Modo automático (predeterminado)**: si el saldo es suficiente, los trabajos pequeños de imagen y audio de hasta 0,50 $ acumulados por turno se ejecutan automáticamente; los vídeos, trabajos mayores, reintentos en el mismo turno, cambios de un modelo bloqueado por el usuario y modelos sin restricciones no aprobados siguen requiriendo pulsar la tarjeta inferior.
-- **Confirmar cada trabajo / presupuesto personalizado**: en los ajustes del panel de Zai puedes cambiar a «Confirmar cada trabajo» o definir un límite de aprobación automática por turno (los excesos de presupuesto, reintentos del mismo turno, cambios de modelo bloqueado y modelos sin restricciones no aprobados siguen pidiendo confirmación).
-- Las acciones irreversibles, como eliminar nodos o limpiar el lienzo, siempre requieren confirmación.
+- **Revisar**: pide confirmación antes de cada generación de pago o acción sensible.
+- **Automático (predeterminado)**: si el saldo es suficiente, los trabajos pequeños de imagen y audio de hasta 0,50 $ y vídeos individuales de hasta 0,10 $ en una ventana móvil de 24 horas se ejecutan automáticamente; los trabajos que superen el límite, lotes, reintentos en el mismo turno, cambios de un modelo bloqueado por el usuario y modelos sin restricciones no aprobados siguen requiriendo confirmación.
+- **Turbo**: ejecuta automáticamente imagen, vídeo y audio dentro de un límite móvil personalizado de 24 horas; los excesos de presupuesto y las acciones sensibles siguen pidiendo confirmación.
+- Las acciones irreversibles, como eliminar nodos o limpiar el lienzo, siempre requieren confirmación (los clics manuales de generación en nodos del lienzo no están sujetos a estos niveles del agente).
 
 ## 6. Historial {#history}
 

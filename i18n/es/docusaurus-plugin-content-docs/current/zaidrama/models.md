@@ -61,7 +61,7 @@ Las solicitudes que superan las capacidades declaradas de un modelo (por ejemplo
 
 ## 4. Modelos sin restricciones y políticas de contenido {#uncensored-models}
 
-De forma predeterminada se utilizan modelos estándar. Las cuentas de adultos verificadas (18+) pueden activar voluntariamente los **modelos de imagen y vídeo sin restricciones (Uncensored)** en los ajustes de la cuenta y definir una política por proyecto o por lienzo:
+De forma predeterminada se utilizan modelos estándar. Las cuentas de adultos elegibles (18+) pueden contactar con el soporte en línea para activar los **modelos de imagen y vídeo sin restricciones (Uncensored)** y, una vez habilitados, definir una política por proyecto o por lienzo:
 
 | Política | Etiqueta en la interfaz | Comportamiento |
 | --- | --- | --- |

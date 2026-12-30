@@ -61,7 +61,7 @@ Requests that exceed a model's declared capabilities (for example, passing an en
 
 ## 4. Uncensored Models and Content Policies {#uncensored-models}
 
-Standard models are used by default. Verified adult (18+) accounts can optionally opt in to **uncensored image and video models** in account settings, and set a per-project or per-canvas uncensored policy:
+Standard models are used by default. Eligible adult (18+) accounts can contact online support to activate **uncensored image and video models**, and once enabled, set a per-project or per-canvas uncensored policy:
 
 | Policy | UI label | Behavior |
 | --- | --- | --- |

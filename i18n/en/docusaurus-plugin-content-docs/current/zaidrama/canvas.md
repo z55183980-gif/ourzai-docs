@@ -80,11 +80,12 @@ Canvas Zai does not assume you are making a short drama; writing stories, making
 
 ### 5.1 Confirm before generating {#approval}
 
-When a generation will cost money, by default Zai pins a pending confirmation card at the bottom stating the estimated cost (in USD) and parameters, and nothing submits or charges until you click Confirm; click "View on canvas" to preview which nodes it will change first.
+When Zai triggers a billed generation that requires confirmation, it pins a pending confirmation card at the bottom stating the estimated cost (in USD) and parameters, and nothing submits or charges until you click Confirm; when your balance is low, the card provides a direct "Top up" button and refreshes your balance automatically after payment. Click "View on canvas" to preview which nodes it will change first. Approval rules are configured under "Settings → Permissions":
 
-- **Auto mode (default)**: when account balance is healthy, small image and audio jobs up to $0.50 cumulative per turn run automatically; videos, larger jobs, same-turn rerolls, overrides of a user-locked model, and unapproved uncensored models still require clicking the bottom confirmation card.
-- **Confirm each / custom budget**: in the Zai panel's approval settings, you can switch to "Confirm each job" or set a custom per-turn auto-approve budget (over-budget jobs, same-turn rerolls, locked-model overrides, and unapproved uncensored models still require confirmation).
-- Irreversible actions such as deleting nodes or clearing the canvas always require confirmation.
+- **Review**: ask for confirmation before every billed generation and sensitive action.
+- **Auto (default)**: when account balance is healthy, small image/audio jobs up to $0.50 and single videos up to $0.10 within a rolling 24-hour window run automatically; jobs above the cap, batch runs, same-turn rerolls, overrides of a user-locked model, and unapproved uncensored models still require clicking the confirmation card.
+- **Turbo**: auto-runs image, video, and audio generation within a custom rolling 24-hour budget cap; jobs above the cap or sensitive actions still require confirmation.
+- Irreversible actions such as deleting nodes or clearing the canvas always require confirmation (manual generation clicks on canvas nodes bypass agent permission tiers).
 
 ## 6. History {#history}
 

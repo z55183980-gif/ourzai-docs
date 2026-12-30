@@ -21,7 +21,7 @@ Bài viết này tổng hợp các câu hỏi thường gặp nhất về tài k
 
 ### Người dùng thông thường bắt đầu như thế nào? {#how-to-install}
 
-Trên trang đích, hãy nhấp vào "Bắt đầu sáng tạo", đăng ký hoặc đăng nhập bằng tài khoản nền tảng hợp nhất, sau đó vào trang chủ. Nhập loại video bạn muốn làm vào ô nhập liệu, hoặc đính kèm tiểu thuyết, kịch bản và ảnh tham chiếu. Gửi tin nhắn đầu tiên sẽ tạo một dự án và đưa bạn đến trang dự án. Bước này không phát sinh bất kỳ khoản phí nào.
+Trên trang đích, hãy nhấp vào "Bắt đầu sáng tạo", đăng ký hoặc đăng nhập bằng tài khoản nền tảng hợp nhất, sau đó vào trang chủ. Nhập loại video bạn muốn làm vào ô nhập liệu, hoặc đính kèm tiểu thuyết, kịch bản và ảnh tham chiếu. Gửi tin nhắn đầu tiên sẽ tạo một dự án và đưa bạn đến trang dự án. Việc tạo dự án không thu phí riêng; trò chuyện với Zai và tạo hình ảnh, video, âm thanh đều trừ vào cùng một số dư USD theo mức sử dụng thực tế.
 
 Bên cạnh ứng dụng web, ZaiDrama còn cung cấp các ứng dụng gốc cho **macOS (Universal DMG)**, **Windows (64-bit)**, **iOS (App Store)** và **Android (APK)**, có thể tải xuống từ trang chủ hoặc trên App Store.
 
@@ -40,7 +40,7 @@ Trong "Trung tâm cá nhân", mục "Thiết bị đăng nhập", bạn có th�
 
 ### Tôi nên làm gì nếu trang nền tảng không mở được hoặc yêu cầu thất bại? {#page-request-failure}
 
-Trước tiên, hãy kiểm tra kết nối mạng và trạng thái đăng nhập, sau đó làm mới trang và thử lại. Nếu chỉ một dự án hoặc lần tạo cụ thể thất bại, hãy kiểm tra lý do thất bại được nêu trong hội thoại hoặc trang lô. Với các lỗi kéo dài, hãy liên hệ hỗ trợ trực tuyến qua mục "Trợ giúp & Phản hồi" trong menu tài khoản, ghi rõ thời gian và trang xảy ra lỗi. Nếu cần, hãy tải nhật ký chẩn đoán từ "Cài đặt → Nhật ký chẩn đoán" và gửi cho bộ phận hỗ trợ. Không tải lên tệp môi trường hoặc dán thông tin xác thực vào khung trò chuyện.
+Trước tiên, hãy kiểm tra kết nối mạng và trạng thái đăng nhập, sau đó làm mới trang và thử lại. Nếu chỉ một dự án hoặc lần tạo cụ thể thất bại, hãy kiểm tra lý do thất bại được nêu trong hội thoại hoặc trang lô. Với các lỗi kéo dài, hãy liên hệ hỗ trợ trực tuyến qua mục "Trợ giúp & Phản hồi" trong menu tài khoản, ghi rõ thời gian và trang xảy ra lỗi (bạn có thể đính kèm ảnh chụp màn hình). Không tải lên tệp môi trường hoặc dán thông tin xác thực vào khung trò chuyện.
 
 ### Nền tảng cập nhật như thế nào? Tôi có bị mất dự án không? {#platform-updates}
 
@@ -70,7 +70,7 @@ Zai sẽ không vượt quá phạm vi bạn đã phê duyệt:
 
 - Trước khi bắt đầu quay, Zai sẽ đưa cho bạn báo giá. Sau khi bạn nhấp "Phê duyệt & Bắt đầu", các bước trong ngân sách đó sẽ chạy tự động mà không bị gián đoạn thêm.
 - Khi vượt quá ngân sách quay hoặc ngân sách làm lại không đủ, thẻ xác nhận sẽ xuất hiện lại.
-- Các hành động không tốn phí, chẳng hạn như phân tích văn bản nguồn, sắp xếp kế hoạch hoặc viết bản nháp kịch bản đầu tiên, sẽ được thực hiện trực tiếp và báo cáo lại cho bạn sau đó.
+- Các bước lập kế hoạch và trò chuyện như phân tích văn bản nguồn, sắp xếp kế hoạch hoặc viết bản nháp kịch bản đầu tiên không hiển thị thẻ xác nhận đa phương tiện và được thực hiện trực tiếp (trừ vào số dư theo mức sử dụng trò chuyện).
 - Khi Zai muốn ghi đè nội dung bạn đã chỉnh sửa thủ công, Zai cũng sẽ xin sự đồng ý của bạn trước.
 
 ### Tôi có thể chỉ quay một phần trước không? {#partial-production}
@@ -184,7 +184,13 @@ Canvas sáng tạo là không gian canvas vô hạn dựa trên nút, nơi bạn
 
 ### Zai có tiêu tiền trực tiếp trong canvas không? {#canvas-approval}
 
-Mặc định là không: khi Zai sắp tiêu tiền để tạo nội dung, một thanh phê duyệt sẽ xuất hiện hiển thị chi phí ước tính bằng USD và số dư của bạn để bạn xác nhận. Bạn có thể đổi chế độ phê duyệt thành "Tạo trực tiếp", hoặc tích vào "Tự xác nhận phần còn lại của lượt này" trên thanh phê duyệt để bỏ qua việc xác nhận từng ảnh cho phần còn lại của lượt đó với giới hạn cộng dồn tối đa 0,20 USD. Các hành động không thể hoàn tác như xóa nút hoặc dọn canvas luôn yêu cầu xác nhận.
+Không vượt quá Quyền thực thi của bạn: mỗi khi Zai thực hiện tác vụ tạo đa phương tiện có phí cần xác nhận, một thẻ xác nhận sẽ hiển thị chi phí ước tính (USD) và tham số. Nếu số dư thấp, thẻ cung cấp trực tiếp nút "Nạp tiền" và tự động làm mới số dư sau khi thanh toán. Bạn có thể chuyển chế độ tại "Cài đặt → Quyền thực thi":
+
+- **Xem xét**: hỏi xác nhận trước mọi lần tạo có phí và thao tác nhạy cảm.
+- **Tự động** (mặc định): tự chạy các tác vụ ảnh/âm thanh nhỏ trong hạn mức luân phiên 24 giờ là $0,50 và video đơn trong mức $0,10, xác nhận gộp một lần cho mỗi lô.
+- **Turbo**: tự động chạy tạo ảnh, video và âm thanh trong hạn mức ngân sách luân phiên 24 giờ do bạn tùy chỉnh.
+
+Các hành động không thể hoàn tác như xóa nút hoặc dọn canvas luôn yêu cầu xác nhận (thao tác bấm tạo thủ công trực tiếp trên nút canvas không bị ràng buộc bởi các mức quyền của agent).
 
 ### Tôi có thể chia sẻ hoặc sao lưu canvas không? {#canvas-share-export}
 
@@ -197,7 +203,7 @@ Mặc định là không: khi Zai sắp tiêu tiền để tạo nội dung, m�
 
 ### Tôi có thể xem số dư và chi phí ở đâu? {#view-and-control-cost}
 
-Huy hiệu số dư trên thanh trên cùng hiển thị số dư USD hiện tại của bạn; nhấp vào đó để xem chi tiết sử dụng. Mục "Thanh toán & Số dư" trong menu tài khoản hiển thị số dư khả dụng, số tiền bị đóng băng, chi tiết số dư và lịch sử mua; bạn cũng có thể nạp tiền ở đó. Số dư hiển thị 2 chữ số thập phân (cắt cụt), trong khi mỗi khoản phí và các chi tiết khác hiển thị 4 chữ số thập phân. Phần thưởng đăng nhập hằng ngày và phần thưởng giới thiệu nằm trong "Trung tâm phần thưởng".
+Mục "Thanh toán & Số dư" trong menu tài khoản ở góc dưới bên trái thanh bên luôn sẵn dùng trên mọi trang (kể cả trong không gian làm việc của dự án), hiển thị số dư USD và mở trang xem số dư khả dụng, số tiền tạm giữ, chi tiết sử dụng, lịch sử mua và nạp tiền. Huy hiệu số dư trên thanh trên cùng chỉ hiển thị ở Trang chủ và Thư viện tài nguyên, đồng thời thẻ xác nhận khi thiếu số dư cũng có nút "Nạp tiền" trực tiếp. Cả trò chuyện với Zai và tạo nội dung đa phương tiện đều dùng chung số dư này. Số dư hiển thị 2 chữ số thập phân (cắt cụt), còn từng khoản phí hiển thị 4 chữ số thập phân. Phần thưởng đăng nhập hằng ngày và phần thưởng giới thiệu nằm trong "Trung tâm phần thưởng" của menu tài khoản.
 
 ### Tôi có thể tải xuống những gì? {#project-zip-vs-full-backup}
 

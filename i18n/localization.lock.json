@@ -121,7 +121,7 @@
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/platform/account.md": {
     "source": "docs/platform/account.md",
-    "sha256": "7e42d91416ef7e10f43a178798f0479e8f4094450f73c758a41ee8260b11cc88"
+    "sha256": "072c188ce0c3a2c88d015774aa2aa9573835c20e4fea00828692f9f669c51ef9"
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/platform/overview.md": {
     "source": "docs/platform/overview.md",
@@ -153,27 +153,27 @@
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
     "source": "docs/zaidrama/canvas.md",
-    "sha256": "7936e4a59eec7acf12aa49dee6a0e28d4133d17d9c796424eddf816d44c020e4"
+    "sha256": "74efb384580bcf31c9e38d41746ff7cda0780d9362c3f05c1eea4916306ce44c"
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "docs/zaidrama/faq.md",
-    "sha256": "652b64b8c8729001450ae6844db3591b49be7dd88e5f2b7086fa1f3fe4141c57"
+    "sha256": "299fba43626567564cd75ded7fc6657a877aaffe587fd35838949625739795e6"
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
     "source": "docs/zaidrama/getting-started.md",
-    "sha256": "afae4142c8a1d88d9049ab882ece4e1ce301e3e89ddde05a648f79fa129dc42e"
+    "sha256": "37d4a10134ffa3cbb0993fd49a94a31a1527c97527776e8077d979e8b943a574"
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
     "source": "docs/zaidrama/mcp.md",
-    "sha256": "a220b330346eea2375c5ae733a51f17d580979f720ddb00274779a06eecc2ed2"
+    "sha256": "1a77ba0a76d926e6dbb2dc41bad986c542ab881a235cf27c2d2850df607a802f"
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
     "source": "docs/zaidrama/models.md",
-    "sha256": "437030a0ab1ae1843d1a0d824ca0af7d5b5820fd857c05d83cf813da923263d3"
+    "sha256": "b6a542b40bc23519c37c05a02bb5f9fff82296f67034c8737575d6536c257f0d"
   },
   "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
     "source": "docs/zaidrama/workflows.md",
-    "sha256": "05fd0406267edecabbbf8b9ddd41bf23362753d2215778b1606ade51e881ce2c"
+    "sha256": "5d92e7e7e91d3f4cc062c4f6af6260e32f504801e086c9d2178714881ad044e8"
   },
   "i18n/zh-HK/code.json": {
     "source": "i18n/zh-Hans/code.json",
@@ -313,7 +313,7 @@
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/platform/account.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/account.md",
-    "sha256": "e2dda89c933b09dfe3c556a5b38e5a0db153abc71e076666b977afa9997f1250"
+    "sha256": "03ea043e93d8bec0b8bfe217f093594a53ee2961a4500df308bd1d44b52990e8"
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/platform/overview.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/overview.md",
@@ -345,27 +345,27 @@
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
-    "sha256": "0ac89be2d81d0ac7f3b6f1e757db02f543ec506b9caa231f5d53f9e94f0e08a6"
+    "sha256": "e66df0b81825e5aeecf805ac8be4753a9dfc837693ff44473327cf90a0f28247"
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
-    "sha256": "dfbaeb4689ca52bb5158c79bc44847a42a576a1ce610395bf2868f8141a1418c"
+    "sha256": "021758eecc098ab494674622752bb191e68a2fbf5f693a6c922383c1d027677f"
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
-    "sha256": "7c530557479b89041a36e51580485e8b0302d2ba7769d530308259bc1e8807f7"
+    "sha256": "12c0ef8641be371bffa4d5ef5073ed89d2a8b32169875c2974a9a34ee2d7e391"
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/mcp.md",
-    "sha256": "7b25d7827f729791caba76472fc784d2c65e6ff9a60b4448a8a3106bad7cd3af"
+    "sha256": "b7eaf1ceef5b10dc01ce49668aac30b60cbb9a78dc2b7b76a01d356145f6fd3c"
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/models.md",
-    "sha256": "271ef4a5d53814ac140a58700e1225acf27975669f1b18013c7320f1b32d9597"
+    "sha256": "f80a1b09b9fc64e079176714072b4c6456d9a9449c11a888eb5fef93755ca85d"
   },
   "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/workflows.md",
-    "sha256": "df67d8cc1c6d6e7e66b91aedfdba30e00165160b580d1d57ef5fceac362e29f6"
+    "sha256": "0a013bb8d183b2cb8a5d85e49a6b0413e596471f1d962c8c47886e2699dfb432"
   },
   "i18n/fr/code.json": {
     "source": "i18n/en/code.json",
@@ -505,7 +505,7 @@
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/platform/account.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/account.md",
-    "sha256": "e2dda89c933b09dfe3c556a5b38e5a0db153abc71e076666b977afa9997f1250"
+    "sha256": "03ea043e93d8bec0b8bfe217f093594a53ee2961a4500df308bd1d44b52990e8"
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/platform/overview.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/overview.md",
@@ -537,27 +537,27 @@
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
-    "sha256": "0ac89be2d81d0ac7f3b6f1e757db02f543ec506b9caa231f5d53f9e94f0e08a6"
+    "sha256": "e66df0b81825e5aeecf805ac8be4753a9dfc837693ff44473327cf90a0f28247"
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
-    "sha256": "dfbaeb4689ca52bb5158c79bc44847a42a576a1ce610395bf2868f8141a1418c"
+    "sha256": "021758eecc098ab494674622752bb191e68a2fbf5f693a6c922383c1d027677f"
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
-    "sha256": "7c530557479b89041a36e51580485e8b0302d2ba7769d530308259bc1e8807f7"
+    "sha256": "12c0ef8641be371bffa4d5ef5073ed89d2a8b32169875c2974a9a34ee2d7e391"
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/mcp.md",
-    "sha256": "7b25d7827f729791caba76472fc784d2c65e6ff9a60b4448a8a3106bad7cd3af"
+    "sha256": "b7eaf1ceef5b10dc01ce49668aac30b60cbb9a78dc2b7b76a01d356145f6fd3c"
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/models.md",
-    "sha256": "271ef4a5d53814ac140a58700e1225acf27975669f1b18013c7320f1b32d9597"
+    "sha256": "f80a1b09b9fc64e079176714072b4c6456d9a9449c11a888eb5fef93755ca85d"
   },
   "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/workflows.md",
-    "sha256": "df67d8cc1c6d6e7e66b91aedfdba30e00165160b580d1d57ef5fceac362e29f6"
+    "sha256": "0a013bb8d183b2cb8a5d85e49a6b0413e596471f1d962c8c47886e2699dfb432"
   },
   "i18n/vi/code.json": {
     "source": "i18n/en/code.json",
@@ -697,7 +697,7 @@
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/platform/account.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/account.md",
-    "sha256": "e2dda89c933b09dfe3c556a5b38e5a0db153abc71e076666b977afa9997f1250"
+    "sha256": "03ea043e93d8bec0b8bfe217f093594a53ee2961a4500df308bd1d44b52990e8"
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/platform/overview.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/overview.md",
@@ -729,27 +729,27 @@
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
-    "sha256": "0ac89be2d81d0ac7f3b6f1e757db02f543ec506b9caa231f5d53f9e94f0e08a6"
+    "sha256": "e66df0b81825e5aeecf805ac8be4753a9dfc837693ff44473327cf90a0f28247"
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
-    "sha256": "dfbaeb4689ca52bb5158c79bc44847a42a576a1ce610395bf2868f8141a1418c"
+    "sha256": "021758eecc098ab494674622752bb191e68a2fbf5f693a6c922383c1d027677f"
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
-    "sha256": "7c530557479b89041a36e51580485e8b0302d2ba7769d530308259bc1e8807f7"
+    "sha256": "12c0ef8641be371bffa4d5ef5073ed89d2a8b32169875c2974a9a34ee2d7e391"
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/mcp.md",
-    "sha256": "7b25d7827f729791caba76472fc784d2c65e6ff9a60b4448a8a3106bad7cd3af"
+    "sha256": "b7eaf1ceef5b10dc01ce49668aac30b60cbb9a78dc2b7b76a01d356145f6fd3c"
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/models.md",
-    "sha256": "271ef4a5d53814ac140a58700e1225acf27975669f1b18013c7320f1b32d9597"
+    "sha256": "f80a1b09b9fc64e079176714072b4c6456d9a9449c11a888eb5fef93755ca85d"
   },
   "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/workflows.md",
-    "sha256": "df67d8cc1c6d6e7e66b91aedfdba30e00165160b580d1d57ef5fceac362e29f6"
+    "sha256": "0a013bb8d183b2cb8a5d85e49a6b0413e596471f1d962c8c47886e2699dfb432"
   },
   "i18n/ja/code.json": {
     "source": "i18n/en/code.json",
@@ -889,7 +889,7 @@
   },
   "i18n/es/docusaurus-plugin-content-docs/current/platform/account.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/account.md",
-    "sha256": "e2dda89c933b09dfe3c556a5b38e5a0db153abc71e076666b977afa9997f1250"
+    "sha256": "03ea043e93d8bec0b8bfe217f093594a53ee2961a4500df308bd1d44b52990e8"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/platform/overview.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/overview.md",
@@ -921,27 +921,27 @@
   },
   "i18n/es/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
-    "sha256": "0ac89be2d81d0ac7f3b6f1e757db02f543ec506b9caa231f5d53f9e94f0e08a6"
+    "sha256": "e66df0b81825e5aeecf805ac8be4753a9dfc837693ff44473327cf90a0f28247"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
-    "sha256": "dfbaeb4689ca52bb5158c79bc44847a42a576a1ce610395bf2868f8141a1418c"
+    "sha256": "021758eecc098ab494674622752bb191e68a2fbf5f693a6c922383c1d027677f"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
-    "sha256": "7c530557479b89041a36e51580485e8b0302d2ba7769d530308259bc1e8807f7"
+    "sha256": "12c0ef8641be371bffa4d5ef5073ed89d2a8b32169875c2974a9a34ee2d7e391"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/mcp.md",
-    "sha256": "7b25d7827f729791caba76472fc784d2c65e6ff9a60b4448a8a3106bad7cd3af"
+    "sha256": "b7eaf1ceef5b10dc01ce49668aac30b60cbb9a78dc2b7b76a01d356145f6fd3c"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/models.md",
-    "sha256": "271ef4a5d53814ac140a58700e1225acf27975669f1b18013c7320f1b32d9597"
+    "sha256": "f80a1b09b9fc64e079176714072b4c6456d9a9449c11a888eb5fef93755ca85d"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/workflows.md",
-    "sha256": "df67d8cc1c6d6e7e66b91aedfdba30e00165160b580d1d57ef5fceac362e29f6"
+    "sha256": "0a013bb8d183b2cb8a5d85e49a6b0413e596471f1d962c8c47886e2699dfb432"
   },
   "i18n/es/code.json": {
     "source": "i18n/en/code.json",

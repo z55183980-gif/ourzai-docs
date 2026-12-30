@@ -23,7 +23,7 @@ Al terminar este tutorial podrás:
 
 ## Tiempo y coste estimados {#time-and-cost}
 
-- Enviar el primer mensaje, crear un proyecto y discutir el plan no genera cargos; solo la generación de imágenes, vídeo y audio descuenta de tu saldo (en USD).
+- Tanto chatear con Zai para planificar como generar imágenes, vídeo y audio se descuentan del mismo saldo en USD según el uso real (crear el proyecto en sí no tiene coste adicional). La planificación en el chat se ejecuta directamente sin tarjetas de confirmación, mientras que la generación multimedia muestra presupuestos previos según tus Permisos de ejecución.
 - El tiempo de generación del vídeo depende del número de segmentos, de la cola de la plataforma y de los modelos utilizados.
 - Tu saldo, los importes retenidos y los detalles de facturación están disponibles en "Facturación y saldo" dentro del menú de cuenta; la tarjeta de confirmación que aparece antes de la producción indica claramente cuánto costará este rodaje.
 - Para tu primer intento, te recomendamos usar solo una pequeña cantidad de contenido, o decirle a Zai que "rode primero los dos primeros segmentos" para validar el estilo y los resultados antes de ampliar el alcance.
@@ -51,9 +51,9 @@ El menú de cuenta situado en la esquina inferior izquierda de la barra lateral 
 | Centro de recompensas | Recompensas por inicio de sesión diario y recompensas por referidos |
 | Tema claro / oscuro | Alternar entre apariencia clara y oscura |
 | Idioma | Cambiar el idioma de la interfaz |
-| Ajustes | Perfil, gestión de almacenamiento, Tokens de acceso (para que herramientas externas y clientes MCP accedan a ZaiDrama; distintos de las claves de API de la consola para desarrolladores), descargas de aplicaciones nativas, acerca de y registros de diagnóstico |
+| Ajustes | Perfil, gestión de almacenamiento, preferencias generales y actualizaciones de escritorio, permisos de ejecución, Tokens de acceso (para que herramientas externas y clientes MCP accedan a ZaiDrama; distintos de las claves de API de la consola para desarrolladores) y guía inicial |
 
-Tu saldo actual en USD se muestra en línea en la barra superior y en el menú de cuenta; haz clic para ver los detalles de uso. Para asistencia humana, contacta con el soporte en línea mediante "Ayuda y comentarios".
+El menú de cuenta en la esquina inferior izquierda de la barra lateral ofrece «Facturación y saldo» y recarga en todas las páginas (incluido el espacio de trabajo del proyecto); la insignia de saldo de la barra superior solo aparece en Inicio y Activos globales. Si aparece una tarjeta de confirmación con saldo insuficiente, también puedes hacer clic directamente en su botón «Recargar» y continuar tras el pago. Para asistencia humana, contacta con el soporte en línea desde «Ayuda y comentarios» en el menú de cuenta.
 
 ## 2. Crea un proyecto desde la página de inicio {#start-conversation}
 
@@ -109,7 +109,7 @@ Zai organiza tus requisitos en un plan editable de tres capas:
 
 Los proyectos no requieren elegir por adelantado un modo como "drama corto / narración / anuncio", ni tampoco seleccionar de antemano una vía de "guion gráfico / imagen de referencia": cada segmento decide su propia ruta de producción, y una misma obra puede combinar enfoques. Después de que importes una novela o un guion, Zai también recomienda un estilo de proyecto (realista, drama cómico 3D o drama cómico 2D), con el realista como opción predeterminada.
 
-En las acciones sin coste, como organizar el plan, analizar el texto fuente o escribir el primer borrador del guion, Zai simplemente las completa y te lo comunica. Solo muestra una tarjeta de confirmación cuando necesita sobrescribir contenido que hayas editado personalmente. Consulta [Flujos de trabajo creativos](./workflows.md) para más detalles.
+En las acciones de planificación y chat, como organizar el plan, analizar el texto fuente o escribir el primer borrador del guion, Zai las completa directamente sin mostrar tarjetas de confirmación multimedia (se descuentan del saldo según el uso del chat). Solo muestra una tarjeta de confirmación cuando necesita sobrescribir contenido que hayas editado manualmente o al iniciar generaciones multimedia de pago según tus permisos. Consulta [Flujos de trabajo creativos](./workflows.md) para más detalles.
 
 ### 4.3 Adopción del plan y confirmación de producción {#proposal-gate}
 

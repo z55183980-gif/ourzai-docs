@@ -31,7 +31,7 @@ flowchart TD
 
 ## 2. From conversation to project {#conversation-to-project}
 
-When you send your first message on the home page (optionally with images and novel / screenplay files), the platform creates the project and opens the project page. Creating the project, analyzing the source text, and discussing the plan are free of charge.
+When you send your first message on the home page (optionally with images and novel / screenplay files), the platform creates the project and opens the project page. Creating a project has no separate fee; chatting with Zai to plan and generating images, video, and audio all draw from the same USD balance based on actual usage, while analyzing source text and discussing plans run directly without media confirmation cards.
 
 If you provide a novel or screenplay, Zai first checks for **blocking issues**: problems that would prevent viewers from following what happened (missing episode gaps, contradictions, unintroduced character or prop entrances, missing transitions between state changes, or unfilmable actions), each with a proposed fix so you can decide whether to adjust or film as written; minor polish does not block progress.
 

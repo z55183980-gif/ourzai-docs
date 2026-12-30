@@ -80,11 +80,12 @@ La toile Zai ne présuppose pas que vous réalisez une mini-série ; écrire des
 
 ### 5.1 Confirmer avant de générer {#approval}
 
-Lorsqu’une génération est payante, par défaut Zai épingle une carte de confirmation en bas indiquant le coût estimé (en USD) et les paramètres ; rien n’est soumis ni facturé avant votre clic sur Confirmer ; cliquez sur « Voir sur la toile » pour prévisualiser les nœuds concernés.
+Lorsque Zai déclenche une génération payante nécessitant une confirmation, il épingle une carte de confirmation en bas indiquant le coût estimé (en USD) et les paramètres ; rien n’est soumis ni facturé avant votre clic sur Confirmer. En cas de solde insuffisant, la carte propose un bouton direct « Recharger » et actualise votre solde automatiquement après le paiement. Cliquez sur « Voir sur la toile » pour prévisualiser les nœuds concernés. Les règles de confirmation sont gérées dans « Paramètres → Autorisations » :
 
-- **Mode auto (par défaut)** : lorsque le solde est suffisant, les petites générations d’image et d’audio jusqu’à 0,50 $ cumulés par tour s’exécutent automatiquement ; les vidéos, tâches plus coûteuses, relances dans le même tour, remplacements d’un modèle verrouillé et modèles sans restriction non autorisés demandent toujours un clic de confirmation.
-- **Confirmation à chaque tâche / budget personnalisé** : dans les paramètres du panneau Zai, vous pouvez passer en « Confirmer chaque tâche » ou fixer un plafond d’approbation automatique par tour (les dépassements, relances du même tour, remplacements de modèle verrouillé et modèles sans restriction non autorisés restent soumis à confirmation).
-- Les actions irréversibles telles que la suppression de nœuds ou l’effacement de la toile nécessitent toujours une confirmation.
+- **Vérification** : demande une confirmation avant chaque génération payante et action sensible.
+- **Auto (par défaut)** : lorsque le solde est suffisant, les petites générations d’image/audio jusqu’à 0,50 $ et les vidéos uniques jusqu’à 0,10 $ sur une fenêtre glissante de 24 heures s’exécutent automatiquement ; les dépassements, lots, relances dans le même tour, remplacements d’un modèle verrouillé et modèles sans restriction non autorisés demandent toujours une confirmation.
+- **Turbo** : exécute automatiquement images, vidéos et audio dans un plafond glissant personnalisé sur 24 heures ; les dépassements et actions sensibles restent soumis à confirmation.
+- Les actions irréversibles telles que la suppression de nœuds ou l’effacement de la toile nécessitent toujours une confirmation (les clics manuels sur les nœuds de la toile ne dépendent pas des niveaux de l’agent).
 
 ## 6. Historique {#history}
 

@@ -61,7 +61,7 @@ Các yêu cầu vượt quá khả năng đã khai báo của mô hình (ví d�
 
 ## 4. Mô hình không giới hạn và chính sách nội dung {#uncensored-models}
 
-Mặc định nền tảng sử dụng các mô hình tiêu chuẩn. Tài khoản người lớn đã xác minh (18+) có thể tự nguyện bật **mô hình ảnh và video không giới hạn (Uncensored)** trong cài đặt tài khoản, sau đó thiết lập chính sách riêng cho từng dự án hoặc từng canvas:
+Mặc định nền tảng sử dụng các mô hình tiêu chuẩn. Tài khoản người lớn đủ điều kiện (18+) có thể liên hệ hỗ trợ trực tuyến để kích hoạt **mô hình ảnh và video không giới hạn (Uncensored)**, sau khi được bật có thể thiết lập chính sách riêng cho từng dự án hoặc từng canvas:
 
 | Chính sách | Nhãn giao diện | Hành vi |
 | --- | --- | --- |

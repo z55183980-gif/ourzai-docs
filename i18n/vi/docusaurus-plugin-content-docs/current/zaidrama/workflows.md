@@ -31,7 +31,7 @@ flowchart TD
 
 ## 2. Từ cuộc trò chuyện đến dự án {#conversation-to-project}
 
-Khi bạn gửi tin nhắn đầu tiên trên trang chủ (tùy chọn kèm theo hình ảnh và các tệp tiểu thuyết / kịch bản), nền tảng sẽ tạo dự án và mở trang dự án. Việc tạo dự án, phân tích văn bản nguồn và thảo luận kế hoạch là miễn phí.
+Khi bạn gửi tin nhắn đầu tiên trên trang chủ (tùy chọn kèm theo hình ảnh và các tệp tiểu thuyết / kịch bản), nền tảng sẽ tạo dự án và mở trang dự án. Việc tạo dự án không thu phí riêng; trò chuyện cùng Zai để lên kế hoạch và tạo hình ảnh, video, âm thanh đều trừ từ cùng một số dư USD theo mức sử dụng thực tế, trong khi phân tích văn bản nguồn và thảo luận kế hoạch chạy trực tiếp mà không hiện thẻ xác nhận đa phương tiện.
 
 Nếu bạn cung cấp tiểu thuyết hoặc kịch bản, trước tiên Zai kiểm tra các **vấn đề gây cản trở** khiến người xem không thể theo dõi câu chuyện (thiếu tập, mâu thuẫn, nhân vật/đạo cụ xuất hiện chưa được giới thiệu, thiếu chuyển tiếp trạng thái hoặc hành động không thể quay), kèm đề xuất chỉnh sửa để bạn chọn sửa trước hay quay nguyên văn; các chỉnh sửa nhỏ không làm gián đoạn tiến độ.
 

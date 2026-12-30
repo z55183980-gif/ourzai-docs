@@ -52,7 +52,7 @@ Never share your password, verification code, or API keys with anyone, including
 
 ## Credits {#credits}
 
-- **A single balance**: Credits are denominated in US dollars. The balance in the top-right corner of the Developer Console and the balance in ZaiDrama are the same account. Image, video, and voice generation in ZaiDrama, as well as API calls to models, are all deducted from this balance; chatting with the assistant on the official website does not consume platform credits.
+- **A single balance**: Credits are denominated in US dollars. The balance in the top-right corner of the Developer Console and the balance in ZaiDrama are the same account. Chatting with Zai and generating images, video, and audio in ZaiDrama, as well as API calls to models, are all deducted from this balance; chatting with the assistant on the official website does not consume platform credits.
 - **Top up**: Buy top-up packs on the "Top up" page in the Developer Console or the "Billing & Balance" page in ZaiDrama. Each top-up pack states the credited amount (in USD, including any bonus portion); packs priced in CNY are paid in CNY, but the credited amount is still a USD balance. Payments are processed by Stripe, which supports bank cards, Alipay, and WeChat Pay. The platform does not store card details; Alipay and WeChat Pay credits may be slightly delayed, but are applied automatically once payment is confirmed.
 - **No expiry**: Top-up credits never expire.
 - **Unit prices**: USD prices for each model (per million tokens or per billing unit) are listed under "Pricing" in the Console. Every ZaiDrama generation is charged as "rate × usage", accurate to $0.0001, with a minimum of $0.0001; the confirmation card and approval bar show a quote before you start.
