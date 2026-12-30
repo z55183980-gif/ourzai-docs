@@ -31,6 +31,17 @@ update_docs: none
 | [grok-imagine-video-1.5](./models/grok-imagine-video-1.5.md) | 影片 | `videos.generations` |
 | [minimax-h3](./models/minimax-h3.md) | 影片 | `videos.generations` |
 | [seedance-2.0-mini](./models/seedance-2.0-mini.md) | 影片 | `videos.generations` |
+| [claude-opus-5-6](./models/claude-opus-5-6.md) | 對話 | `chat.completions`, `messages`, `messages.count_tokens` |
+| [claude-sonnet-5-6](./models/claude-sonnet-5-6.md) | 對話 | `chat.completions`, `messages`, `messages.count_tokens` |
+| [claude-sonnet-5](./models/claude-sonnet-5.md) | 對話 | `chat.completions`, `messages`, `messages.count_tokens` |
+| [claude-sonnet-4-6](./models/claude-sonnet-4-6.md) | 對話 | `chat.completions`, `messages`, `messages.count_tokens` |
+| [gpt-6.3-astra](./models/gpt-6.3-astra.md) | 對話 | `chat.completions`, `responses` |
+| [gpt-6.2-astra](./models/gpt-6.2-astra.md) | 對話 | `chat.completions`, `responses` |
+| [gpt-6.2-sol](./models/gpt-6.2-sol.md) | 對話 | `chat.completions`, `responses` |
+| [kling-o3](./models/kling-o3.md) | 影片 | `videos.generations` |
+| [seedance-2.6-flash](./models/seedance-2.6-flash.md) | 影片 | `videos.generations` |
+| [veo-3.1-fast](./models/veo-3.1-fast.md) | 影片 | `videos.generations` |
+| [veo-3.1-lite](./models/veo-3.1-lite.md) | 影片 | `videos.generations` |
 | [cosyvoice2-0.5b](./models/cosyvoice2-0.5b.md) | 語音 | `audio.speech` |
 
 ## 取得即時模型清單 {#live-models}

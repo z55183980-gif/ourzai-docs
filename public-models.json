@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-10-24",
+  "verified_on": "2026-12-31",
   "models": [
     {
       "id": "gpt-6-astra",
@@ -96,6 +96,72 @@
       "kind": "speech",
       "endpoints": ["audio.speech"],
       "path": "api/models/cosyvoice2-0.5b"
+    },
+    {
+      "id": "claude-opus-5-6",
+      "kind": "chat",
+      "endpoints": ["chat.completions", "messages", "messages.count_tokens"],
+      "path": "api/models/claude-opus-5-6"
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "kind": "chat",
+      "endpoints": ["chat.completions", "messages", "messages.count_tokens"],
+      "path": "api/models/claude-sonnet-5-6"
+    },
+    {
+      "id": "claude-sonnet-5",
+      "kind": "chat",
+      "endpoints": ["chat.completions", "messages", "messages.count_tokens"],
+      "path": "api/models/claude-sonnet-5"
+    },
+    {
+      "id": "claude-sonnet-4-6",
+      "kind": "chat",
+      "endpoints": ["chat.completions", "messages", "messages.count_tokens"],
+      "path": "api/models/claude-sonnet-4-6"
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "kind": "chat",
+      "endpoints": ["chat.completions", "responses"],
+      "path": "api/models/gpt-6.3-astra"
+    },
+    {
+      "id": "gpt-6.2-astra",
+      "kind": "chat",
+      "endpoints": ["chat.completions", "responses"],
+      "path": "api/models/gpt-6.2-astra"
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "kind": "chat",
+      "endpoints": ["chat.completions", "responses"],
+      "path": "api/models/gpt-6.2-sol"
+    },
+    {
+      "id": "kling-o3",
+      "kind": "video",
+      "endpoints": ["videos.generations"],
+      "path": "api/models/kling-o3"
+    },
+    {
+      "id": "seedance-2.6-flash",
+      "kind": "video",
+      "endpoints": ["videos.generations"],
+      "path": "api/models/seedance-2.6-flash"
+    },
+    {
+      "id": "veo-3.1-fast",
+      "kind": "video",
+      "endpoints": ["videos.generations"],
+      "path": "api/models/veo-3.1-fast"
+    },
+    {
+      "id": "veo-3.1-lite",
+      "kind": "video",
+      "endpoints": ["videos.generations"],
+      "path": "api/models/veo-3.1-lite"
     }
   ]
 }

@@ -48,6 +48,17 @@ CI 检查脚本测试、类型、Lint、格式、页面库存、模型文档、�
 | `docs/api/models/grok-imagine-video-1.5.md`     | grok-imagine-video-1.5 的接口、参数示例与完整调用                            | 未验证的能力或参数上限                   |
 | `docs/api/models/minimax-h3.md`                 | minimax-h3 的接口、参数示例与完整调用                                        | 未验证的能力或参数上限                   |
 | `docs/api/models/seedance-2.0-mini.md`          | seedance-2.0-mini 的接口、参数示例与完整调用                                 | 未验证的能力或参数上限                   |
+| `docs/api/models/claude-opus-5-6.md`            | claude-opus-5-6 的接口、参数示例与完整调用                                   | 未验证的能力或参数上限                   |
+| `docs/api/models/claude-sonnet-5-6.md`          | claude-sonnet-5-6 的接口、参数示例与完整调用                                 | 未验证的能力或参数上限                   |
+| `docs/api/models/claude-sonnet-5.md`            | claude-sonnet-5 的接口、参数示例与完整调用                                   | 未验证的能力或参数上限                   |
+| `docs/api/models/claude-sonnet-4-6.md`          | claude-sonnet-4-6 的接口、参数示例与完整调用                                 | 未验证的能力或参数上限                   |
+| `docs/api/models/gpt-6.3-astra.md`              | gpt-6.3-astra 的接口、参数示例与完整调用                                     | 未验证的能力或参数上限                   |
+| `docs/api/models/gpt-6.2-astra.md`              | gpt-6.2-astra 的接口、参数示例与完整调用                                     | 未验证的能力或参数上限                   |
+| `docs/api/models/gpt-6.2-sol.md`                | gpt-6.2-sol 的接口、参数示例与完整调用                                       | 未验证的能力或参数上限                   |
+| `docs/api/models/kling-o3.md`                   | kling-o3 的接口、参数示例与完整调用                                          | 未验证的能力或参数上限                   |
+| `docs/api/models/seedance-2.6-flash.md`         | seedance-2.6-flash 的接口、参数示例与完整调用                                | 未验证的能力或参数上限                   |
+| `docs/api/models/veo-3.1-fast.md`               | veo-3.1-fast 的接口、参数示例与完整调用                                      | 未验证的能力或参数上限                   |
+| `docs/api/models/veo-3.1-lite.md`               | veo-3.1-lite 的接口、参数示例与完整调用                                      | 未验证的能力或参数上限                   |
 | `docs/api/models/cosyvoice2-0.5b.md`            | cosyvoice2-0.5b 的接口、参数示例与完整调用                                   | 未验证的能力或参数上限                   |
 | `docs/api/tools/tools.md`                       | 编程工具接入的通用三项设置、各工具所需接口与教程入口、其他 OpenAI 兼容客户端 | 单个工具的完整配置步骤                   |
 | `docs/api/tools/claude-code.md`                 | Claude Code 命令行的环境变量与 settings.json 配置                            | 具体模型名、价格和未验证的工具能力       |

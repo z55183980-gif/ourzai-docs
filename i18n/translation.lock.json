@@ -16,7 +16,7 @@
   "docs/zaidrama/getting-started.md": "37d4a10134ffa3cbb0993fd49a94a31a1527c97527776e8077d979e8b943a574",
   "docs/zaidrama/models.md": "b6a542b40bc23519c37c05a02bb5f9fff82296f67034c8737575d6536c257f0d",
   "docs/zaidrama/workflows.md": "5d92e7e7e91d3f4cc062c4f6af6260e32f504801e086c9d2178714881ad044e8",
-  "docs/api/models.md": "6410254948129260be5ee4b09745c58f60b1456c65ecb4300c33c3c34d8d5cc4",
+  "docs/api/models.md": "3bc36467843751237b3dcc01a831416ebdeeab0a1a405efe3559fbe588020f4e",
   "docs/api/models/gpt-6-astra.md": "c00054d3504ed52f12597295424c25d63ea1956bab106449d920df307826ad14",
   "docs/api/models/gpt-6-sol.md": "eade71e0f1b88751225d2f3e440d14969a15335a1f58a70987ce4f5c072608e7",
   "docs/api/models/gpt-5.6-sol.md": "9c8416fcf6307cf83245fc62bb59e9ea5f5576149221145ccd58f225afb1b630",
@@ -43,5 +43,16 @@
   "docs/api/models/seedance-2.0-mini.md": "5b1ceca61ec7c70eff60a6850370bb05bad8f96da97cb846f4c8bd2e1e6a63f7",
   "docs/api/models/gpt-image-2.6-flare.md": "e91de5cb4496ca57d3753db3a9db4bd9e9517695f0ebd4434425c5be6d0fe4a6",
   "docs/api/models/gpt-image-2.6-sunburst.md": "e8e0f6cd8a528ec9c3c4aef730022854c5bc02eca6c33debdf9e83ede79b5f24",
-  "docs/api/models/minimax-h3.md": "5fd0f10c0d3254199ccc9cecb8a706e550ab500f3cd4928ce9695b4ba94960da"
+  "docs/api/models/minimax-h3.md": "5fd0f10c0d3254199ccc9cecb8a706e550ab500f3cd4928ce9695b4ba94960da",
+  "docs/api/models/claude-opus-5-6.md": "9a161337564384debc4553f539a9e70c1c3aa4fe056d9e32774953e80240b3b3",
+  "docs/api/models/claude-sonnet-4-6.md": "57270d42580984d134f4ac35e8ecd332230ebf1c02af9ffdca6afae14288beda",
+  "docs/api/models/claude-sonnet-5-6.md": "b7378df05e0ab79a7a2f37a6218e1811ab5784c949819eca7233eefb70f781e1",
+  "docs/api/models/claude-sonnet-5.md": "3b22b9f6120e3e8d0c02f63cdab93dc3b97427690556c82dbe85ca374e655caf",
+  "docs/api/models/gpt-6.2-astra.md": "014978edd3fc03b7001d3617c79c083eca1bc650a5a8bd8f21e93a8c59e5c5d0",
+  "docs/api/models/gpt-6.2-sol.md": "f2038bc956ee643b5c3e1f529ec8359d9007cad9366265357d21a8b4c6bc0933",
+  "docs/api/models/gpt-6.3-astra.md": "06eeae3c871420c6e5628f9fd25cff4f5e9fdf0ff76a817e2523f092e002cbcf",
+  "docs/api/models/kling-o3.md": "8934242f2bab4c016af406b6906c2eae61e8eae5e0176fbd9446889e5f71bddf",
+  "docs/api/models/seedance-2.6-flash.md": "4fbe41bf239bf9999081d820976f01f1a379aa89b3c2d68f3f93a5a638bff467",
+  "docs/api/models/veo-3.1-fast.md": "af18044825be8419583c006c385f95a662fd259c41bb8d4bd64f6b6453faa5cd",
+  "docs/api/models/veo-3.1-lite.md": "4ac4ce0f41787d2b18adf3bbe189c5a38affccdfe170394d96d62b1626cefea8"
 }

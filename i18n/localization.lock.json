@@ -1,769 +1,9 @@
 {
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/endpoints.md": {
-    "source": "docs/api/endpoints.md",
-    "sha256": "b533350802457ae65669abadbbd6d7e642cac67b0a14d1b24da0601d22090379"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/errors.md": {
-    "source": "docs/api/errors.md",
-    "sha256": "1b727f5bb15d6afc784e9cabbfee1888209cc2806d58c51a0a7aa334da3853de"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/faq.md": {
-    "source": "docs/api/faq.md",
-    "sha256": "e946a22358000f513771765b9d75cc825339cb4ca2c3bc83339cc18c7b44bab7"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-5.md": {
-    "source": "docs/api/models/claude-opus-5-5.md",
-    "sha256": "310548220cfc5239c86e974ef8520dbcca6973da020127cabc5d61b3be66440b"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-5.md": {
-    "source": "docs/api/models/claude-sonnet-5-5.md",
-    "sha256": "2add331aede648e13c264237d0a07e8ebb5c2a3c0da399f49547bd2f8100e541"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/cosyvoice2-0.5b.md": {
-    "source": "docs/api/models/cosyvoice2-0.5b.md",
-    "sha256": "e4632086c5f234b0b136345fca196536702de66f2b34c9b59c3c94edb39bbe05"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-5.6-sol.md": {
-    "source": "docs/api/models/gpt-5.6-sol.md",
-    "sha256": "9c8416fcf6307cf83245fc62bb59e9ea5f5576149221145ccd58f225afb1b630"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-6-astra.md": {
-    "source": "docs/api/models/gpt-6-astra.md",
-    "sha256": "c00054d3504ed52f12597295424c25d63ea1956bab106449d920df307826ad14"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md": {
-    "source": "docs/api/models/gpt-6-sol.md",
-    "sha256": "eade71e0f1b88751225d2f3e440d14969a15335a1f58a70987ce4f5c072608e7"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md": {
-    "source": "docs/api/models/gpt-image-2.6-flare.md",
-    "sha256": "e91de5cb4496ca57d3753db3a9db4bd9e9517695f0ebd4434425c5be6d0fe4a6"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md": {
-    "source": "docs/api/models/gpt-image-2.6-sunburst.md",
-    "sha256": "e8e0f6cd8a528ec9c3c4aef730022854c5bc02eca6c33debdf9e83ede79b5f24"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md": {
-    "source": "docs/api/models/gpt-image-2.md",
-    "sha256": "62ab07d5c1e5513e1ff34c23c14d185fa9071de0302fbe429a4354d60aef3e1e"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-2.0.md": {
-    "source": "docs/api/models/grok-imagine-image-2.0.md",
-    "sha256": "2384ee570da5618e9f2ab150e98297cb29ea0a8072f3232d2d27d8ffc658e136"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-quality.md": {
-    "source": "docs/api/models/grok-imagine-image-quality.md",
-    "sha256": "c1a652e262d17e0f99d8dd9499ad5feeb2ec64fe919304957b3afd5096890232"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image.md": {
-    "source": "docs/api/models/grok-imagine-image.md",
-    "sha256": "cf2f3a0e952a216254191d4ba2375503cce3d7d6c95c2ebe6f90b25e900e3808"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md": {
-    "source": "docs/api/models/grok-imagine-video-1.5.md",
-    "sha256": "4a43c12c8b37548315ca9868b56c52ad74a0683037133f485ef641b1ebe9e98b"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md": {
-    "source": "docs/api/models/grok-imagine-video.md",
-    "sha256": "2db3f2667e4b7395a32bb5b1032722491499ac0c9e28a93c0d02bb0eb04c40c2"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md": {
-    "source": "docs/api/models/minimax-h3.md",
-    "sha256": "5fd0f10c0d3254199ccc9cecb8a706e550ab500f3cd4928ce9695b4ba94960da"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
-    "source": "docs/api/models/seedance-2.0-mini.md",
-    "sha256": "5b1ceca61ec7c70eff60a6850370bb05bad8f96da97cb846f4c8bd2e1e6a63f7"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models.md": {
-    "source": "docs/api/models.md",
-    "sha256": "6410254948129260be5ee4b09745c58f60b1456c65ecb4300c33c3c34d8d5cc4"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/quickstart.md": {
-    "source": "docs/api/quickstart.md",
-    "sha256": "36b4d2bab10c02e8a21fd819bb439b6b1dd991493c8d933d84d41ae53046449f"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/claude-code.md": {
-    "source": "docs/api/tools/claude-code.md",
-    "sha256": "ba66994b9a8f5422d40367ce814e6fdd940a31084504b100cfee8f81b7177231"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/claude-desktop.md": {
-    "source": "docs/api/tools/claude-desktop.md",
-    "sha256": "2a65614c3f72cfc03bd1fc96934765d264c18b87798d19f1d9f99bd39f507df7"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/cline.md": {
-    "source": "docs/api/tools/cline.md",
-    "sha256": "a9a8e41614b29eb19bab5647a2dd598a67a034897286c65167193e7913a655a7"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/codex-app.md": {
-    "source": "docs/api/tools/codex-app.md",
-    "sha256": "4827ac13a9ae09cda3cc577e220fdd925ba22cd87c839856dfafa374cac4d152"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/codex-cli.md": {
-    "source": "docs/api/tools/codex-cli.md",
-    "sha256": "9e685aea42ccf527fc2a28c2ba23716c9fdd49862af6976bd9daf915a821eb03"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/cursor.md": {
-    "source": "docs/api/tools/cursor.md",
-    "sha256": "94b6bac3f51046b64853f7a8df1b415993025ba986c5d1b966cb85f918ef566f"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx": {
-    "source": "docs/api/tools/key-tool.mdx",
-    "sha256": "215e0d9b663b51db80121ae4f6e5142fe6306b0b7a3e87425ac4157f35c5820f"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/tools.md": {
-    "source": "docs/api/tools/tools.md",
-    "sha256": "de615ce84cfd94e6af4b1786e3c72a338c9f91b0b18008866966b1a0295babda"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/index.mdx": {
-    "source": "docs/index.mdx",
-    "sha256": "5d2308a3ea9f318377e1f2b4de4b9269308cabfc7de9167ad1e635f10fba66f3"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/platform/account.md": {
-    "source": "docs/platform/account.md",
-    "sha256": "072c188ce0c3a2c88d015774aa2aa9573835c20e4fea00828692f9f669c51ef9"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/platform/overview.md": {
-    "source": "docs/platform/overview.md",
-    "sha256": "f25e786c2a1dddb16899e3a13659a195414501df498bf9ca3ed87f2324df93b3"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zai/appearance-and-relationship.md": {
-    "source": "docs/zai/appearance-and-relationship.md",
-    "sha256": "4b14d58d4a34d277b434624828f7dcd9a96a4c4ca82f8cddab9a9802955b8e3f"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zai/chat-and-voice.md": {
-    "source": "docs/zai/chat-and-voice.md",
-    "sha256": "c3fa980ccd4ed619d0d012df811809679f565cb74df4c02bdf2fb0ca3c6e3f1a"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zai/faq.md": {
-    "source": "docs/zai/faq.md",
-    "sha256": "827cf87dac34c72554368d122d5ae09779cae995d81c9b73a8f3e5fd3867e232"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zai/getting-started.md": {
-    "source": "docs/zai/getting-started.md",
-    "sha256": "f52b1da0ac2f10d57c2e3e3505151cc716bd221f925cf844287fbff8c69457a3"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zai/memory-and-data.md": {
-    "source": "docs/zai/memory-and-data.md",
-    "sha256": "d30b19ae7ae2422d8235221e089e1197b980455dfa6fde1a03a52012f22b0e9b"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zai/plans-and-usage.md": {
-    "source": "docs/zai/plans-and-usage.md",
-    "sha256": "1a90b79585246b43e37f77330d8a7ecd9b4f01b55798332213402ad43697de1a"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
-    "source": "docs/zaidrama/canvas.md",
-    "sha256": "74efb384580bcf31c9e38d41746ff7cda0780d9362c3f05c1eea4916306ce44c"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
-    "source": "docs/zaidrama/faq.md",
-    "sha256": "299fba43626567564cd75ded7fc6657a877aaffe587fd35838949625739795e6"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
-    "source": "docs/zaidrama/getting-started.md",
-    "sha256": "37d4a10134ffa3cbb0993fd49a94a31a1527c97527776e8077d979e8b943a574"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
-    "source": "docs/zaidrama/mcp.md",
-    "sha256": "1a77ba0a76d926e6dbb2dc41bad986c542ab881a235cf27c2d2850df607a802f"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
-    "source": "docs/zaidrama/models.md",
-    "sha256": "b6a542b40bc23519c37c05a02bb5f9fff82296f67034c8737575d6536c257f0d"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
-    "source": "docs/zaidrama/workflows.md",
-    "sha256": "5d92e7e7e91d3f4cc062c4f6af6260e32f504801e086c9d2178714881ad044e8"
-  },
-  "i18n/zh-HK/code.json": {
-    "source": "i18n/zh-Hans/code.json",
-    "sha256": "c963d7287dfa23628312f748181d2d5f9535709ca5d4cc5a7a551aec25696f1e"
-  },
-  "i18n/zh-HK/docusaurus-theme-classic/navbar.json": {
-    "source": "i18n/zh-Hans/docusaurus-theme-classic/navbar.json",
-    "sha256": "cd1a10df43496e94b26db3b6a32b3c56705a7a584e7ca4261d9af6c838958bc3"
-  },
-  "i18n/zh-HK/docusaurus-theme-classic/footer.json": {
-    "source": "i18n/zh-Hans/docusaurus-theme-classic/footer.json",
-    "sha256": "fb179159f4c69dffccf3360d8241753d8a6ad5d439f95bf441c129476b8832ce"
-  },
-  "i18n/zh-HK/docusaurus-plugin-content-docs/current.json": {
-    "source": "i18n/zh-Hans/docusaurus-plugin-content-docs/current.json",
-    "sha256": "9bd77ad2a9a0c0dc4fef3821a9afb476422121e081fb151f47866660e0ee706a"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/endpoints.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/endpoints.md",
-    "sha256": "0d5018f05ab1d06464cc16a5e42da9fc70ebc76fe8a74495a7a6852356ae9242"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/errors.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/errors.md",
-    "sha256": "242672be21d5abaedca4579b4274c325ef58a9279df540d67f3256e93cb01c04"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/faq.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/faq.md",
-    "sha256": "f49d27b6e8ed562863e882e4a269b41207424a3181898adfbfcda144ab09d158"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-5.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-5.md",
-    "sha256": "26058b0715357a83c48cabcdbf0ebb755cca9ac6939441bba6bda8601f0bad8f"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-5.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-5.md",
-    "sha256": "15b4396831e258f1e980c9a61d0b1ec87bbf0877d3c0ae5e6a25a69292b4d318"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/cosyvoice2-0.5b.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/cosyvoice2-0.5b.md",
-    "sha256": "098f57e3d8a0e653227da9917765b29787124132c012635a1294c3a0ff541426"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-5.6-sol.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-5.6-sol.md",
-    "sha256": "c7e8bb19a3cca7f3921e393fb5da9efe672ee8d9097be9aad1f6ba647df27f9a"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-6-astra.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-astra.md",
-    "sha256": "4ffce24897df8276cba8bfbbbaf80c7b93555a238c64d69de146cc6dc6c31f24"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md",
-    "sha256": "7e082e742e1c1620810d5eb8a0209646c0f6b7b32df0257ecf8a81022d29c45f"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md",
-    "sha256": "e6f955ffdd4cd6aa9efd3c357e0eeb122d98f7942e5e67a1aa1bf3c0466a1686"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md",
-    "sha256": "3da5b29c5f6d41d634c0025d12d9cb19e34689474cb584c01b127109f19057ca"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md",
-    "sha256": "01c1910e711b5bf344e3a66c140677f421d1943b38abc02eaa46709eb916fa1c"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-2.0.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-2.0.md",
-    "sha256": "1802fd848f35071d68f6ba4d5a9927036b137b1eb91e3055851ba46d9a154f0a"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-quality.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-quality.md",
-    "sha256": "e09c4f09a3544b6344becdc2ce75ae65f236d34feaad3930975b0cfbf7d3e1c6"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image.md",
-    "sha256": "6c92db161cd31986fd92fb3555575b97307d19711e1ebb34b2b83f48d9fa1129"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md",
-    "sha256": "3ecb92dd3d8a43f020069b5751726a3b671b426005b78d99dea613fef1be4ac2"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md",
-    "sha256": "26a58e541da543b2d05c1217d0c343d9c9bfe66d3d171d4eac97de24fe3f0c9f"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md",
-    "sha256": "e836af15782cb19a78631ada08318d51ec5fd6e4ecdde4a15b15f505271f8a8e"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md",
-    "sha256": "cb0b35b946da09db2970169f57ae05a057fa899e1a80397230ac9f95129b7868"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/models.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models.md",
-    "sha256": "23ea278dd7bac4eee16ff400ad83367545939e55c75395220284974bb7ffc31e"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/quickstart.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/quickstart.md",
-    "sha256": "9a94004afdc346b360e0d960335e44ac3aa72cef039402409e9a89aade94956c"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/claude-code.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/claude-code.md",
-    "sha256": "08de6ffdbb7fe2947b9d4529398b5460e69584ded361050bbda364569e443f18"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/claude-desktop.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/claude-desktop.md",
-    "sha256": "7282745e0e3987958dab8b1800a0aff0ce1426ca7485862574d3038847d3f6b7"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/cline.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/cline.md",
-    "sha256": "3731285322c619e8d67aef3a0dbd942836b901db0a7517888678e5f9641fc232"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/codex-app.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/codex-app.md",
-    "sha256": "37b4a37a7e51e00ffc99c25fadb26c0236913838ba86009714b36a382b07b204"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/codex-cli.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/codex-cli.md",
-    "sha256": "8ce7f5f0c41ba4a9bebe3f2fcced47d85d6ed213739412467027b9feb65985bd"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/cursor.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/cursor.md",
-    "sha256": "54c9ea274391418f46e485cdc5bdad267ac6da2494dd38db58cd5be7af60d5b3"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx",
-    "sha256": "4d5a1dd451255c1fc34e80d36218481997efff24308133d5f5e811910ca5a83f"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/tools.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/tools.md",
-    "sha256": "191898f9e7dc1916016be0bd69b34b667e0c99eef8530ce1305570ed233229f4"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/index.mdx": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/index.mdx",
-    "sha256": "8a3ca8ed61dc182c508ffaf3ea4785e03cfa9571df000a901db5dddb039648a0"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/platform/account.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/account.md",
-    "sha256": "03ea043e93d8bec0b8bfe217f093594a53ee2961a4500df308bd1d44b52990e8"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/platform/overview.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/overview.md",
-    "sha256": "8b5d9b786e2b25e3830debbb92b2bf78109ea228a0176d06b0f57161d4ce42df"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/zai/appearance-and-relationship.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/appearance-and-relationship.md",
-    "sha256": "bbe0d52c7771762ed8646c27aea7190a2ea545fdbabcc2e99389a8156fb361ff"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/zai/chat-and-voice.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/chat-and-voice.md",
-    "sha256": "32084d57174de03f08725fecced5bf1aa865b2805cb99821353a640cef8ed180"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/zai/faq.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/faq.md",
-    "sha256": "d52df69ce32874239c8b27096688e461e442749d52ad6d1d3491c95633554a4a"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/zai/getting-started.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/getting-started.md",
-    "sha256": "e5af04a0b7c3c7124b607a6c7b2215bd9c0301e2c1f8ccee2bd26508207aa4a6"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/zai/memory-and-data.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/memory-and-data.md",
-    "sha256": "565cb34973ab6a7eea178b31bc93f72d1d27e1a0400de7cb6d8549eff28e9b02"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/zai/plans-and-usage.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/plans-and-usage.md",
-    "sha256": "dcc1d38f5bc68eadf4af434ca5f4c3b265f8db5ef4b27fe8965fc1551cac4c39"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
-    "sha256": "e66df0b81825e5aeecf805ac8be4753a9dfc837693ff44473327cf90a0f28247"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
-    "sha256": "021758eecc098ab494674622752bb191e68a2fbf5f693a6c922383c1d027677f"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
-    "sha256": "12c0ef8641be371bffa4d5ef5073ed89d2a8b32169875c2974a9a34ee2d7e391"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/mcp.md",
-    "sha256": "b7eaf1ceef5b10dc01ce49668aac30b60cbb9a78dc2b7b76a01d356145f6fd3c"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/models.md",
-    "sha256": "f80a1b09b9fc64e079176714072b4c6456d9a9449c11a888eb5fef93755ca85d"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/workflows.md",
-    "sha256": "0a013bb8d183b2cb8a5d85e49a6b0413e596471f1d962c8c47886e2699dfb432"
-  },
-  "i18n/fr/code.json": {
+  "i18n/es/code.json": {
     "source": "i18n/en/code.json",
     "sha256": "2d7c8a3ad144fbdd8ba0bee08f44df89fa4214d7008c1ea8e76f5e3af6d175b8"
   },
-  "i18n/fr/docusaurus-theme-classic/navbar.json": {
-    "source": "i18n/en/docusaurus-theme-classic/navbar.json",
-    "sha256": "f7581a560e21ced9257da1241c7420459e3bc3264cd87e4feb29cc653c741e28"
-  },
-  "i18n/fr/docusaurus-theme-classic/footer.json": {
-    "source": "i18n/en/docusaurus-theme-classic/footer.json",
-    "sha256": "eb092b84ff0d9ac8664a490b0049f8d5c0605c658668a609ccb489f7d9a0f7c0"
-  },
-  "i18n/fr/docusaurus-plugin-content-docs/current.json": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current.json",
-    "sha256": "d3700b670be06decf90fd568419bb2f4b406afcb65825bb9ba7990eb4d78c948"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/endpoints.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/endpoints.md",
-    "sha256": "0d5018f05ab1d06464cc16a5e42da9fc70ebc76fe8a74495a7a6852356ae9242"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/errors.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/errors.md",
-    "sha256": "242672be21d5abaedca4579b4274c325ef58a9279df540d67f3256e93cb01c04"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/faq.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/faq.md",
-    "sha256": "f49d27b6e8ed562863e882e4a269b41207424a3181898adfbfcda144ab09d158"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-5.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-5.md",
-    "sha256": "26058b0715357a83c48cabcdbf0ebb755cca9ac6939441bba6bda8601f0bad8f"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-5.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-5.md",
-    "sha256": "15b4396831e258f1e980c9a61d0b1ec87bbf0877d3c0ae5e6a25a69292b4d318"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/cosyvoice2-0.5b.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/cosyvoice2-0.5b.md",
-    "sha256": "098f57e3d8a0e653227da9917765b29787124132c012635a1294c3a0ff541426"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-5.6-sol.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-5.6-sol.md",
-    "sha256": "c7e8bb19a3cca7f3921e393fb5da9efe672ee8d9097be9aad1f6ba647df27f9a"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-6-astra.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-astra.md",
-    "sha256": "4ffce24897df8276cba8bfbbbaf80c7b93555a238c64d69de146cc6dc6c31f24"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md",
-    "sha256": "7e082e742e1c1620810d5eb8a0209646c0f6b7b32df0257ecf8a81022d29c45f"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md",
-    "sha256": "e6f955ffdd4cd6aa9efd3c357e0eeb122d98f7942e5e67a1aa1bf3c0466a1686"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md",
-    "sha256": "3da5b29c5f6d41d634c0025d12d9cb19e34689474cb584c01b127109f19057ca"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md",
-    "sha256": "01c1910e711b5bf344e3a66c140677f421d1943b38abc02eaa46709eb916fa1c"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-2.0.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-2.0.md",
-    "sha256": "1802fd848f35071d68f6ba4d5a9927036b137b1eb91e3055851ba46d9a154f0a"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-quality.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-quality.md",
-    "sha256": "e09c4f09a3544b6344becdc2ce75ae65f236d34feaad3930975b0cfbf7d3e1c6"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image.md",
-    "sha256": "6c92db161cd31986fd92fb3555575b97307d19711e1ebb34b2b83f48d9fa1129"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md",
-    "sha256": "3ecb92dd3d8a43f020069b5751726a3b671b426005b78d99dea613fef1be4ac2"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md",
-    "sha256": "26a58e541da543b2d05c1217d0c343d9c9bfe66d3d171d4eac97de24fe3f0c9f"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md",
-    "sha256": "e836af15782cb19a78631ada08318d51ec5fd6e4ecdde4a15b15f505271f8a8e"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md",
-    "sha256": "cb0b35b946da09db2970169f57ae05a057fa899e1a80397230ac9f95129b7868"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/models.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models.md",
-    "sha256": "23ea278dd7bac4eee16ff400ad83367545939e55c75395220284974bb7ffc31e"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/quickstart.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/quickstart.md",
-    "sha256": "9a94004afdc346b360e0d960335e44ac3aa72cef039402409e9a89aade94956c"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/claude-code.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/claude-code.md",
-    "sha256": "08de6ffdbb7fe2947b9d4529398b5460e69584ded361050bbda364569e443f18"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/claude-desktop.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/claude-desktop.md",
-    "sha256": "7282745e0e3987958dab8b1800a0aff0ce1426ca7485862574d3038847d3f6b7"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/cline.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/cline.md",
-    "sha256": "3731285322c619e8d67aef3a0dbd942836b901db0a7517888678e5f9641fc232"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/codex-app.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/codex-app.md",
-    "sha256": "37b4a37a7e51e00ffc99c25fadb26c0236913838ba86009714b36a382b07b204"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/codex-cli.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/codex-cli.md",
-    "sha256": "8ce7f5f0c41ba4a9bebe3f2fcced47d85d6ed213739412467027b9feb65985bd"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/cursor.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/cursor.md",
-    "sha256": "54c9ea274391418f46e485cdc5bdad267ac6da2494dd38db58cd5be7af60d5b3"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx",
-    "sha256": "4d5a1dd451255c1fc34e80d36218481997efff24308133d5f5e811910ca5a83f"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/tools.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/tools.md",
-    "sha256": "191898f9e7dc1916016be0bd69b34b667e0c99eef8530ce1305570ed233229f4"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/index.mdx": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/index.mdx",
-    "sha256": "8a3ca8ed61dc182c508ffaf3ea4785e03cfa9571df000a901db5dddb039648a0"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/platform/account.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/account.md",
-    "sha256": "03ea043e93d8bec0b8bfe217f093594a53ee2961a4500df308bd1d44b52990e8"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/platform/overview.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/overview.md",
-    "sha256": "8b5d9b786e2b25e3830debbb92b2bf78109ea228a0176d06b0f57161d4ce42df"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/zai/appearance-and-relationship.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/appearance-and-relationship.md",
-    "sha256": "bbe0d52c7771762ed8646c27aea7190a2ea545fdbabcc2e99389a8156fb361ff"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/zai/chat-and-voice.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/chat-and-voice.md",
-    "sha256": "32084d57174de03f08725fecced5bf1aa865b2805cb99821353a640cef8ed180"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/zai/faq.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/faq.md",
-    "sha256": "d52df69ce32874239c8b27096688e461e442749d52ad6d1d3491c95633554a4a"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/zai/getting-started.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/getting-started.md",
-    "sha256": "e5af04a0b7c3c7124b607a6c7b2215bd9c0301e2c1f8ccee2bd26508207aa4a6"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/zai/memory-and-data.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/memory-and-data.md",
-    "sha256": "565cb34973ab6a7eea178b31bc93f72d1d27e1a0400de7cb6d8549eff28e9b02"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/zai/plans-and-usage.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/plans-and-usage.md",
-    "sha256": "dcc1d38f5bc68eadf4af434ca5f4c3b265f8db5ef4b27fe8965fc1551cac4c39"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
-    "sha256": "e66df0b81825e5aeecf805ac8be4753a9dfc837693ff44473327cf90a0f28247"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
-    "sha256": "021758eecc098ab494674622752bb191e68a2fbf5f693a6c922383c1d027677f"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
-    "sha256": "12c0ef8641be371bffa4d5ef5073ed89d2a8b32169875c2974a9a34ee2d7e391"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/mcp.md",
-    "sha256": "b7eaf1ceef5b10dc01ce49668aac30b60cbb9a78dc2b7b76a01d356145f6fd3c"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/models.md",
-    "sha256": "f80a1b09b9fc64e079176714072b4c6456d9a9449c11a888eb5fef93755ca85d"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/workflows.md",
-    "sha256": "0a013bb8d183b2cb8a5d85e49a6b0413e596471f1d962c8c47886e2699dfb432"
-  },
-  "i18n/vi/code.json": {
-    "source": "i18n/en/code.json",
-    "sha256": "2d7c8a3ad144fbdd8ba0bee08f44df89fa4214d7008c1ea8e76f5e3af6d175b8"
-  },
-  "i18n/vi/docusaurus-theme-classic/navbar.json": {
-    "source": "i18n/en/docusaurus-theme-classic/navbar.json",
-    "sha256": "f7581a560e21ced9257da1241c7420459e3bc3264cd87e4feb29cc653c741e28"
-  },
-  "i18n/vi/docusaurus-theme-classic/footer.json": {
-    "source": "i18n/en/docusaurus-theme-classic/footer.json",
-    "sha256": "eb092b84ff0d9ac8664a490b0049f8d5c0605c658668a609ccb489f7d9a0f7c0"
-  },
-  "i18n/vi/docusaurus-plugin-content-docs/current.json": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current.json",
-    "sha256": "d3700b670be06decf90fd568419bb2f4b406afcb65825bb9ba7990eb4d78c948"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/endpoints.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/endpoints.md",
-    "sha256": "0d5018f05ab1d06464cc16a5e42da9fc70ebc76fe8a74495a7a6852356ae9242"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/errors.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/errors.md",
-    "sha256": "242672be21d5abaedca4579b4274c325ef58a9279df540d67f3256e93cb01c04"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/faq.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/faq.md",
-    "sha256": "f49d27b6e8ed562863e882e4a269b41207424a3181898adfbfcda144ab09d158"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-5.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-5.md",
-    "sha256": "26058b0715357a83c48cabcdbf0ebb755cca9ac6939441bba6bda8601f0bad8f"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-5.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-5.md",
-    "sha256": "15b4396831e258f1e980c9a61d0b1ec87bbf0877d3c0ae5e6a25a69292b4d318"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/cosyvoice2-0.5b.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/cosyvoice2-0.5b.md",
-    "sha256": "098f57e3d8a0e653227da9917765b29787124132c012635a1294c3a0ff541426"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-5.6-sol.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-5.6-sol.md",
-    "sha256": "c7e8bb19a3cca7f3921e393fb5da9efe672ee8d9097be9aad1f6ba647df27f9a"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-6-astra.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-astra.md",
-    "sha256": "4ffce24897df8276cba8bfbbbaf80c7b93555a238c64d69de146cc6dc6c31f24"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md",
-    "sha256": "7e082e742e1c1620810d5eb8a0209646c0f6b7b32df0257ecf8a81022d29c45f"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md",
-    "sha256": "e6f955ffdd4cd6aa9efd3c357e0eeb122d98f7942e5e67a1aa1bf3c0466a1686"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md",
-    "sha256": "3da5b29c5f6d41d634c0025d12d9cb19e34689474cb584c01b127109f19057ca"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md",
-    "sha256": "01c1910e711b5bf344e3a66c140677f421d1943b38abc02eaa46709eb916fa1c"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-2.0.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-2.0.md",
-    "sha256": "1802fd848f35071d68f6ba4d5a9927036b137b1eb91e3055851ba46d9a154f0a"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-quality.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-quality.md",
-    "sha256": "e09c4f09a3544b6344becdc2ce75ae65f236d34feaad3930975b0cfbf7d3e1c6"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image.md",
-    "sha256": "6c92db161cd31986fd92fb3555575b97307d19711e1ebb34b2b83f48d9fa1129"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md",
-    "sha256": "3ecb92dd3d8a43f020069b5751726a3b671b426005b78d99dea613fef1be4ac2"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md",
-    "sha256": "26a58e541da543b2d05c1217d0c343d9c9bfe66d3d171d4eac97de24fe3f0c9f"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md",
-    "sha256": "e836af15782cb19a78631ada08318d51ec5fd6e4ecdde4a15b15f505271f8a8e"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md",
-    "sha256": "cb0b35b946da09db2970169f57ae05a057fa899e1a80397230ac9f95129b7868"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/models.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models.md",
-    "sha256": "23ea278dd7bac4eee16ff400ad83367545939e55c75395220284974bb7ffc31e"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/quickstart.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/quickstart.md",
-    "sha256": "9a94004afdc346b360e0d960335e44ac3aa72cef039402409e9a89aade94956c"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/claude-code.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/claude-code.md",
-    "sha256": "08de6ffdbb7fe2947b9d4529398b5460e69584ded361050bbda364569e443f18"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/claude-desktop.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/claude-desktop.md",
-    "sha256": "7282745e0e3987958dab8b1800a0aff0ce1426ca7485862574d3038847d3f6b7"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/cline.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/cline.md",
-    "sha256": "3731285322c619e8d67aef3a0dbd942836b901db0a7517888678e5f9641fc232"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/codex-app.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/codex-app.md",
-    "sha256": "37b4a37a7e51e00ffc99c25fadb26c0236913838ba86009714b36a382b07b204"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/codex-cli.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/codex-cli.md",
-    "sha256": "8ce7f5f0c41ba4a9bebe3f2fcced47d85d6ed213739412467027b9feb65985bd"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/cursor.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/cursor.md",
-    "sha256": "54c9ea274391418f46e485cdc5bdad267ac6da2494dd38db58cd5be7af60d5b3"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx",
-    "sha256": "4d5a1dd451255c1fc34e80d36218481997efff24308133d5f5e811910ca5a83f"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/tools.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/tools.md",
-    "sha256": "191898f9e7dc1916016be0bd69b34b667e0c99eef8530ce1305570ed233229f4"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/index.mdx": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/index.mdx",
-    "sha256": "8a3ca8ed61dc182c508ffaf3ea4785e03cfa9571df000a901db5dddb039648a0"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/platform/account.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/account.md",
-    "sha256": "03ea043e93d8bec0b8bfe217f093594a53ee2961a4500df308bd1d44b52990e8"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/platform/overview.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/overview.md",
-    "sha256": "8b5d9b786e2b25e3830debbb92b2bf78109ea228a0176d06b0f57161d4ce42df"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/zai/appearance-and-relationship.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/appearance-and-relationship.md",
-    "sha256": "bbe0d52c7771762ed8646c27aea7190a2ea545fdbabcc2e99389a8156fb361ff"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/zai/chat-and-voice.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/chat-and-voice.md",
-    "sha256": "32084d57174de03f08725fecced5bf1aa865b2805cb99821353a640cef8ed180"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/zai/faq.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/faq.md",
-    "sha256": "d52df69ce32874239c8b27096688e461e442749d52ad6d1d3491c95633554a4a"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/zai/getting-started.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/getting-started.md",
-    "sha256": "e5af04a0b7c3c7124b607a6c7b2215bd9c0301e2c1f8ccee2bd26508207aa4a6"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/zai/memory-and-data.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/memory-and-data.md",
-    "sha256": "565cb34973ab6a7eea178b31bc93f72d1d27e1a0400de7cb6d8549eff28e9b02"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/zai/plans-and-usage.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/plans-and-usage.md",
-    "sha256": "dcc1d38f5bc68eadf4af434ca5f4c3b265f8db5ef4b27fe8965fc1551cac4c39"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
-    "sha256": "e66df0b81825e5aeecf805ac8be4753a9dfc837693ff44473327cf90a0f28247"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
-    "sha256": "021758eecc098ab494674622752bb191e68a2fbf5f693a6c922383c1d027677f"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
-    "sha256": "12c0ef8641be371bffa4d5ef5073ed89d2a8b32169875c2974a9a34ee2d7e391"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/mcp.md",
-    "sha256": "b7eaf1ceef5b10dc01ce49668aac30b60cbb9a78dc2b7b76a01d356145f6fd3c"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/models.md",
-    "sha256": "f80a1b09b9fc64e079176714072b4c6456d9a9449c11a888eb5fef93755ca85d"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/workflows.md",
-    "sha256": "0a013bb8d183b2cb8a5d85e49a6b0413e596471f1d962c8c47886e2699dfb432"
-  },
-  "i18n/ja/code.json": {
-    "source": "i18n/en/code.json",
-    "sha256": "2d7c8a3ad144fbdd8ba0bee08f44df89fa4214d7008c1ea8e76f5e3af6d175b8"
-  },
-  "i18n/ja/docusaurus-theme-classic/navbar.json": {
-    "source": "i18n/en/docusaurus-theme-classic/navbar.json",
-    "sha256": "f7581a560e21ced9257da1241c7420459e3bc3264cd87e4feb29cc653c741e28"
-  },
-  "i18n/ja/docusaurus-theme-classic/footer.json": {
-    "source": "i18n/en/docusaurus-theme-classic/footer.json",
-    "sha256": "eb092b84ff0d9ac8664a490b0049f8d5c0605c658668a609ccb489f7d9a0f7c0"
-  },
-  "i18n/ja/docusaurus-plugin-content-docs/current.json": {
+  "i18n/es/docusaurus-plugin-content-docs/current.json": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current.json",
     "sha256": "d3700b670be06decf90fd568419bb2f4b406afcb65825bb9ba7990eb4d78c948"
   },
@@ -779,13 +19,33 @@
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/faq.md",
     "sha256": "f49d27b6e8ed562863e882e4a269b41207424a3181898adfbfcda144ab09d158"
   },
+  "i18n/es/docusaurus-plugin-content-docs/current/api/models.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models.md",
+    "sha256": "bc567fdad8e391947beac2c2902edb070c3d23d39664a69fb0b1493f30a069a5"
+  },
   "i18n/es/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-5.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-5.md",
     "sha256": "26058b0715357a83c48cabcdbf0ebb755cca9ac6939441bba6bda8601f0bad8f"
   },
+  "i18n/es/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-6.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-6.md",
+    "sha256": "3dbf503fcc2de03f4f3f4290e1d5c9f93ae91e452ac2b3120ec9f155aa7c7a93"
+  },
+  "i18n/es/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-4-6.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-4-6.md",
+    "sha256": "2fb35c8af04d235fb156141fb23d2457b107ca9d302aa5ce02c313dc186fa524"
+  },
   "i18n/es/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-5.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-5.md",
     "sha256": "15b4396831e258f1e980c9a61d0b1ec87bbf0877d3c0ae5e6a25a69292b4d318"
+  },
+  "i18n/es/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-6.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-6.md",
+    "sha256": "a619cd10da6bdba75b9a06d8a0aa3070e7f7350abd94e24e907952d4dcdceb02"
+  },
+  "i18n/es/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5.md",
+    "sha256": "1bf3edac51fbe02935f82d3993eee709fdc6bb98b324cb7f5c73825c333fbc0d"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/api/models/cosyvoice2-0.5b.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/cosyvoice2-0.5b.md",
@@ -802,6 +62,18 @@
   "i18n/es/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md",
     "sha256": "7e082e742e1c1620810d5eb8a0209646c0f6b7b32df0257ecf8a81022d29c45f"
+  },
+  "i18n/es/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-astra.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-astra.md",
+    "sha256": "1c441100634ac0173812c33daadcb142ca75c7d2df98bb34ad9f915189ca82ef"
+  },
+  "i18n/es/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-sol.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-sol.md",
+    "sha256": "33a09bbee75a0c57666b82b12a4f31123d16c4f61b6352e600ac83792ff28f02"
+  },
+  "i18n/es/docusaurus-plugin-content-docs/current/api/models/gpt-6.3-astra.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6.3-astra.md",
+    "sha256": "b20558d6530b075a96cf8038f21857c12521680422214f9ccb2d3cd8018e8eff"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md",
@@ -835,6 +107,10 @@
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md",
     "sha256": "26a58e541da543b2d05c1217d0c343d9c9bfe66d3d171d4eac97de24fe3f0c9f"
   },
+  "i18n/es/docusaurus-plugin-content-docs/current/api/models/kling-o3.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/kling-o3.md",
+    "sha256": "73fa28c94fc0de5563230d56a6ab27873707cbf0e0b92dc4cfba5b21d1b1c4aa"
+  },
   "i18n/es/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md",
     "sha256": "e836af15782cb19a78631ada08318d51ec5fd6e4ecdde4a15b15f505271f8a8e"
@@ -843,9 +119,17 @@
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md",
     "sha256": "cb0b35b946da09db2970169f57ae05a057fa899e1a80397230ac9f95129b7868"
   },
-  "i18n/es/docusaurus-plugin-content-docs/current/api/models.md": {
-    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models.md",
-    "sha256": "23ea278dd7bac4eee16ff400ad83367545939e55c75395220284974bb7ffc31e"
+  "i18n/es/docusaurus-plugin-content-docs/current/api/models/seedance-2.6-flash.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.6-flash.md",
+    "sha256": "5924226295a5a1933e08a293f6072237a4341c0451518ac7d09854b4ffc31673"
+  },
+  "i18n/es/docusaurus-plugin-content-docs/current/api/models/veo-3.1-fast.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/veo-3.1-fast.md",
+    "sha256": "3d2fc99904b15d9c45d84322b9ef9bbe8e0c8c59b0dd1f4d786547cf4b3b67fe"
+  },
+  "i18n/es/docusaurus-plugin-content-docs/current/api/models/veo-3.1-lite.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/veo-3.1-lite.md",
+    "sha256": "5f8588ee111dfbb7bca59989b4eaa80706ae673a29db7d418469fe8e61886813"
   },
   "i18n/es/docusaurus-plugin-content-docs/current/api/quickstart.md": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current/api/quickstart.md",
@@ -943,20 +227,956 @@
     "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/workflows.md",
     "sha256": "0a013bb8d183b2cb8a5d85e49a6b0413e596471f1d962c8c47886e2699dfb432"
   },
-  "i18n/es/code.json": {
-    "source": "i18n/en/code.json",
-    "sha256": "2d7c8a3ad144fbdd8ba0bee08f44df89fa4214d7008c1ea8e76f5e3af6d175b8"
+  "i18n/es/docusaurus-theme-classic/footer.json": {
+    "source": "i18n/en/docusaurus-theme-classic/footer.json",
+    "sha256": "eb092b84ff0d9ac8664a490b0049f8d5c0605c658668a609ccb489f7d9a0f7c0"
   },
   "i18n/es/docusaurus-theme-classic/navbar.json": {
     "source": "i18n/en/docusaurus-theme-classic/navbar.json",
     "sha256": "f7581a560e21ced9257da1241c7420459e3bc3264cd87e4feb29cc653c741e28"
   },
-  "i18n/es/docusaurus-theme-classic/footer.json": {
+  "i18n/fr/code.json": {
+    "source": "i18n/en/code.json",
+    "sha256": "2d7c8a3ad144fbdd8ba0bee08f44df89fa4214d7008c1ea8e76f5e3af6d175b8"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current.json": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current.json",
+    "sha256": "d3700b670be06decf90fd568419bb2f4b406afcb65825bb9ba7990eb4d78c948"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/endpoints.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/endpoints.md",
+    "sha256": "0d5018f05ab1d06464cc16a5e42da9fc70ebc76fe8a74495a7a6852356ae9242"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/errors.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/errors.md",
+    "sha256": "242672be21d5abaedca4579b4274c325ef58a9279df540d67f3256e93cb01c04"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/faq.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/faq.md",
+    "sha256": "f49d27b6e8ed562863e882e4a269b41207424a3181898adfbfcda144ab09d158"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models.md",
+    "sha256": "bc567fdad8e391947beac2c2902edb070c3d23d39664a69fb0b1493f30a069a5"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-5.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-5.md",
+    "sha256": "26058b0715357a83c48cabcdbf0ebb755cca9ac6939441bba6bda8601f0bad8f"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-6.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-6.md",
+    "sha256": "3dbf503fcc2de03f4f3f4290e1d5c9f93ae91e452ac2b3120ec9f155aa7c7a93"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-4-6.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-4-6.md",
+    "sha256": "2fb35c8af04d235fb156141fb23d2457b107ca9d302aa5ce02c313dc186fa524"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-5.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-5.md",
+    "sha256": "15b4396831e258f1e980c9a61d0b1ec87bbf0877d3c0ae5e6a25a69292b4d318"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-6.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-6.md",
+    "sha256": "a619cd10da6bdba75b9a06d8a0aa3070e7f7350abd94e24e907952d4dcdceb02"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5.md",
+    "sha256": "1bf3edac51fbe02935f82d3993eee709fdc6bb98b324cb7f5c73825c333fbc0d"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/cosyvoice2-0.5b.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/cosyvoice2-0.5b.md",
+    "sha256": "098f57e3d8a0e653227da9917765b29787124132c012635a1294c3a0ff541426"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-5.6-sol.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-5.6-sol.md",
+    "sha256": "c7e8bb19a3cca7f3921e393fb5da9efe672ee8d9097be9aad1f6ba647df27f9a"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-6-astra.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-astra.md",
+    "sha256": "4ffce24897df8276cba8bfbbbaf80c7b93555a238c64d69de146cc6dc6c31f24"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md",
+    "sha256": "7e082e742e1c1620810d5eb8a0209646c0f6b7b32df0257ecf8a81022d29c45f"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-astra.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-astra.md",
+    "sha256": "1c441100634ac0173812c33daadcb142ca75c7d2df98bb34ad9f915189ca82ef"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-sol.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-sol.md",
+    "sha256": "33a09bbee75a0c57666b82b12a4f31123d16c4f61b6352e600ac83792ff28f02"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-6.3-astra.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6.3-astra.md",
+    "sha256": "b20558d6530b075a96cf8038f21857c12521680422214f9ccb2d3cd8018e8eff"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md",
+    "sha256": "e6f955ffdd4cd6aa9efd3c357e0eeb122d98f7942e5e67a1aa1bf3c0466a1686"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md",
+    "sha256": "3da5b29c5f6d41d634c0025d12d9cb19e34689474cb584c01b127109f19057ca"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md",
+    "sha256": "01c1910e711b5bf344e3a66c140677f421d1943b38abc02eaa46709eb916fa1c"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-2.0.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-2.0.md",
+    "sha256": "1802fd848f35071d68f6ba4d5a9927036b137b1eb91e3055851ba46d9a154f0a"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-quality.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-quality.md",
+    "sha256": "e09c4f09a3544b6344becdc2ce75ae65f236d34feaad3930975b0cfbf7d3e1c6"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image.md",
+    "sha256": "6c92db161cd31986fd92fb3555575b97307d19711e1ebb34b2b83f48d9fa1129"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md",
+    "sha256": "3ecb92dd3d8a43f020069b5751726a3b671b426005b78d99dea613fef1be4ac2"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md",
+    "sha256": "26a58e541da543b2d05c1217d0c343d9c9bfe66d3d171d4eac97de24fe3f0c9f"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/kling-o3.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/kling-o3.md",
+    "sha256": "73fa28c94fc0de5563230d56a6ab27873707cbf0e0b92dc4cfba5b21d1b1c4aa"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md",
+    "sha256": "e836af15782cb19a78631ada08318d51ec5fd6e4ecdde4a15b15f505271f8a8e"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md",
+    "sha256": "cb0b35b946da09db2970169f57ae05a057fa899e1a80397230ac9f95129b7868"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/seedance-2.6-flash.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.6-flash.md",
+    "sha256": "5924226295a5a1933e08a293f6072237a4341c0451518ac7d09854b4ffc31673"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/veo-3.1-fast.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/veo-3.1-fast.md",
+    "sha256": "3d2fc99904b15d9c45d84322b9ef9bbe8e0c8c59b0dd1f4d786547cf4b3b67fe"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/models/veo-3.1-lite.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/veo-3.1-lite.md",
+    "sha256": "5f8588ee111dfbb7bca59989b4eaa80706ae673a29db7d418469fe8e61886813"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/quickstart.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/quickstart.md",
+    "sha256": "9a94004afdc346b360e0d960335e44ac3aa72cef039402409e9a89aade94956c"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/claude-code.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/claude-code.md",
+    "sha256": "08de6ffdbb7fe2947b9d4529398b5460e69584ded361050bbda364569e443f18"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/claude-desktop.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/claude-desktop.md",
+    "sha256": "7282745e0e3987958dab8b1800a0aff0ce1426ca7485862574d3038847d3f6b7"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/cline.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/cline.md",
+    "sha256": "3731285322c619e8d67aef3a0dbd942836b901db0a7517888678e5f9641fc232"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/codex-app.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/codex-app.md",
+    "sha256": "37b4a37a7e51e00ffc99c25fadb26c0236913838ba86009714b36a382b07b204"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/codex-cli.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/codex-cli.md",
+    "sha256": "8ce7f5f0c41ba4a9bebe3f2fcced47d85d6ed213739412467027b9feb65985bd"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/cursor.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/cursor.md",
+    "sha256": "54c9ea274391418f46e485cdc5bdad267ac6da2494dd38db58cd5be7af60d5b3"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx",
+    "sha256": "4d5a1dd451255c1fc34e80d36218481997efff24308133d5f5e811910ca5a83f"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/api/tools/tools.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/tools.md",
+    "sha256": "191898f9e7dc1916016be0bd69b34b667e0c99eef8530ce1305570ed233229f4"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/index.mdx": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/index.mdx",
+    "sha256": "8a3ca8ed61dc182c508ffaf3ea4785e03cfa9571df000a901db5dddb039648a0"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/platform/account.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/account.md",
+    "sha256": "03ea043e93d8bec0b8bfe217f093594a53ee2961a4500df308bd1d44b52990e8"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/platform/overview.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/overview.md",
+    "sha256": "8b5d9b786e2b25e3830debbb92b2bf78109ea228a0176d06b0f57161d4ce42df"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/zai/appearance-and-relationship.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/appearance-and-relationship.md",
+    "sha256": "bbe0d52c7771762ed8646c27aea7190a2ea545fdbabcc2e99389a8156fb361ff"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/zai/chat-and-voice.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/chat-and-voice.md",
+    "sha256": "32084d57174de03f08725fecced5bf1aa865b2805cb99821353a640cef8ed180"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/zai/faq.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/faq.md",
+    "sha256": "d52df69ce32874239c8b27096688e461e442749d52ad6d1d3491c95633554a4a"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/zai/getting-started.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/getting-started.md",
+    "sha256": "e5af04a0b7c3c7124b607a6c7b2215bd9c0301e2c1f8ccee2bd26508207aa4a6"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/zai/memory-and-data.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/memory-and-data.md",
+    "sha256": "565cb34973ab6a7eea178b31bc93f72d1d27e1a0400de7cb6d8549eff28e9b02"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/zai/plans-and-usage.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/plans-and-usage.md",
+    "sha256": "dcc1d38f5bc68eadf4af434ca5f4c3b265f8db5ef4b27fe8965fc1551cac4c39"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
+    "sha256": "e66df0b81825e5aeecf805ac8be4753a9dfc837693ff44473327cf90a0f28247"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
+    "sha256": "021758eecc098ab494674622752bb191e68a2fbf5f693a6c922383c1d027677f"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
+    "sha256": "12c0ef8641be371bffa4d5ef5073ed89d2a8b32169875c2974a9a34ee2d7e391"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/mcp.md",
+    "sha256": "b7eaf1ceef5b10dc01ce49668aac30b60cbb9a78dc2b7b76a01d356145f6fd3c"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/models.md",
+    "sha256": "f80a1b09b9fc64e079176714072b4c6456d9a9449c11a888eb5fef93755ca85d"
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/workflows.md",
+    "sha256": "0a013bb8d183b2cb8a5d85e49a6b0413e596471f1d962c8c47886e2699dfb432"
+  },
+  "i18n/fr/docusaurus-theme-classic/footer.json": {
     "source": "i18n/en/docusaurus-theme-classic/footer.json",
     "sha256": "eb092b84ff0d9ac8664a490b0049f8d5c0605c658668a609ccb489f7d9a0f7c0"
   },
-  "i18n/es/docusaurus-plugin-content-docs/current.json": {
+  "i18n/fr/docusaurus-theme-classic/navbar.json": {
+    "source": "i18n/en/docusaurus-theme-classic/navbar.json",
+    "sha256": "f7581a560e21ced9257da1241c7420459e3bc3264cd87e4feb29cc653c741e28"
+  },
+  "i18n/ja/code.json": {
+    "source": "i18n/en/code.json",
+    "sha256": "2d7c8a3ad144fbdd8ba0bee08f44df89fa4214d7008c1ea8e76f5e3af6d175b8"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current.json": {
     "source": "i18n/en/docusaurus-plugin-content-docs/current.json",
     "sha256": "d3700b670be06decf90fd568419bb2f4b406afcb65825bb9ba7990eb4d78c948"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/endpoints.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/endpoints.md",
+    "sha256": "0d5018f05ab1d06464cc16a5e42da9fc70ebc76fe8a74495a7a6852356ae9242"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/errors.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/errors.md",
+    "sha256": "242672be21d5abaedca4579b4274c325ef58a9279df540d67f3256e93cb01c04"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/faq.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/faq.md",
+    "sha256": "f49d27b6e8ed562863e882e4a269b41207424a3181898adfbfcda144ab09d158"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models.md",
+    "sha256": "bc567fdad8e391947beac2c2902edb070c3d23d39664a69fb0b1493f30a069a5"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-5.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-5.md",
+    "sha256": "26058b0715357a83c48cabcdbf0ebb755cca9ac6939441bba6bda8601f0bad8f"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-6.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-6.md",
+    "sha256": "3dbf503fcc2de03f4f3f4290e1d5c9f93ae91e452ac2b3120ec9f155aa7c7a93"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-4-6.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-4-6.md",
+    "sha256": "2fb35c8af04d235fb156141fb23d2457b107ca9d302aa5ce02c313dc186fa524"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-5.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-5.md",
+    "sha256": "15b4396831e258f1e980c9a61d0b1ec87bbf0877d3c0ae5e6a25a69292b4d318"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-6.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-6.md",
+    "sha256": "a619cd10da6bdba75b9a06d8a0aa3070e7f7350abd94e24e907952d4dcdceb02"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5.md",
+    "sha256": "1bf3edac51fbe02935f82d3993eee709fdc6bb98b324cb7f5c73825c333fbc0d"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/cosyvoice2-0.5b.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/cosyvoice2-0.5b.md",
+    "sha256": "098f57e3d8a0e653227da9917765b29787124132c012635a1294c3a0ff541426"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-5.6-sol.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-5.6-sol.md",
+    "sha256": "c7e8bb19a3cca7f3921e393fb5da9efe672ee8d9097be9aad1f6ba647df27f9a"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-6-astra.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-astra.md",
+    "sha256": "4ffce24897df8276cba8bfbbbaf80c7b93555a238c64d69de146cc6dc6c31f24"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md",
+    "sha256": "7e082e742e1c1620810d5eb8a0209646c0f6b7b32df0257ecf8a81022d29c45f"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-astra.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-astra.md",
+    "sha256": "1c441100634ac0173812c33daadcb142ca75c7d2df98bb34ad9f915189ca82ef"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-sol.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-sol.md",
+    "sha256": "33a09bbee75a0c57666b82b12a4f31123d16c4f61b6352e600ac83792ff28f02"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-6.3-astra.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6.3-astra.md",
+    "sha256": "b20558d6530b075a96cf8038f21857c12521680422214f9ccb2d3cd8018e8eff"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md",
+    "sha256": "e6f955ffdd4cd6aa9efd3c357e0eeb122d98f7942e5e67a1aa1bf3c0466a1686"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md",
+    "sha256": "3da5b29c5f6d41d634c0025d12d9cb19e34689474cb584c01b127109f19057ca"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md",
+    "sha256": "01c1910e711b5bf344e3a66c140677f421d1943b38abc02eaa46709eb916fa1c"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-2.0.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-2.0.md",
+    "sha256": "1802fd848f35071d68f6ba4d5a9927036b137b1eb91e3055851ba46d9a154f0a"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-quality.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-quality.md",
+    "sha256": "e09c4f09a3544b6344becdc2ce75ae65f236d34feaad3930975b0cfbf7d3e1c6"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image.md",
+    "sha256": "6c92db161cd31986fd92fb3555575b97307d19711e1ebb34b2b83f48d9fa1129"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md",
+    "sha256": "3ecb92dd3d8a43f020069b5751726a3b671b426005b78d99dea613fef1be4ac2"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md",
+    "sha256": "26a58e541da543b2d05c1217d0c343d9c9bfe66d3d171d4eac97de24fe3f0c9f"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/kling-o3.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/kling-o3.md",
+    "sha256": "73fa28c94fc0de5563230d56a6ab27873707cbf0e0b92dc4cfba5b21d1b1c4aa"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md",
+    "sha256": "e836af15782cb19a78631ada08318d51ec5fd6e4ecdde4a15b15f505271f8a8e"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md",
+    "sha256": "cb0b35b946da09db2970169f57ae05a057fa899e1a80397230ac9f95129b7868"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/seedance-2.6-flash.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.6-flash.md",
+    "sha256": "5924226295a5a1933e08a293f6072237a4341c0451518ac7d09854b4ffc31673"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/veo-3.1-fast.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/veo-3.1-fast.md",
+    "sha256": "3d2fc99904b15d9c45d84322b9ef9bbe8e0c8c59b0dd1f4d786547cf4b3b67fe"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/models/veo-3.1-lite.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/veo-3.1-lite.md",
+    "sha256": "5f8588ee111dfbb7bca59989b4eaa80706ae673a29db7d418469fe8e61886813"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/quickstart.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/quickstart.md",
+    "sha256": "9a94004afdc346b360e0d960335e44ac3aa72cef039402409e9a89aade94956c"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/claude-code.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/claude-code.md",
+    "sha256": "08de6ffdbb7fe2947b9d4529398b5460e69584ded361050bbda364569e443f18"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/claude-desktop.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/claude-desktop.md",
+    "sha256": "7282745e0e3987958dab8b1800a0aff0ce1426ca7485862574d3038847d3f6b7"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/cline.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/cline.md",
+    "sha256": "3731285322c619e8d67aef3a0dbd942836b901db0a7517888678e5f9641fc232"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/codex-app.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/codex-app.md",
+    "sha256": "37b4a37a7e51e00ffc99c25fadb26c0236913838ba86009714b36a382b07b204"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/codex-cli.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/codex-cli.md",
+    "sha256": "8ce7f5f0c41ba4a9bebe3f2fcced47d85d6ed213739412467027b9feb65985bd"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/cursor.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/cursor.md",
+    "sha256": "54c9ea274391418f46e485cdc5bdad267ac6da2494dd38db58cd5be7af60d5b3"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx",
+    "sha256": "4d5a1dd451255c1fc34e80d36218481997efff24308133d5f5e811910ca5a83f"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/api/tools/tools.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/tools.md",
+    "sha256": "191898f9e7dc1916016be0bd69b34b667e0c99eef8530ce1305570ed233229f4"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/index.mdx": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/index.mdx",
+    "sha256": "8a3ca8ed61dc182c508ffaf3ea4785e03cfa9571df000a901db5dddb039648a0"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/platform/account.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/account.md",
+    "sha256": "03ea043e93d8bec0b8bfe217f093594a53ee2961a4500df308bd1d44b52990e8"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/platform/overview.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/overview.md",
+    "sha256": "8b5d9b786e2b25e3830debbb92b2bf78109ea228a0176d06b0f57161d4ce42df"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/zai/appearance-and-relationship.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/appearance-and-relationship.md",
+    "sha256": "bbe0d52c7771762ed8646c27aea7190a2ea545fdbabcc2e99389a8156fb361ff"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/zai/chat-and-voice.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/chat-and-voice.md",
+    "sha256": "32084d57174de03f08725fecced5bf1aa865b2805cb99821353a640cef8ed180"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/zai/faq.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/faq.md",
+    "sha256": "d52df69ce32874239c8b27096688e461e442749d52ad6d1d3491c95633554a4a"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/zai/getting-started.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/getting-started.md",
+    "sha256": "e5af04a0b7c3c7124b607a6c7b2215bd9c0301e2c1f8ccee2bd26508207aa4a6"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/zai/memory-and-data.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/memory-and-data.md",
+    "sha256": "565cb34973ab6a7eea178b31bc93f72d1d27e1a0400de7cb6d8549eff28e9b02"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/zai/plans-and-usage.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/plans-and-usage.md",
+    "sha256": "dcc1d38f5bc68eadf4af434ca5f4c3b265f8db5ef4b27fe8965fc1551cac4c39"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
+    "sha256": "e66df0b81825e5aeecf805ac8be4753a9dfc837693ff44473327cf90a0f28247"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
+    "sha256": "021758eecc098ab494674622752bb191e68a2fbf5f693a6c922383c1d027677f"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
+    "sha256": "12c0ef8641be371bffa4d5ef5073ed89d2a8b32169875c2974a9a34ee2d7e391"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/mcp.md",
+    "sha256": "b7eaf1ceef5b10dc01ce49668aac30b60cbb9a78dc2b7b76a01d356145f6fd3c"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/models.md",
+    "sha256": "f80a1b09b9fc64e079176714072b4c6456d9a9449c11a888eb5fef93755ca85d"
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/workflows.md",
+    "sha256": "0a013bb8d183b2cb8a5d85e49a6b0413e596471f1d962c8c47886e2699dfb432"
+  },
+  "i18n/ja/docusaurus-theme-classic/footer.json": {
+    "source": "i18n/en/docusaurus-theme-classic/footer.json",
+    "sha256": "eb092b84ff0d9ac8664a490b0049f8d5c0605c658668a609ccb489f7d9a0f7c0"
+  },
+  "i18n/ja/docusaurus-theme-classic/navbar.json": {
+    "source": "i18n/en/docusaurus-theme-classic/navbar.json",
+    "sha256": "f7581a560e21ced9257da1241c7420459e3bc3264cd87e4feb29cc653c741e28"
+  },
+  "i18n/vi/code.json": {
+    "source": "i18n/en/code.json",
+    "sha256": "2d7c8a3ad144fbdd8ba0bee08f44df89fa4214d7008c1ea8e76f5e3af6d175b8"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current.json": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current.json",
+    "sha256": "d3700b670be06decf90fd568419bb2f4b406afcb65825bb9ba7990eb4d78c948"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/endpoints.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/endpoints.md",
+    "sha256": "0d5018f05ab1d06464cc16a5e42da9fc70ebc76fe8a74495a7a6852356ae9242"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/errors.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/errors.md",
+    "sha256": "242672be21d5abaedca4579b4274c325ef58a9279df540d67f3256e93cb01c04"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/faq.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/faq.md",
+    "sha256": "f49d27b6e8ed562863e882e4a269b41207424a3181898adfbfcda144ab09d158"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models.md",
+    "sha256": "bc567fdad8e391947beac2c2902edb070c3d23d39664a69fb0b1493f30a069a5"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-5.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-5.md",
+    "sha256": "26058b0715357a83c48cabcdbf0ebb755cca9ac6939441bba6bda8601f0bad8f"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-6.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-6.md",
+    "sha256": "3dbf503fcc2de03f4f3f4290e1d5c9f93ae91e452ac2b3120ec9f155aa7c7a93"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-4-6.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-4-6.md",
+    "sha256": "2fb35c8af04d235fb156141fb23d2457b107ca9d302aa5ce02c313dc186fa524"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-5.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-5.md",
+    "sha256": "15b4396831e258f1e980c9a61d0b1ec87bbf0877d3c0ae5e6a25a69292b4d318"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-6.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-6.md",
+    "sha256": "a619cd10da6bdba75b9a06d8a0aa3070e7f7350abd94e24e907952d4dcdceb02"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5.md",
+    "sha256": "1bf3edac51fbe02935f82d3993eee709fdc6bb98b324cb7f5c73825c333fbc0d"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/cosyvoice2-0.5b.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/cosyvoice2-0.5b.md",
+    "sha256": "098f57e3d8a0e653227da9917765b29787124132c012635a1294c3a0ff541426"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-5.6-sol.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-5.6-sol.md",
+    "sha256": "c7e8bb19a3cca7f3921e393fb5da9efe672ee8d9097be9aad1f6ba647df27f9a"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-6-astra.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-astra.md",
+    "sha256": "4ffce24897df8276cba8bfbbbaf80c7b93555a238c64d69de146cc6dc6c31f24"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md",
+    "sha256": "7e082e742e1c1620810d5eb8a0209646c0f6b7b32df0257ecf8a81022d29c45f"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-astra.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-astra.md",
+    "sha256": "1c441100634ac0173812c33daadcb142ca75c7d2df98bb34ad9f915189ca82ef"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-sol.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-sol.md",
+    "sha256": "33a09bbee75a0c57666b82b12a4f31123d16c4f61b6352e600ac83792ff28f02"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-6.3-astra.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-6.3-astra.md",
+    "sha256": "b20558d6530b075a96cf8038f21857c12521680422214f9ccb2d3cd8018e8eff"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md",
+    "sha256": "e6f955ffdd4cd6aa9efd3c357e0eeb122d98f7942e5e67a1aa1bf3c0466a1686"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md",
+    "sha256": "3da5b29c5f6d41d634c0025d12d9cb19e34689474cb584c01b127109f19057ca"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md",
+    "sha256": "01c1910e711b5bf344e3a66c140677f421d1943b38abc02eaa46709eb916fa1c"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-2.0.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-2.0.md",
+    "sha256": "1802fd848f35071d68f6ba4d5a9927036b137b1eb91e3055851ba46d9a154f0a"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-quality.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-quality.md",
+    "sha256": "e09c4f09a3544b6344becdc2ce75ae65f236d34feaad3930975b0cfbf7d3e1c6"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image.md",
+    "sha256": "6c92db161cd31986fd92fb3555575b97307d19711e1ebb34b2b83f48d9fa1129"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md",
+    "sha256": "3ecb92dd3d8a43f020069b5751726a3b671b426005b78d99dea613fef1be4ac2"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md",
+    "sha256": "26a58e541da543b2d05c1217d0c343d9c9bfe66d3d171d4eac97de24fe3f0c9f"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/kling-o3.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/kling-o3.md",
+    "sha256": "73fa28c94fc0de5563230d56a6ab27873707cbf0e0b92dc4cfba5b21d1b1c4aa"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md",
+    "sha256": "e836af15782cb19a78631ada08318d51ec5fd6e4ecdde4a15b15f505271f8a8e"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md",
+    "sha256": "cb0b35b946da09db2970169f57ae05a057fa899e1a80397230ac9f95129b7868"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/seedance-2.6-flash.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/seedance-2.6-flash.md",
+    "sha256": "5924226295a5a1933e08a293f6072237a4341c0451518ac7d09854b4ffc31673"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/veo-3.1-fast.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/veo-3.1-fast.md",
+    "sha256": "3d2fc99904b15d9c45d84322b9ef9bbe8e0c8c59b0dd1f4d786547cf4b3b67fe"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/models/veo-3.1-lite.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/models/veo-3.1-lite.md",
+    "sha256": "5f8588ee111dfbb7bca59989b4eaa80706ae673a29db7d418469fe8e61886813"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/quickstart.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/quickstart.md",
+    "sha256": "9a94004afdc346b360e0d960335e44ac3aa72cef039402409e9a89aade94956c"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/claude-code.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/claude-code.md",
+    "sha256": "08de6ffdbb7fe2947b9d4529398b5460e69584ded361050bbda364569e443f18"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/claude-desktop.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/claude-desktop.md",
+    "sha256": "7282745e0e3987958dab8b1800a0aff0ce1426ca7485862574d3038847d3f6b7"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/cline.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/cline.md",
+    "sha256": "3731285322c619e8d67aef3a0dbd942836b901db0a7517888678e5f9641fc232"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/codex-app.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/codex-app.md",
+    "sha256": "37b4a37a7e51e00ffc99c25fadb26c0236913838ba86009714b36a382b07b204"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/codex-cli.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/codex-cli.md",
+    "sha256": "8ce7f5f0c41ba4a9bebe3f2fcced47d85d6ed213739412467027b9feb65985bd"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/cursor.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/cursor.md",
+    "sha256": "54c9ea274391418f46e485cdc5bdad267ac6da2494dd38db58cd5be7af60d5b3"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx",
+    "sha256": "4d5a1dd451255c1fc34e80d36218481997efff24308133d5f5e811910ca5a83f"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/api/tools/tools.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/api/tools/tools.md",
+    "sha256": "191898f9e7dc1916016be0bd69b34b667e0c99eef8530ce1305570ed233229f4"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/index.mdx": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/index.mdx",
+    "sha256": "8a3ca8ed61dc182c508ffaf3ea4785e03cfa9571df000a901db5dddb039648a0"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/platform/account.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/account.md",
+    "sha256": "03ea043e93d8bec0b8bfe217f093594a53ee2961a4500df308bd1d44b52990e8"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/platform/overview.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/platform/overview.md",
+    "sha256": "8b5d9b786e2b25e3830debbb92b2bf78109ea228a0176d06b0f57161d4ce42df"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/zai/appearance-and-relationship.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/appearance-and-relationship.md",
+    "sha256": "bbe0d52c7771762ed8646c27aea7190a2ea545fdbabcc2e99389a8156fb361ff"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/zai/chat-and-voice.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/chat-and-voice.md",
+    "sha256": "32084d57174de03f08725fecced5bf1aa865b2805cb99821353a640cef8ed180"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/zai/faq.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/faq.md",
+    "sha256": "d52df69ce32874239c8b27096688e461e442749d52ad6d1d3491c95633554a4a"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/zai/getting-started.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/getting-started.md",
+    "sha256": "e5af04a0b7c3c7124b607a6c7b2215bd9c0301e2c1f8ccee2bd26508207aa4a6"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/zai/memory-and-data.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/memory-and-data.md",
+    "sha256": "565cb34973ab6a7eea178b31bc93f72d1d27e1a0400de7cb6d8549eff28e9b02"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/zai/plans-and-usage.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zai/plans-and-usage.md",
+    "sha256": "dcc1d38f5bc68eadf4af434ca5f4c3b265f8db5ef4b27fe8965fc1551cac4c39"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/canvas.md",
+    "sha256": "e66df0b81825e5aeecf805ac8be4753a9dfc837693ff44473327cf90a0f28247"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/faq.md",
+    "sha256": "021758eecc098ab494674622752bb191e68a2fbf5f693a6c922383c1d027677f"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md",
+    "sha256": "12c0ef8641be371bffa4d5ef5073ed89d2a8b32169875c2974a9a34ee2d7e391"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/mcp.md",
+    "sha256": "b7eaf1ceef5b10dc01ce49668aac30b60cbb9a78dc2b7b76a01d356145f6fd3c"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/models.md",
+    "sha256": "f80a1b09b9fc64e079176714072b4c6456d9a9449c11a888eb5fef93755ca85d"
+  },
+  "i18n/vi/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
+    "source": "i18n/en/docusaurus-plugin-content-docs/current/zaidrama/workflows.md",
+    "sha256": "0a013bb8d183b2cb8a5d85e49a6b0413e596471f1d962c8c47886e2699dfb432"
+  },
+  "i18n/vi/docusaurus-theme-classic/footer.json": {
+    "source": "i18n/en/docusaurus-theme-classic/footer.json",
+    "sha256": "eb092b84ff0d9ac8664a490b0049f8d5c0605c658668a609ccb489f7d9a0f7c0"
+  },
+  "i18n/vi/docusaurus-theme-classic/navbar.json": {
+    "source": "i18n/en/docusaurus-theme-classic/navbar.json",
+    "sha256": "f7581a560e21ced9257da1241c7420459e3bc3264cd87e4feb29cc653c741e28"
+  },
+  "i18n/zh-HK/code.json": {
+    "source": "i18n/zh-Hans/code.json",
+    "sha256": "c963d7287dfa23628312f748181d2d5f9535709ca5d4cc5a7a551aec25696f1e"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current.json": {
+    "source": "i18n/zh-Hans/docusaurus-plugin-content-docs/current.json",
+    "sha256": "9bd77ad2a9a0c0dc4fef3821a9afb476422121e081fb151f47866660e0ee706a"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/endpoints.md": {
+    "source": "docs/api/endpoints.md",
+    "sha256": "b533350802457ae65669abadbbd6d7e642cac67b0a14d1b24da0601d22090379"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/errors.md": {
+    "source": "docs/api/errors.md",
+    "sha256": "1b727f5bb15d6afc784e9cabbfee1888209cc2806d58c51a0a7aa334da3853de"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/faq.md": {
+    "source": "docs/api/faq.md",
+    "sha256": "e946a22358000f513771765b9d75cc825339cb4ca2c3bc83339cc18c7b44bab7"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models.md": {
+    "source": "docs/api/models.md",
+    "sha256": "3bc36467843751237b3dcc01a831416ebdeeab0a1a405efe3559fbe588020f4e"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-5.md": {
+    "source": "docs/api/models/claude-opus-5-5.md",
+    "sha256": "310548220cfc5239c86e974ef8520dbcca6973da020127cabc5d61b3be66440b"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/claude-opus-5-6.md": {
+    "source": "docs/api/models/claude-opus-5-6.md",
+    "sha256": "9a161337564384debc4553f539a9e70c1c3aa4fe056d9e32774953e80240b3b3"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-4-6.md": {
+    "source": "docs/api/models/claude-sonnet-4-6.md",
+    "sha256": "57270d42580984d134f4ac35e8ecd332230ebf1c02af9ffdca6afae14288beda"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-5.md": {
+    "source": "docs/api/models/claude-sonnet-5-5.md",
+    "sha256": "2add331aede648e13c264237d0a07e8ebb5c2a3c0da399f49547bd2f8100e541"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5-6.md": {
+    "source": "docs/api/models/claude-sonnet-5-6.md",
+    "sha256": "b7378df05e0ab79a7a2f37a6218e1811ab5784c949819eca7233eefb70f781e1"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/claude-sonnet-5.md": {
+    "source": "docs/api/models/claude-sonnet-5.md",
+    "sha256": "3b22b9f6120e3e8d0c02f63cdab93dc3b97427690556c82dbe85ca374e655caf"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/cosyvoice2-0.5b.md": {
+    "source": "docs/api/models/cosyvoice2-0.5b.md",
+    "sha256": "e4632086c5f234b0b136345fca196536702de66f2b34c9b59c3c94edb39bbe05"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-5.6-sol.md": {
+    "source": "docs/api/models/gpt-5.6-sol.md",
+    "sha256": "9c8416fcf6307cf83245fc62bb59e9ea5f5576149221145ccd58f225afb1b630"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-6-astra.md": {
+    "source": "docs/api/models/gpt-6-astra.md",
+    "sha256": "c00054d3504ed52f12597295424c25d63ea1956bab106449d920df307826ad14"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-6-sol.md": {
+    "source": "docs/api/models/gpt-6-sol.md",
+    "sha256": "eade71e0f1b88751225d2f3e440d14969a15335a1f58a70987ce4f5c072608e7"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-astra.md": {
+    "source": "docs/api/models/gpt-6.2-astra.md",
+    "sha256": "014978edd3fc03b7001d3617c79c083eca1bc650a5a8bd8f21e93a8c59e5c5d0"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-6.2-sol.md": {
+    "source": "docs/api/models/gpt-6.2-sol.md",
+    "sha256": "f2038bc956ee643b5c3e1f529ec8359d9007cad9366265357d21a8b4c6bc0933"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-6.3-astra.md": {
+    "source": "docs/api/models/gpt-6.3-astra.md",
+    "sha256": "06eeae3c871420c6e5628f9fd25cff4f5e9fdf0ff76a817e2523f092e002cbcf"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-flare.md": {
+    "source": "docs/api/models/gpt-image-2.6-flare.md",
+    "sha256": "e91de5cb4496ca57d3753db3a9db4bd9e9517695f0ebd4434425c5be6d0fe4a6"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.6-sunburst.md": {
+    "source": "docs/api/models/gpt-image-2.6-sunburst.md",
+    "sha256": "e8e0f6cd8a528ec9c3c4aef730022854c5bc02eca6c33debdf9e83ede79b5f24"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/gpt-image-2.md": {
+    "source": "docs/api/models/gpt-image-2.md",
+    "sha256": "62ab07d5c1e5513e1ff34c23c14d185fa9071de0302fbe429a4354d60aef3e1e"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-2.0.md": {
+    "source": "docs/api/models/grok-imagine-image-2.0.md",
+    "sha256": "2384ee570da5618e9f2ab150e98297cb29ea0a8072f3232d2d27d8ffc658e136"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image-quality.md": {
+    "source": "docs/api/models/grok-imagine-image-quality.md",
+    "sha256": "c1a652e262d17e0f99d8dd9499ad5feeb2ec64fe919304957b3afd5096890232"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/grok-imagine-image.md": {
+    "source": "docs/api/models/grok-imagine-image.md",
+    "sha256": "cf2f3a0e952a216254191d4ba2375503cce3d7d6c95c2ebe6f90b25e900e3808"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video-1.5.md": {
+    "source": "docs/api/models/grok-imagine-video-1.5.md",
+    "sha256": "4a43c12c8b37548315ca9868b56c52ad74a0683037133f485ef641b1ebe9e98b"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/grok-imagine-video.md": {
+    "source": "docs/api/models/grok-imagine-video.md",
+    "sha256": "2db3f2667e4b7395a32bb5b1032722491499ac0c9e28a93c0d02bb0eb04c40c2"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/kling-o3.md": {
+    "source": "docs/api/models/kling-o3.md",
+    "sha256": "8934242f2bab4c016af406b6906c2eae61e8eae5e0176fbd9446889e5f71bddf"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/minimax-h3.md": {
+    "source": "docs/api/models/minimax-h3.md",
+    "sha256": "5fd0f10c0d3254199ccc9cecb8a706e550ab500f3cd4928ce9695b4ba94960da"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/seedance-2.0-mini.md": {
+    "source": "docs/api/models/seedance-2.0-mini.md",
+    "sha256": "5b1ceca61ec7c70eff60a6850370bb05bad8f96da97cb846f4c8bd2e1e6a63f7"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/seedance-2.6-flash.md": {
+    "source": "docs/api/models/seedance-2.6-flash.md",
+    "sha256": "4fbe41bf239bf9999081d820976f01f1a379aa89b3c2d68f3f93a5a638bff467"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/veo-3.1-fast.md": {
+    "source": "docs/api/models/veo-3.1-fast.md",
+    "sha256": "af18044825be8419583c006c385f95a662fd259c41bb8d4bd64f6b6453faa5cd"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/models/veo-3.1-lite.md": {
+    "source": "docs/api/models/veo-3.1-lite.md",
+    "sha256": "4ac4ce0f41787d2b18adf3bbe189c5a38affccdfe170394d96d62b1626cefea8"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/quickstart.md": {
+    "source": "docs/api/quickstart.md",
+    "sha256": "36b4d2bab10c02e8a21fd819bb439b6b1dd991493c8d933d84d41ae53046449f"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/claude-code.md": {
+    "source": "docs/api/tools/claude-code.md",
+    "sha256": "ba66994b9a8f5422d40367ce814e6fdd940a31084504b100cfee8f81b7177231"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/claude-desktop.md": {
+    "source": "docs/api/tools/claude-desktop.md",
+    "sha256": "2a65614c3f72cfc03bd1fc96934765d264c18b87798d19f1d9f99bd39f507df7"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/cline.md": {
+    "source": "docs/api/tools/cline.md",
+    "sha256": "a9a8e41614b29eb19bab5647a2dd598a67a034897286c65167193e7913a655a7"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/codex-app.md": {
+    "source": "docs/api/tools/codex-app.md",
+    "sha256": "4827ac13a9ae09cda3cc577e220fdd925ba22cd87c839856dfafa374cac4d152"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/codex-cli.md": {
+    "source": "docs/api/tools/codex-cli.md",
+    "sha256": "9e685aea42ccf527fc2a28c2ba23716c9fdd49862af6976bd9daf915a821eb03"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/cursor.md": {
+    "source": "docs/api/tools/cursor.md",
+    "sha256": "94b6bac3f51046b64853f7a8df1b415993025ba986c5d1b966cb85f918ef566f"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/key-tool.mdx": {
+    "source": "docs/api/tools/key-tool.mdx",
+    "sha256": "215e0d9b663b51db80121ae4f6e5142fe6306b0b7a3e87425ac4157f35c5820f"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/api/tools/tools.md": {
+    "source": "docs/api/tools/tools.md",
+    "sha256": "de615ce84cfd94e6af4b1786e3c72a338c9f91b0b18008866966b1a0295babda"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/index.mdx": {
+    "source": "docs/index.mdx",
+    "sha256": "5d2308a3ea9f318377e1f2b4de4b9269308cabfc7de9167ad1e635f10fba66f3"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/platform/account.md": {
+    "source": "docs/platform/account.md",
+    "sha256": "072c188ce0c3a2c88d015774aa2aa9573835c20e4fea00828692f9f669c51ef9"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/platform/overview.md": {
+    "source": "docs/platform/overview.md",
+    "sha256": "f25e786c2a1dddb16899e3a13659a195414501df498bf9ca3ed87f2324df93b3"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zai/appearance-and-relationship.md": {
+    "source": "docs/zai/appearance-and-relationship.md",
+    "sha256": "4b14d58d4a34d277b434624828f7dcd9a96a4c4ca82f8cddab9a9802955b8e3f"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zai/chat-and-voice.md": {
+    "source": "docs/zai/chat-and-voice.md",
+    "sha256": "c3fa980ccd4ed619d0d012df811809679f565cb74df4c02bdf2fb0ca3c6e3f1a"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zai/faq.md": {
+    "source": "docs/zai/faq.md",
+    "sha256": "827cf87dac34c72554368d122d5ae09779cae995d81c9b73a8f3e5fd3867e232"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zai/getting-started.md": {
+    "source": "docs/zai/getting-started.md",
+    "sha256": "f52b1da0ac2f10d57c2e3e3505151cc716bd221f925cf844287fbff8c69457a3"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zai/memory-and-data.md": {
+    "source": "docs/zai/memory-and-data.md",
+    "sha256": "d30b19ae7ae2422d8235221e089e1197b980455dfa6fde1a03a52012f22b0e9b"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zai/plans-and-usage.md": {
+    "source": "docs/zai/plans-and-usage.md",
+    "sha256": "1a90b79585246b43e37f77330d8a7ecd9b4f01b55798332213402ad43697de1a"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/canvas.md": {
+    "source": "docs/zaidrama/canvas.md",
+    "sha256": "74efb384580bcf31c9e38d41746ff7cda0780d9362c3f05c1eea4916306ce44c"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/faq.md": {
+    "source": "docs/zaidrama/faq.md",
+    "sha256": "299fba43626567564cd75ded7fc6657a877aaffe587fd35838949625739795e6"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/getting-started.md": {
+    "source": "docs/zaidrama/getting-started.md",
+    "sha256": "37d4a10134ffa3cbb0993fd49a94a31a1527c97527776e8077d979e8b943a574"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/mcp.md": {
+    "source": "docs/zaidrama/mcp.md",
+    "sha256": "1a77ba0a76d926e6dbb2dc41bad986c542ab881a235cf27c2d2850df607a802f"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/models.md": {
+    "source": "docs/zaidrama/models.md",
+    "sha256": "b6a542b40bc23519c37c05a02bb5f9fff82296f67034c8737575d6536c257f0d"
+  },
+  "i18n/zh-HK/docusaurus-plugin-content-docs/current/zaidrama/workflows.md": {
+    "source": "docs/zaidrama/workflows.md",
+    "sha256": "5d92e7e7e91d3f4cc062c4f6af6260e32f504801e086c9d2178714881ad044e8"
+  },
+  "i18n/zh-HK/docusaurus-theme-classic/footer.json": {
+    "source": "i18n/zh-Hans/docusaurus-theme-classic/footer.json",
+    "sha256": "fb179159f4c69dffccf3360d8241753d8a6ad5d439f95bf441c129476b8832ce"
+  },
+  "i18n/zh-HK/docusaurus-theme-classic/navbar.json": {
+    "source": "i18n/zh-Hans/docusaurus-theme-classic/navbar.json",
+    "sha256": "cd1a10df43496e94b26db3b6a32b3c56705a7a584e7ca4261d9af6c838958bc3"
   }
 }

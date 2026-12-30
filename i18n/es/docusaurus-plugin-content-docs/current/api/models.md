@@ -31,6 +31,17 @@ Este catálogo describe la integración, no la disponibilidad en tiempo real. GE
 | [grok-imagine-video-1.5](./models/grok-imagine-video-1.5.md) | Vídeo | `videos.generations` |
 | [minimax-h3](./models/minimax-h3.md) | Vídeo | `videos.generations` |
 | [seedance-2.0-mini](./models/seedance-2.0-mini.md) | Vídeo | `videos.generations` |
+| [claude-opus-5-6](./models/claude-opus-5-6.md) | Conversación | `chat.completions`, `messages`, `messages.count_tokens` |
+| [claude-sonnet-5-6](./models/claude-sonnet-5-6.md) | Conversación | `chat.completions`, `messages`, `messages.count_tokens` |
+| [claude-sonnet-5](./models/claude-sonnet-5.md) | Conversación | `chat.completions`, `messages`, `messages.count_tokens` |
+| [claude-sonnet-4-6](./models/claude-sonnet-4-6.md) | Conversación | `chat.completions`, `messages`, `messages.count_tokens` |
+| [gpt-6.3-astra](./models/gpt-6.3-astra.md) | Conversación | `chat.completions`, `responses` |
+| [gpt-6.2-astra](./models/gpt-6.2-astra.md) | Conversación | `chat.completions`, `responses` |
+| [gpt-6.2-sol](./models/gpt-6.2-sol.md) | Conversación | `chat.completions`, `responses` |
+| [kling-o3](./models/kling-o3.md) | Vídeo | `videos.generations` |
+| [seedance-2.6-flash](./models/seedance-2.6-flash.md) | Vídeo | `videos.generations` |
+| [veo-3.1-fast](./models/veo-3.1-fast.md) | Vídeo | `videos.generations` |
+| [veo-3.1-lite](./models/veo-3.1-lite.md) | Vídeo | `videos.generations` |
 | [cosyvoice2-0.5b](./models/cosyvoice2-0.5b.md) | Síntesis de voz | `audio.speech` |
 
 ## Obtener la lista actual de modelos {#live-models}
