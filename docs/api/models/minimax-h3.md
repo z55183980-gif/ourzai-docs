@@ -30,7 +30,7 @@ export ZAI_API_KEY="<your-api-key>"
 
 下面给出本平台的最小请求配置。示例值不是所有可选值或最大限制；未在此页列出的高级参数没有经过本指南验证，不应直接套用其他厂商或型号的参数表。
 
-已验证配置：duration=5（秒）、resolution=768P、aspect_ratio=16:9，纯文本 prompt；另支持首帧 image、尾帧 last_frame、最多 9 张 reference_images 与最多 3 段 reference_videos（公网 https 链接；图片亦支持 data URL）。resolution 只有 768P 一档；duration 取 1–15 的整数；aspect_ratio 可选 21:9、16:9、4:3、1:1、3:4、9:16。成片总是带音轨，不收 generate_audio。首尾帧与参考素材不能在同一请求里同时使用；提示词里参考图按数组顺序写 `<Picture 1>`、`<Picture 2>`…，参考视频写 `<Video 1>`、`<Video 2>`…（英文尖括号、首字母大写、词与序号之间一个空格，写错只当普通文字），首尾帧不占编号。prompt 不超过 7000 个字符。reference_audios、seed、watermark 与负向提示词不支持。
+已验证配置：duration=5（秒）、resolution=768P、aspect_ratio=16:9，纯文本 prompt；另支持首帧 image、尾帧 last_frame、最多 9 张 reference_images、最多 3 段 reference_videos（合计 ≤15 秒）与最多 3 段 reference_audios（合计 ≤15 秒；公网 https 链接，图片亦支持 data URL）。resolution 可选 `480p`、`768p`（默认）、`1080p`、`2k`；duration 取整数：`480p` / `768p` 支持 `4–30` 秒（`16–30` 秒按基础单价 2× 计费），`1080p` / `2k` 支持 `4–15` 秒；aspect_ratio 可选 21:9、16:9、4:3、1:1、3:4、9:16。成片总是带音轨，不收 generate_audio；支持可选 `watermark`（布尔值）。首尾帧与参考素材不能在同一请求里同时使用；提示词里参考图按数组顺序写 `<Picture 1>`、`<Picture 2>`…，参考视频写 `<Video 1>`、`<Video 2>`…（英文尖括号、首字母大写、词与序号之间一个空格，写错只当普通文字），首尾帧不占编号。prompt 不超过 10000 个字符。seed 与负向提示词不支持。
 
 ## 完整调用示例 {#example}
 
